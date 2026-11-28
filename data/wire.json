@@ -1,114 +1,114 @@
 {
- "generated_at": "2026-11-28T14:28:53.107385+00:00",
+ "generated_at": "2026-11-28T14:59:00.077530+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T14:28:50.166007+00:00",
+   "fetched_at": "2026-11-28T14:58:54.966355+00:00",
    "stale": false,
    "items": [
     {
      "id": 50676672,
      "title": "Farewell",
      "url": "https://github.com/p-e-w/heretic/issues/601",
-     "score": 419,
+     "score": 489,
      "by": "nolist_policy",
      "time": 1795866146,
-     "comments": 165
+     "comments": 204
     },
     {
      "id": 50676390,
      "title": "Claude Code sabotage: preliminary benchmarking",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 167,
+     "score": 240,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 58
+     "comments": 79
     },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 94,
+     "score": 146,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 30
+     "comments": 55
     },
     {
      "id": 50677091,
      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
      "url": "https://scriptor-pro.github.io/luciole-mono/",
-     "score": 40,
+     "score": 58,
      "by": "BaudouinVH",
      "time": 1795870215,
-     "comments": 22
+     "comments": 27
     },
     {
      "id": 50676752,
      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "score": 49,
+     "score": 66,
      "by": "homarp",
      "time": 1795867024,
-     "comments": 18
+     "comments": 21
     },
     {
      "id": 50674218,
      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
      "url": "https://unkernel.dev",
-     "score": 449,
+     "score": 458,
      "by": "nreece",
      "time": 1795835960,
-     "comments": 118
+     "comments": 119
+    },
+    {
+     "id": 50678273,
+     "title": "Physics Breakthrough Simulator",
+     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+     "score": 5,
+     "by": "machinerychorus",
+     "time": 1795877565,
+     "comments": 0
     },
     {
      "id": 50632052,
      "title": "Loom seamlessly combines weaving, knitting and braiding",
      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-     "score": 197,
+     "score": 206,
      "by": "PaulHoule",
      "time": 1795543845,
-     "comments": 26
-    },
-    {
-     "id": 50676199,
-     "title": "Diablo II",
-     "url": "https://www.filfre.net/2026/11/diablo-ii/",
-     "score": 61,
-     "by": "doppp",
-     "time": 1795859659,
-     "comments": 17
+     "comments": 27
     },
     {
      "id": 50674452,
      "title": "Knuth: Moratorium on Error Reports",
      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-     "score": 237,
+     "score": 252,
      "by": "ultraficial",
      "time": 1795837761,
-     "comments": 122
+     "comments": 140
+    },
+    {
+     "id": 50676199,
+     "title": "Diablo II",
+     "url": "https://www.filfre.net/2026/11/diablo-ii/",
+     "score": 72,
+     "by": "doppp",
+     "time": 1795859659,
+     "comments": 25
     },
     {
      "id": 50672565,
      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-     "score": 489,
+     "score": 495,
      "by": "ComputedCamp995",
      "time": 1795820789,
      "comments": 174
     },
     {
-     "id": 50657346,
-     "title": "The Balatro Timeline",
-     "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-     "score": 453,
-     "by": "sheepscreek",
-     "time": 1795713627,
-     "comments": 136
-    },
-    {
      "id": 50677302,
-     "title": "IBM MVS 3.8 Community Edition (52-year old OS)",
+     "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
      "url": "https://github.com/MVS-sysgen/sysgen",
-     "score": 5,
+     "score": 12,
      "by": "emersonrsantos",
      "time": 1795871859,
      "comments": 1
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T14:28:51.687694+00:00",
+   "fetched_at": "2026-11-28T14:58:56.533148+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T14:28:52.289761+00:00",
+   "fetched_at": "2026-11-28T14:58:58.994163+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14018,
+     "stars": 14027,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 5561,
+     "stars": 5657,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3379,
+     "stars": 3377,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3143,
+     "stars": 3152,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2751,
+     "stars": 2771,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2574,
+     "stars": 2589,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2277,
+     "stars": 2311,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "crhywun/g1-acq",
      "url": "https://github.com/crhywun/g1-acq",
-     "stars": 1845,
+     "stars": 1847,
      "language": "JavaScript",
      "description": null,
      "created_at": "2026-11-22T10:53:17Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "stars": 1751,
+     "stars": 1757,
      "language": "Rust",
      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
      "created_at": "2026-11-22T18:50:17Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T14:28:52.663359+00:00",
+   "fetched_at": "2026-11-28T14:58:59.467467+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T14:28:52.700848+00:00",
+   "fetched_at": "2026-11-28T14:58:59.530293+00:00",
    "stale": false,
    "items": [
     {
