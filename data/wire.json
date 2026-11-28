@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-28T13:28:42.662344+00:00",
+ "generated_at": "2026-11-28T13:58:48.221348+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T13:28:39.495016+00:00",
+   "fetched_at": "2026-11-28T13:58:44.651723+00:00",
    "stale": false,
    "items": [
     {
      "id": 50676672,
      "title": "Farewell",
      "url": "https://github.com/p-e-w/heretic/issues/601",
-     "score": 262,
+     "score": 340,
      "by": "nolist_policy",
      "time": 1795866146,
-     "comments": 82
-    },
-    {
-     "id": 50677091,
-     "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-     "url": "https://scriptor-pro.github.io/luciole-mono/",
-     "score": 18,
-     "by": "BaudouinVH",
-     "time": 1795870215,
-     "comments": 5
-    },
-    {
-     "id": 50674218,
-     "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-     "url": "https://unkernel.dev",
-     "score": 430,
-     "by": "nreece",
-     "time": 1795835960,
-     "comments": 111
-    },
-    {
-     "id": 50632052,
-     "title": "Loom seamlessly combines weaving, knitting and braiding",
-     "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-     "score": 180,
-     "by": "PaulHoule",
-     "time": 1795543845,
-     "comments": 23
+     "comments": 126
     },
     {
      "id": 50676390,
      "title": "Claude Code sabotage: preliminary benchmarking",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 30,
+     "score": 94,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 4
+     "comments": 31
     },
     {
-     "id": 50674452,
-     "title": "Knuth: Moratorium on Error Reports",
-     "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-     "score": 210,
-     "by": "ultraficial",
-     "time": 1795837761,
-     "comments": 107
+     "id": 50677091,
+     "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+     "url": "https://scriptor-pro.github.io/luciole-mono/",
+     "score": 29,
+     "by": "BaudouinVH",
+     "time": 1795870215,
+     "comments": 16
     },
     {
-     "id": 50672565,
-     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-     "score": 468,
-     "by": "ComputedCamp995",
-     "time": 1795820789,
-     "comments": 172
+     "id": 50674218,
+     "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+     "url": "https://unkernel.dev",
+     "score": 442,
+     "by": "nreece",
+     "time": 1795835960,
+     "comments": 117
+    },
+    {
+     "id": 50676723,
+     "title": "Audible removes download option for purchased audiobooks",
+     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+     "score": 33,
+     "by": "DeepLogin",
+     "time": 1795866687,
+     "comments": 11
     },
     {
      "id": 50676752,
      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "score": 25,
+     "score": 36,
      "by": "homarp",
      "time": 1795867024,
-     "comments": 11
+     "comments": 17
     },
     {
-     "id": 50657346,
-     "title": "The Balatro Timeline",
-     "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-     "score": 435,
-     "by": "sheepscreek",
-     "time": 1795713627,
-     "comments": 125
+     "id": 50632052,
+     "title": "Loom seamlessly combines weaving, knitting and braiding",
+     "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+     "score": 186,
+     "by": "PaulHoule",
+     "time": 1795543845,
+     "comments": 25
+    },
+    {
+     "id": 50674452,
+     "title": "Knuth: Moratorium on Error Reports",
+     "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+     "score": 224,
+     "by": "ultraficial",
+     "time": 1795837761,
+     "comments": 113
+    },
+    {
+     "id": 50672565,
+     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+     "score": 480,
+     "by": "ComputedCamp995",
+     "time": 1795820789,
+     "comments": 173
     },
     {
      "id": 50676199,
      "title": "Diablo II",
      "url": "https://www.filfre.net/2026/11/diablo-ii/",
-     "score": 23,
+     "score": 42,
      "by": "doppp",
      "time": 1795859659,
-     "comments": 7
+     "comments": 13
+    },
+    {
+     "id": 50657346,
+     "title": "The Balatro Timeline",
+     "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+     "score": 443,
+     "by": "sheepscreek",
+     "time": 1795713627,
+     "comments": 130
     },
     {
      "id": 50643158,
      "title": "GPT 6.2 Astra Solves a Historical Mystery",
      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-     "score": 471,
+     "score": 474,
      "by": "dr_red_dog",
      "time": 1795619813,
-     "comments": 302
-    },
-    {
-     "id": 50666724,
-     "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-     "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-     "score": 101,
-     "by": "robtherobber",
-     "time": 1795786220,
-     "comments": 26
+     "comments": 303
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T13:28:41.010938+00:00",
+   "fetched_at": "2026-11-28T13:58:46.122883+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T13:28:41.631017+00:00",
+   "fetched_at": "2026-11-28T13:58:47.386786+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 13999,
+     "stars": 14009,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 5370,
+     "stars": 5474,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3376,
+     "stars": 3377,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3126,
+     "stars": 3132,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2716,
+     "stars": 2736,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2535,
+     "stars": 2552,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2208,
+     "stars": 2245,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "os6/nospeaker",
      "url": "https://github.com/os6/nospeaker",
-     "stars": 2005,
+     "stars": 2006,
      "language": "Swift",
      "description": "make your macbook's trackpad talk using its haptic motor",
      "created_at": "2026-11-22T12:05:54Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "crhywun/g1-acq",
      "url": "https://github.com/crhywun/g1-acq",
-     "stars": 1841,
+     "stars": 1844,
      "language": "JavaScript",
      "description": null,
      "created_at": "2026-11-22T10:53:17Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "stars": 1737,
+     "stars": 1741,
      "language": "Rust",
      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
      "created_at": "2026-11-22T18:50:17Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T13:28:42.045465+00:00",
+   "fetched_at": "2026-11-28T13:58:47.802934+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T13:28:42.166177+00:00",
+   "fetched_at": "2026-11-28T13:58:47.841452+00:00",
    "stale": false,
    "items": [
     {
