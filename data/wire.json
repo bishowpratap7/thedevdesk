@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-28T23:01:53.230944+00:00",
+ "generated_at": "2026-11-28T23:31:57.565289+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T23:01:50.227112+00:00",
+   "fetched_at": "2026-11-28T23:31:54.566181+00:00",
    "stale": false,
    "items": [
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 167,
+     "score": 197,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 62
-    },
-    {
-     "id": 50676723,
-     "title": "Audible removes download option for purchased audiobooks",
-     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 950,
-     "by": "DeepLogin",
-     "time": 1795866687,
-     "comments": 389
+     "comments": 76
     },
     {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 20,
+     "score": 51,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 8
+     "comments": 23
+    },
+    {
+     "id": 50676723,
+     "title": "Audible removes download option for purchased audiobooks",
+     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+     "score": 979,
+     "by": "DeepLogin",
+     "time": 1795866687,
+     "comments": 402
     },
     {
      "id": 50679708,
      "title": "Computer Disease (2020)",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 171,
+     "score": 177,
      "by": "jvanderbot",
      "time": 1795885945,
-     "comments": 61
+     "comments": 63
     },
     {
      "id": 50676390,
      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 872,
+     "score": 883,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 322
+     "comments": 327
     },
     {
      "id": 50680175,
      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "score": 128,
+     "score": 139,
      "by": "dboreham",
      "time": 1795888433,
-     "comments": 65
+     "comments": 74
     },
     {
      "id": 50678901,
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 510,
+     "score": 551,
      "by": "tosh",
      "time": 1795881354,
-     "comments": 196
-    },
-    {
-     "id": 50681474,
-     "title": "Language Modeling Is Compression [pdf]",
-     "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-     "score": 43,
-     "by": "gmays",
-     "time": 1795896192,
-     "comments": 8
-    },
-    {
-     "id": 50682432,
-     "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-     "url": "https://trost.co/venndetta/",
-     "score": 18,
-     "by": "matthewtoast",
-     "time": 1795902433,
-     "comments": 11
-    },
-    {
-     "id": 50658063,
-     "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-     "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-     "score": 29,
-     "by": "rgoomar",
-     "time": 1795717521,
-     "comments": 2
-    },
-    {
-     "id": 50637487,
-     "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-     "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-     "score": 52,
-     "by": "zdw",
-     "time": 1795572392,
-     "comments": 20
+     "comments": 209
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 186,
+     "score": 202,
      "by": "tombakerbuilds",
      "time": 1795896457,
-     "comments": 142
+     "comments": 148
+    },
+    {
+     "id": 50658063,
+     "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+     "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+     "score": 34,
+     "by": "rgoomar",
+     "time": 1795717521,
+     "comments": 3
+    },
+    {
+     "id": 50681474,
+     "title": "Language Modeling Is Compression [pdf]",
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+     "score": 50,
+     "by": "gmays",
+     "time": 1795896192,
+     "comments": 10
+    },
+    {
+     "id": 50637487,
+     "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+     "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+     "score": 59,
+     "by": "zdw",
+     "time": 1795572392,
+     "comments": 23
+    },
+    {
+     "id": 50682432,
+     "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+     "url": "https://trost.co/venndetta/",
+     "score": 19,
+     "by": "matthewtoast",
+     "time": 1795902433,
+     "comments": 13
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T23:01:51.427715+00:00",
+   "fetched_at": "2026-11-28T23:31:55.622834+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T23:01:52.336255+00:00",
+   "fetched_at": "2026-11-28T23:31:56.678931+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14155,
+     "stars": 14160,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 6791,
+     "stars": 6843,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3382,
+     "stars": 3381,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3253,
+     "stars": 3254,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2940,
+     "stars": 2950,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2910,
+     "stars": 2927,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2588,
+     "stars": 2599,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T23:01:52.692083+00:00",
+   "fetched_at": "2026-11-28T23:31:57.020700+00:00",
    "stale": false,
    "items": [
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
      "reactions": 99,
-     "comments": 74,
+     "comments": 75,
      "published_at": "2026-11-26T08:03:09Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T23:01:52.742078+00:00",
+   "fetched_at": "2026-11-28T23:31:57.101241+00:00",
    "stale": false,
    "items": [
     {
