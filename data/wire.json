@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-28T21:01:08.840352+00:00",
+ "generated_at": "2026-11-28T21:31:35.023435+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T21:01:03.059192+00:00",
+   "fetched_at": "2026-11-28T21:31:30.306946+00:00",
    "stale": false,
    "items": [
     {
      "id": 50680168,
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-     "score": 353,
+     "score": 383,
      "by": "floitsch",
      "time": 1795888382,
-     "comments": 78
-    },
-    {
-     "id": 50676723,
-     "title": "Audible removes download option for purchased audiobooks",
-     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 806,
-     "by": "DeepLogin",
-     "time": 1795866687,
-     "comments": 352
+     "comments": 95
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 77,
+     "score": 113,
      "by": "tombakerbuilds",
      "time": 1795896457,
-     "comments": 38
+     "comments": 66
     },
     {
-     "id": 50679708,
-     "title": "Computer Disease",
-     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 144,
-     "by": "jvanderbot",
-     "time": 1795885945,
-     "comments": 49
-    },
-    {
-     "id": 50676390,
-     "title": "Claude Code sabotage: preliminary benchmarking",
-     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 821,
-     "by": "abedelez",
-     "time": 1795862260,
-     "comments": 279
-    },
-    {
-     "id": 50680175,
-     "title": "5.0 Earthquake West of LA",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "score": 82,
-     "by": "dboreham",
-     "time": 1795888433,
-     "comments": 33
+     "id": 50676723,
+     "title": "Audible removes download option for purchased audiobooks",
+     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+     "score": 835,
+     "by": "DeepLogin",
+     "time": 1795866687,
+     "comments": 358
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 19,
+     "score": 48,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 3
+     "comments": 21
+    },
+    {
+     "id": 50679708,
+     "title": "Computer Disease (2020)",
+     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+     "score": 149,
+     "by": "jvanderbot",
+     "time": 1795885945,
+     "comments": 53
+    },
+    {
+     "id": 50676390,
+     "title": "Claude Code sabotage: preliminary benchmarking",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "score": 844,
+     "by": "abedelez",
+     "time": 1795862260,
+     "comments": 292
+    },
+    {
+     "id": 50680175,
+     "title": "5.0 Earthquake West of LA",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+     "score": 92,
+     "by": "dboreham",
+     "time": 1795888433,
+     "comments": 35
     },
     {
      "id": 50637487,
      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-     "score": 28,
+     "score": 35,
      "by": "zdw",
      "time": 1795572392,
-     "comments": 7
+     "comments": 10
     },
     {
      "id": 50676752,
      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "score": 217,
+     "score": 228,
      "by": "homarp",
      "time": 1795867024,
-     "comments": 61
+     "comments": 68
     },
     {
      "id": 50678901,
      "title": "Silently degrading the model's capabilities IS sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 389,
+     "score": 419,
      "by": "tosh",
      "time": 1795881354,
-     "comments": 138
+     "comments": 149
     },
     {
-     "id": 50678273,
-     "title": "Physics Breakthrough Simulator",
-     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-     "score": 129,
-     "by": "machinerychorus",
-     "time": 1795877565,
-     "comments": 45
+     "id": 50681474,
+     "title": "Language Modeling Is Compression [pdf]",
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+     "score": 16,
+     "by": "gmays",
+     "time": 1795896192,
+     "comments": 2
     },
     {
-     "id": 50676672,
-     "title": "Farewell",
-     "url": "https://github.com/p-e-w/heretic/issues/601",
-     "score": 922,
-     "by": "nolist_policy",
-     "time": 1795866146,
-     "comments": 376
+     "id": 50647801,
+     "title": "R\u00f8dhals Man: a life at the end of the Mesolithic world",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+     "score": 11,
+     "by": "anyonecancode",
+     "time": 1795642075,
+     "comments": 0
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T21:01:06.778151+00:00",
+   "fetched_at": "2026-11-28T21:31:32.850333+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T21:01:07.762374+00:00",
+   "fetched_at": "2026-11-28T21:31:34.004622+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14131,
+     "stars": 14136,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 6560,
+     "stars": 6624,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3380,
+     "stars": 3378,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3234,
+     "stars": 3240,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2914,
+     "stars": 2925,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2839,
+     "stars": 2856,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2550,
+     "stars": 2558,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "os6/nospeaker",
      "url": "https://github.com/os6/nospeaker",
-     "stars": 2016,
+     "stars": 2017,
      "language": "Swift",
      "description": "make your macbook's trackpad talk using its haptic motor",
      "created_at": "2026-11-22T12:05:54Z"
@@ -227,23 +227,23 @@
     {
      "full_name": "crhywun/g1-acq",
      "url": "https://github.com/crhywun/g1-acq",
-     "stars": 1859,
+     "stars": 1860,
      "language": "JavaScript",
      "description": null,
      "created_at": "2026-11-22T10:53:17Z"
     },
     {
-     "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "stars": 1790,
-     "language": "Rust",
-     "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-     "created_at": "2026-11-22T18:50:17Z"
+     "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+     "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+     "stars": 1800,
+     "language": "C#",
+     "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+     "created_at": "2026-11-27T15:24:42Z"
     }
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T21:01:08.079408+00:00",
+   "fetched_at": "2026-11-28T21:31:34.383709+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T21:01:08.138067+00:00",
+   "fetched_at": "2026-11-28T21:31:34.480045+00:00",
    "stale": false,
    "items": [
     {
