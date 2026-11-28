@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-28T17:00:21.336766+00:00",
+ "generated_at": "2026-11-28T17:30:27.096910+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T17:00:17.755380+00:00",
+   "fetched_at": "2026-11-28T17:30:23.260024+00:00",
    "stale": false,
    "items": [
-    {
-     "id": 50676672,
-     "title": "Farewell",
-     "url": "https://github.com/p-e-w/heretic/issues/601",
-     "score": 746,
-     "by": "nolist_policy",
-     "time": 1795866146,
-     "comments": 317
-    },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 396,
+     "score": 471,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 170
+     "comments": 196
     },
     {
      "id": 50676390,
      "title": "Claude Code sabotage: preliminary benchmarking",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 454,
+     "score": 514,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 148
+     "comments": 171
     },
     {
      "id": 50678273,
      "title": "Physics Breakthrough Simulator",
      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-     "score": 72,
+     "score": 83,
      "by": "machinerychorus",
      "time": 1795877565,
-     "comments": 11
+     "comments": 18
     },
     {
      "id": 50676752,
      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "score": 128,
+     "score": 142,
      "by": "homarp",
      "time": 1795867024,
-     "comments": 40
+     "comments": 45
+    },
+    {
+     "id": 50676672,
+     "title": "Farewell",
+     "url": "https://github.com/p-e-w/heretic/issues/601",
+     "score": 791,
+     "by": "nolist_policy",
+     "time": 1795866146,
+     "comments": 329
+    },
+    {
+     "id": 50678901,
+     "title": "Silently degrading the model's capabilities IS sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "score": 104,
+     "by": "tosh",
+     "time": 1795881354,
+     "comments": 27
     },
     {
      "id": 50677091,
      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
      "url": "https://scriptor-pro.github.io/luciole-mono/",
-     "score": 91,
+     "score": 105,
      "by": "BaudouinVH",
      "time": 1795870215,
-     "comments": 35
+     "comments": 39
     },
     {
-     "id": 50674218,
-     "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-     "url": "https://unkernel.dev",
-     "score": 490,
-     "by": "nreece",
-     "time": 1795835960,
-     "comments": 131
-    },
-    {
-     "id": 50676199,
-     "title": "Diablo II",
-     "url": "https://www.filfre.net/2026/11/diablo-ii/",
-     "score": 129,
-     "by": "doppp",
-     "time": 1795859659,
-     "comments": 53
+     "id": 50679708,
+     "title": "Computer Disease",
+     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+     "score": 5,
+     "by": "jvanderbot",
+     "time": 1795885945,
+     "comments": 3
     },
     {
      "id": 50642354,
      "title": "Essential Reading in the Age of Math 2.0",
      "url": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
-     "score": 6,
+     "score": 12,
      "by": "digital55",
      "time": 1795615010,
-     "comments": 0
+     "comments": 3
     },
     {
-     "id": 50674452,
-     "title": "Knuth: Moratorium on Error Reports",
-     "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-     "score": 327,
-     "by": "ultraficial",
-     "time": 1795837761,
-     "comments": 161
+     "id": 50679459,
+     "title": "10x faster than Spark on a laptop",
+     "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+     "score": 10,
+     "by": "techgopal",
+     "time": 1795884483,
+     "comments": 3
     },
     {
-     "id": 50632052,
-     "title": "Loom seamlessly combines weaving, knitting and braiding",
-     "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-     "score": 234,
-     "by": "PaulHoule",
-     "time": 1795543845,
-     "comments": 29
+     "id": 50676199,
+     "title": "Diablo II",
+     "url": "https://www.filfre.net/2026/11/diablo-ii/",
+     "score": 143,
+     "by": "doppp",
+     "time": 1795859659,
+     "comments": 58
     },
     {
-     "id": 50672565,
-     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-     "score": 525,
-     "by": "ComputedCamp995",
-     "time": 1795820789,
-     "comments": 183
+     "id": 50674218,
+     "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+     "url": "https://unkernel.dev",
+     "score": 502,
+     "by": "nreece",
+     "time": 1795835960,
+     "comments": 133
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T17:00:19.297898+00:00",
+   "fetched_at": "2026-11-28T17:30:24.979403+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T17:00:20.266806+00:00",
+   "fetched_at": "2026-11-28T17:30:25.977902+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14067,
+     "stars": 14081,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 6025,
+     "stars": 6104,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3380,
+     "stars": 3381,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3182,
+     "stars": 3190,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2826,
+     "stars": 2838,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2680,
+     "stars": 2692,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2442,
+     "stars": 2472,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "os6/nospeaker",
      "url": "https://github.com/os6/nospeaker",
-     "stars": 2012,
+     "stars": 2013,
      "language": "Swift",
      "description": "make your macbook's trackpad talk using its haptic motor",
      "created_at": "2026-11-22T12:05:54Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "stars": 1770,
+     "stars": 1773,
      "language": "Rust",
      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
      "created_at": "2026-11-22T18:50:17Z"
@@ -243,15 +243,15 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T17:00:20.617231+00:00",
+   "fetched_at": "2026-11-28T17:30:26.327905+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 107,
-     "comments": 47,
+     "reactions": 109,
+     "comments": 48,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T17:00:20.736264+00:00",
+   "fetched_at": "2026-11-28T17:30:26.467634+00:00",
    "stale": false,
    "items": [
     {
