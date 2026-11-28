@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-28T12:28:31.741576+00:00",
+ "generated_at": "2026-11-28T12:58:37.312025+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T12:28:27.685856+00:00",
+   "fetched_at": "2026-11-28T12:58:33.563124+00:00",
    "stale": false,
    "items": [
     {
      "id": 50676672,
      "title": "Farewell",
      "url": "https://github.com/p-e-w/heretic/issues/601",
-     "score": 110,
+     "score": 195,
      "by": "nolist_policy",
      "time": 1795866146,
-     "comments": 23
+     "comments": 47
     },
     {
      "id": 50674218,
      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
      "url": "https://unkernel.dev",
-     "score": 400,
+     "score": 417,
      "by": "nreece",
      "time": 1795835960,
-     "comments": 101
+     "comments": 107
     },
     {
      "id": 50632052,
      "title": "Loom seamlessly combines weaving, knitting and braiding",
      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-     "score": 162,
+     "score": 171,
      "by": "PaulHoule",
      "time": 1795543845,
      "comments": 19
     },
     {
-     "id": 50672565,
-     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-     "score": 456,
-     "by": "ComputedCamp995",
-     "time": 1795820789,
-     "comments": 166
-    },
-    {
      "id": 50674452,
      "title": "Knuth: Moratorium on Error Reports",
      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-     "score": 176,
+     "score": 189,
      "by": "ultraficial",
      "time": 1795837761,
-     "comments": 86
+     "comments": 95
+    },
+    {
+     "id": 50672565,
+     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+     "score": 463,
+     "by": "ComputedCamp995",
+     "time": 1795820789,
+     "comments": 170
+    },
+    {
+     "id": 50676752,
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "score": 13,
+     "by": "homarp",
+     "time": 1795867024,
+     "comments": 3
     },
     {
      "id": 50657346,
      "title": "The Balatro Timeline",
      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-     "score": 421,
+     "score": 426,
      "by": "sheepscreek",
      "time": 1795713627,
-     "comments": 111
-    },
-    {
-     "id": 50643158,
-     "title": "GPT 6.2 Astra Solves a Historical Mystery",
-     "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-     "score": 465,
-     "by": "dr_red_dog",
-     "time": 1795619813,
-     "comments": 293
-    },
-    {
-     "id": 50666724,
-     "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-     "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-     "score": 92,
-     "by": "robtherobber",
-     "time": 1795786220,
-     "comments": 25
-    },
-    {
-     "id": 50668145,
-     "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-     "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-     "score": 547,
-     "by": "scanr",
-     "time": 1795794031,
-     "comments": 287
+     "comments": 119
     },
     {
      "id": 50655389,
      "title": "Signals",
      "url": "https://www.quarter--mile.com/Signals",
-     "score": 13,
+     "score": 21,
      "by": "surprisetalk",
      "time": 1795701605,
-     "comments": 5
+     "comments": 8
     },
     {
-     "id": 50648760,
-     "title": "Coherent Energy Transformations: What elements can you make?",
-     "url": "https://starfire.tech/shock/",
-     "score": 13,
-     "by": "jerlendds",
-     "time": 1795647068,
-     "comments": 7
+     "id": 50643158,
+     "title": "GPT 6.2 Astra Solves a Historical Mystery",
+     "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+     "score": 469,
+     "by": "dr_red_dog",
+     "time": 1795619813,
+     "comments": 297
     },
     {
-     "id": 50650253,
-     "title": "Sydney Fire Ant Infestation",
-     "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-     "score": 71,
-     "by": "altilunium",
-     "time": 1795656782,
-     "comments": 45
+     "id": 50668145,
+     "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+     "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+     "score": 549,
+     "by": "scanr",
+     "time": 1795794031,
+     "comments": 291
+    },
+    {
+     "id": 50666724,
+     "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+     "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+     "score": 95,
+     "by": "robtherobber",
+     "time": 1795786220,
+     "comments": 25
+    },
+    {
+     "id": 50628391,
+     "title": "Swapping Jolt's sorted collections to a B+tree",
+     "url": "https://yogthos.net/posts/2026-11-23-b+trees.html",
+     "score": 6,
+     "by": "nefreat",
+     "time": 1795529218,
+     "comments": 1
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T12:28:29.237739+00:00",
+   "fetched_at": "2026-11-28T12:58:35.146964+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T12:28:30.714180+00:00",
+   "fetched_at": "2026-11-28T12:58:36.463478+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 13985,
+     "stars": 13988,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 5201,
+     "stars": 5288,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3375,
+     "stars": 3377,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3106,
+     "stars": 3114,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2679,
+     "stars": 2697,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2501,
+     "stars": 2521,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2140,
+     "stars": 2174,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "stars": 1729,
+     "stars": 1732,
      "language": "Rust",
      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
      "created_at": "2026-11-22T18:50:17Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T12:28:31.073983+00:00",
+   "fetched_at": "2026-11-28T12:58:36.830798+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 105,
-     "comments": 43,
+     "comments": 46,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -291,7 +291,7 @@
      "url": "https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2",
      "author": "Earl Grey",
      "reactions": 105,
-     "comments": 69,
+     "comments": 70,
      "published_at": "2026-11-21T18:23:38Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T12:28:31.226428+00:00",
+   "fetched_at": "2026-11-28T12:58:36.956509+00:00",
    "stale": false,
    "items": [
     {
