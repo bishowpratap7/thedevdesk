@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-28T19:30:50.204587+00:00",
+ "generated_at": "2026-11-28T20:00:55.656002+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-28T19:30:46.633050+00:00",
+   "fetched_at": "2026-11-28T20:00:52.172299+00:00",
    "stale": false,
    "items": [
     {
      "id": 50680168,
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-     "score": 219,
+     "score": 275,
      "by": "floitsch",
      "time": 1795888382,
-     "comments": 34
+     "comments": 49
     },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 708,
+     "score": 750,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 293
+     "comments": 323
     },
     {
      "id": 50679708,
      "title": "Computer Disease",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 92,
+     "score": 110,
      "by": "jvanderbot",
      "time": 1795885945,
-     "comments": 34
+     "comments": 41
     },
     {
      "id": 50676390,
      "title": "Claude Code sabotage: preliminary benchmarking",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 705,
+     "score": 754,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 232
+     "comments": 257
     },
     {
      "id": 50680175,
      "title": "5.0 Earthquake West of LA",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "score": 33,
+     "score": 53,
      "by": "dboreham",
      "time": 1795888433,
-     "comments": 3
-    },
-    {
-     "id": 50680085,
-     "title": "The race is not inevitable",
-     "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
-     "score": 88,
-     "by": "hashbig",
-     "time": 1795887923,
-     "comments": 45
-    },
-    {
-     "id": 50678901,
-     "title": "Silently degrading the model's capabilities IS sabotage",
-     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 275,
-     "by": "tosh",
-     "time": 1795881354,
-     "comments": 100
-    },
-    {
-     "id": 50676752,
-     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "score": 184,
-     "by": "homarp",
-     "time": 1795867024,
-     "comments": 58
-    },
-    {
-     "id": 50678273,
-     "title": "Physics Breakthrough Simulator",
-     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-     "score": 114,
-     "by": "machinerychorus",
-     "time": 1795877565,
-     "comments": 36
+     "comments": 9
     },
     {
      "id": 50680129,
      "title": "Patrick Collison you are WRONG about street furniture!!!",
      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-     "score": 65,
+     "score": 82,
      "by": "BenPace",
      "time": 1795888153,
-     "comments": 53
+     "comments": 59
+    },
+    {
+     "id": 50676752,
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "score": 197,
+     "by": "homarp",
+     "time": 1795867024,
+     "comments": 58
+    },
+    {
+     "id": 50678901,
+     "title": "Silently degrading the model's capabilities IS sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "score": 313,
+     "by": "tosh",
+     "time": 1795881354,
+     "comments": 115
+    },
+    {
+     "id": 50678273,
+     "title": "Physics Breakthrough Simulator",
+     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+     "score": 121,
+     "by": "machinerychorus",
+     "time": 1795877565,
+     "comments": 38
     },
     {
      "id": 50676672,
      "title": "Farewell",
      "url": "https://github.com/p-e-w/heretic/issues/601",
-     "score": 879,
+     "score": 893,
      "by": "nolist_policy",
      "time": 1795866146,
-     "comments": 366
+     "comments": 371
     },
     {
-     "id": 50648253,
-     "title": "ML compiler eng, your job is NP-hard",
-     "url": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
-     "score": 14,
-     "by": "gmays",
-     "time": 1795644364,
-     "comments": 0
+     "id": 50637487,
+     "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+     "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+     "score": 8,
+     "by": "zdw",
+     "time": 1795572392,
+     "comments": 3
+    },
+    {
+     "id": 50674452,
+     "title": "Knuth: Moratorium on Error Reports",
+     "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+     "score": 474,
+     "by": "ultraficial",
+     "time": 1795837761,
+     "comments": 230
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-28T19:30:48.131209+00:00",
+   "fetched_at": "2026-11-28T20:00:53.691116+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-28T19:30:49.068077+00:00",
+   "fetched_at": "2026-11-28T20:00:54.613745+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14109,
+     "stars": 14119,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 6372,
+     "stars": 6450,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3215,
+     "stars": 3221,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2884,
+     "stars": 2896,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2776,
+     "stars": 2801,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2526,
+     "stars": 2535,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "os6/nospeaker",
      "url": "https://github.com/os6/nospeaker",
-     "stars": 2015,
+     "stars": 2016,
      "language": "Swift",
      "description": "make your macbook's trackpad talk using its haptic motor",
      "created_at": "2026-11-22T12:05:54Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "crhywun/g1-acq",
      "url": "https://github.com/crhywun/g1-acq",
-     "stars": 1855,
+     "stars": 1857,
      "language": "JavaScript",
      "description": null,
      "created_at": "2026-11-22T10:53:17Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-     "stars": 1786,
+     "stars": 1788,
      "language": "Rust",
      "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
      "created_at": "2026-11-22T18:50:17Z"
@@ -243,14 +243,14 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-28T19:30:49.374882+00:00",
+   "fetched_at": "2026-11-28T20:00:54.952589+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 110,
+     "reactions": 111,
      "comments": 48,
      "published_at": "2026-11-25T14:05:36Z"
     },
@@ -259,7 +259,7 @@
      "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
      "author": "Sylwia Laskowska",
      "reactions": 167,
-     "comments": 101,
+     "comments": 103,
      "published_at": "2026-11-25T08:29:06Z"
     },
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
      "reactions": 99,
-     "comments": 71,
+     "comments": 74,
      "published_at": "2026-11-26T08:03:09Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-28T19:30:49.495055+00:00",
+   "fetched_at": "2026-11-28T20:00:55.084812+00:00",
    "stale": false,
    "items": [
     {
