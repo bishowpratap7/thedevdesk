@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T18:35:57.930036+00:00",
+ "generated_at": "2026-11-29T19:06:02.616555+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T18:35:54.643854+00:00",
+   "fetched_at": "2026-11-29T19:05:59.536558+00:00",
    "stale": false,
    "items": [
     {
      "id": 50689903,
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "url": "https://arxiv.org/abs/2611.27425",
-     "score": 92,
+     "score": 110,
      "by": "hvp1621",
      "time": 1795972322,
-     "comments": 32
+     "comments": 44
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 69,
+     "score": 100,
      "by": "madflojo",
      "time": 1795971774,
-     "comments": 13
-    },
-    {
-     "id": 50690267,
-     "title": "Microplastics in Household Dust",
-     "url": "https://idw-online.de/en/news881452",
-     "score": 31,
-     "by": "randycupertino",
-     "time": 1795974522,
-     "comments": 16
+     "comments": 25
     },
     {
      "id": 50690043,
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 34,
+     "score": 61,
      "by": "basilgohar",
      "time": 1795973169,
-     "comments": 14
+     "comments": 23
     },
     {
      "id": 50686688,
      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 486,
+     "score": 502,
      "by": "bloopernova",
      "time": 1795949191,
-     "comments": 237
-    },
-    {
-     "id": 50687448,
-     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-     "url": "https://github.com/abedegno/borland-reborn",
-     "score": 141,
-     "by": "frostbyte7",
-     "time": 1795956699,
-     "comments": 52
+     "comments": 251
     },
     {
      "id": 50689469,
      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
      "url": "https://bbenchoff.com/pages/Salesforce.html",
-     "score": 28,
+     "score": 38,
      "by": "wanderingjew",
      "time": 1795969972,
-     "comments": 12
+     "comments": 14
     },
     {
-     "id": 50678242,
-     "title": "An exhaustive review of design tool hover areas",
-     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-     "score": 106,
-     "by": "bpierre",
-     "time": 1795877340,
-     "comments": 11
+     "id": 50687448,
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "url": "https://github.com/abedegno/borland-reborn",
+     "score": 147,
+     "by": "frostbyte7",
+     "time": 1795956699,
+     "comments": 58
+    },
+    {
+     "id": 50690685,
+     "title": "Why I can't sell you a \u20ac1 email inbox",
+     "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+     "score": 10,
+     "by": "amaccuish",
+     "time": 1795977302,
+     "comments": 0
     },
     {
      "id": 50689389,
      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-     "score": 95,
+     "score": 132,
      "by": "DeepLogin",
      "time": 1795969467,
-     "comments": 23
+     "comments": 30
+    },
+    {
+     "id": 50678242,
+     "title": "An exhaustive review of design tool hover areas",
+     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+     "score": 113,
+     "by": "bpierre",
+     "time": 1795877340,
+     "comments": 11
     },
     {
      "id": 50687538,
      "title": "Your family should have a shared two-factor authentication code",
      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-     "score": 218,
+     "score": 237,
      "by": "robin_reala",
      "time": 1795957320,
-     "comments": 73
+     "comments": 75
     },
     {
      "id": 50680841,
      "title": "\"This message has been on the screen for almost two hours now.\"",
      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-     "score": 95,
+     "score": 114,
      "by": "firloop",
      "time": 1795892267,
-     "comments": 69
+     "comments": 79
     },
     {
      "id": 50665337,
      "title": "The Math Behind Counter-Strike Surfing",
      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-     "score": 141,
+     "score": 156,
      "by": "v3gas",
      "time": 1795776440,
-     "comments": 22
+     "comments": 23
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T18:35:55.740310+00:00",
+   "fetched_at": "2026-11-29T19:06:00.617766+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T18:35:56.992295+00:00",
+   "fetched_at": "2026-11-29T19:06:01.628640+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14332,
+     "stars": 14336,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 8794,
+     "stars": 8858,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3563,
+     "stars": 3579,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,31 +187,31 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3493,
+     "stars": 3498,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
     },
     {
-     "full_name": "fxceless/victory-fork",
-     "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3403,
-     "language": "Rust",
-     "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-     "created_at": "2026-11-24T18:02:37Z"
-    },
-    {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3399,
+     "stars": 3413,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
     },
     {
+     "full_name": "fxceless/victory-fork",
+     "url": "https://github.com/fxceless/victory-fork",
+     "stars": 3401,
+     "language": "Rust",
+     "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+     "created_at": "2026-11-24T18:02:37Z"
+    },
+    {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3173,
+     "stars": 3183,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2219,
+     "stars": 2229,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1813,
+     "stars": 1814,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T18:35:57.377882+00:00",
+   "fetched_at": "2026-11-29T19:06:02.058387+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T18:35:57.450040+00:00",
+   "fetched_at": "2026-11-29T19:06:02.122045+00:00",
    "stale": false,
    "items": [
     {
