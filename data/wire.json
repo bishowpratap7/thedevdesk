@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T01:02:12.638661+00:00",
+ "generated_at": "2026-11-29T01:32:17.001041+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T01:02:09.766717+00:00",
+   "fetched_at": "2026-11-29T01:32:13.908192+00:00",
    "stale": false,
    "items": [
     {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 130,
+     "score": 159,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 53
+     "comments": 62
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 257,
+     "score": 280,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 95
+     "comments": 99
     },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 1058,
+     "score": 1079,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 418
-    },
-    {
-     "id": 50676390,
-     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 901,
-     "by": "abedelez",
-     "time": 1795862260,
-     "comments": 345
-    },
-    {
-     "id": 50679708,
-     "title": "Computer Disease (2020)",
-     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 194,
-     "by": "jvanderbot",
-     "time": 1795885945,
-     "comments": 71
-    },
-    {
-     "id": 50681509,
-     "title": "Gmail \"Send as\" ends January 2027",
-     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 260,
-     "by": "tombakerbuilds",
-     "time": 1795896457,
-     "comments": 173
-    },
-    {
-     "id": 50682897,
-     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-     "url": "https://github.com/Zabaca/peat",
-     "score": 22,
-     "by": "uptownhr",
-     "time": 1795905560,
-     "comments": 5
+     "comments": 427
     },
     {
      "id": 50682381,
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 33,
+     "score": 66,
      "by": "notfried",
      "time": 1795902096,
-     "comments": 4
+     "comments": 16
+    },
+    {
+     "id": 50676390,
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "score": 914,
+     "by": "abedelez",
+     "time": 1795862260,
+     "comments": 349
+    },
+    {
+     "id": 50679708,
+     "title": "Computer Disease (2020)",
+     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+     "score": 198,
+     "by": "jvanderbot",
+     "time": 1795885945,
+     "comments": 76
+    },
+    {
+     "id": 50681509,
+     "title": "Gmail \"Send as\" ends January 2027",
+     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "score": 271,
+     "by": "tombakerbuilds",
+     "time": 1795896457,
+     "comments": 181
+    },
+    {
+     "id": 50682897,
+     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+     "url": "https://github.com/Zabaca/peat",
+     "score": 30,
+     "by": "uptownhr",
+     "time": 1795905560,
+     "comments": 6
     },
     {
      "id": 50678901,
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 616,
+     "score": 630,
      "by": "tosh",
      "time": 1795881354,
-     "comments": 249
+     "comments": 254
     },
     {
      "id": 50680175,
      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "score": 151,
+     "score": 154,
      "by": "dboreham",
      "time": 1795888433,
-     "comments": 89
+     "comments": 93
     },
     {
      "id": 50659844,
      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-     "score": 11,
+     "score": 15,
      "by": "dverlaeckt80",
      "time": 1795727292,
      "comments": 1
     },
     {
-     "id": 50681878,
-     "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-     "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-     "score": 33,
-     "by": "simonebrunozzi",
-     "time": 1795898858,
-     "comments": 19
+     "id": 50683565,
+     "title": "Lua as a Query Language",
+     "url": "https://remy.wang/blog/lua-ql.html",
+     "score": 10,
+     "by": "remywang",
+     "time": 1795910946,
+     "comments": 4
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T01:02:10.927129+00:00",
+   "fetched_at": "2026-11-29T01:32:15.046501+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T01:02:11.852231+00:00",
+   "fetched_at": "2026-11-29T01:32:16.087612+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14174,
+     "stars": 14176,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 6972,
+     "stars": 7015,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3386,
+     "stars": 3385,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3267,
+     "stars": 3275,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2983,
+     "stars": 3002,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2978,
+     "stars": 2990,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2635,
+     "stars": 2655,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1780,
+     "stars": 1792,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T01:02:12.185844+00:00",
+   "fetched_at": "2026-11-29T01:32:16.472212+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T01:02:12.265731+00:00",
+   "fetched_at": "2026-11-29T01:32:16.512331+00:00",
    "stale": false,
    "items": [
     {
