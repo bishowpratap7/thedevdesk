@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T15:05:15.033152+00:00",
+ "generated_at": "2026-11-29T15:35:19.363047+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T15:05:12.043927+00:00",
+   "fetched_at": "2026-11-29T15:35:16.547980+00:00",
    "stale": false,
    "items": [
     {
      "id": 50686688,
      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 291,
+     "score": 325,
      "by": "bloopernova",
      "time": 1795949191,
-     "comments": 134
-    },
-    {
-     "id": 50678153,
-     "title": "Disk Utility needs loving care and attention",
-     "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-     "score": 62,
-     "by": "zdw",
-     "time": 1795876665,
-     "comments": 17
+     "comments": 151
     },
     {
      "id": 50687448,
      "title": "Borland's DOS compilers, rebuilt from their own binaries",
      "url": "https://github.com/abedegno/borland-reborn",
-     "score": 54,
+     "score": 71,
      "by": "frostbyte7",
      "time": 1795956699,
-     "comments": 10
+     "comments": 16
     },
     {
-     "id": 50687817,
-     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-     "url": "https://pequalnp.com/pnp",
-     "score": 54,
-     "by": "whatisthiseven",
-     "time": 1795959784,
-     "comments": 41
+     "id": 50678153,
+     "title": "Disk Utility needs loving care and attention",
+     "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+     "score": 78,
+     "by": "zdw",
+     "time": 1795876665,
+     "comments": 30
     },
     {
      "id": 50687973,
      "title": "Google account banned due to Gemini usage",
      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-     "score": 140,
+     "score": 220,
      "by": "tarr11",
      "time": 1795960867,
-     "comments": 86
-    },
-    {
-     "id": 50685643,
-     "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-     "url": "https://arxiv.org/abs/2609.37693",
-     "score": 154,
-     "by": "peter_d_sherman",
-     "time": 1795935505,
-     "comments": 47
-    },
-    {
-     "id": 50684400,
-     "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-     "url": "https://www.attentionshoppers.net/",
-     "score": 397,
-     "by": "ChrisArchitect",
-     "time": 1795919063,
-     "comments": 102
-    },
-    {
-     "id": 50686078,
-     "title": "Get a Cable Modem Go to Jail (1999)",
-     "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-     "score": 94,
-     "by": "romania1",
-     "time": 1795941469,
-     "comments": 47
-    },
-    {
-     "id": 50678242,
-     "title": "An exhaustive review of design tool hover areas",
-     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-     "score": 29,
-     "by": "bpierre",
-     "time": 1795877340,
-     "comments": 4
-    },
-    {
-     "id": 50652028,
-     "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-     "url": "https://akkartik.name/post/straumli",
-     "score": 65,
-     "by": "akkartik",
-     "time": 1795673298,
-     "comments": 21
-    },
-    {
-     "id": 50687017,
-     "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-     "url": "https://danilafe.com/blog/verifiable_language/",
-     "score": 28,
-     "by": "mpweiher",
-     "time": 1795952244,
-     "comments": 6
+     "comments": 132
     },
     {
      "id": 50687538,
      "title": "Your family should have a shared two-factor authentication code",
      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-     "score": 13,
+     "score": 44,
      "by": "robin_reala",
      "time": 1795957320,
+     "comments": 12
+    },
+    {
+     "id": 50688015,
+     "title": "Show HN: A free online PDF editor that runs in the browser",
+     "url": "https://pdfbop.com/",
+     "score": 14,
+     "by": "ulicaki8991",
+     "time": 1795961186,
      "comments": 5
+    },
+    {
+     "id": 50678242,
+     "title": "An exhaustive review of design tool hover areas",
+     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+     "score": 38,
+     "by": "bpierre",
+     "time": 1795877340,
+     "comments": 5
+    },
+    {
+     "id": 50685643,
+     "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+     "url": "https://arxiv.org/abs/2609.37693",
+     "score": 163,
+     "by": "peter_d_sherman",
+     "time": 1795935505,
+     "comments": 48
+    },
+    {
+     "id": 50686078,
+     "title": "Get a Cable Modem Go to Jail (1999)",
+     "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+     "score": 106,
+     "by": "romania1",
+     "time": 1795941469,
+     "comments": 57
+    },
+    {
+     "id": 50684400,
+     "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+     "url": "https://www.attentionshoppers.net/",
+     "score": 406,
+     "by": "ChrisArchitect",
+     "time": 1795919063,
+     "comments": 109
+    },
+    {
+     "id": 50652028,
+     "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+     "url": "https://akkartik.name/post/straumli",
+     "score": 76,
+     "by": "akkartik",
+     "time": 1795673298,
+     "comments": 28
+    },
+    {
+     "id": 50665337,
+     "title": "The Math Behind Counter-Strike Surfing",
+     "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+     "score": 30,
+     "by": "v3gas",
+     "time": 1795776440,
+     "comments": 4
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T15:05:13.286306+00:00",
+   "fetched_at": "2026-11-29T15:35:17.550582+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T15:05:14.201012+00:00",
+   "fetched_at": "2026-11-29T15:35:18.494719+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14295,
+     "stars": 14302,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 8383,
+     "stars": 8437,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3461,
+     "stars": 3479,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3453,
+     "stars": 3461,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3396,
+     "stars": 3398,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3277,
+     "stars": 3292,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3031,
+     "stars": 3041,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2142,
+     "stars": 2160,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T15:05:14.570101+00:00",
+   "fetched_at": "2026-11-29T15:35:18.836770+00:00",
    "stale": false,
    "items": [
     {
@@ -283,7 +283,7 @@
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
      "reactions": 93,
-     "comments": 50,
+     "comments": 51,
      "published_at": "2026-11-27T14:00:00Z"
     },
     {
@@ -299,7 +299,7 @@
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
      "reactions": 104,
-     "comments": 80,
+     "comments": 81,
      "published_at": "2026-11-26T08:03:09Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T15:05:14.606319+00:00",
+   "fetched_at": "2026-11-29T15:35:18.916705+00:00",
    "stale": false,
    "items": [
     {
