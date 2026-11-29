@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T21:36:28.108625+00:00",
+ "generated_at": "2026-11-29T22:06:33.293804+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T21:36:24.920060+00:00",
+   "fetched_at": "2026-11-29T22:06:29.901838+00:00",
    "stale": false,
    "items": [
     {
      "id": 50690685,
      "title": "Why I can't sell you a \u20ac1 email inbox",
      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-     "score": 433,
+     "score": 492,
      "by": "amaccuish",
      "time": 1795977302,
-     "comments": 201
-    },
-    {
-     "id": 50689816,
-     "title": "If you want failover to work well, use it often",
-     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 195,
-     "by": "madflojo",
-     "time": 1795971774,
-     "comments": 47
-    },
-    {
-     "id": 50689903,
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "url": "https://arxiv.org/abs/2611.27425",
-     "score": 163,
-     "by": "hvp1621",
-     "time": 1795972322,
-     "comments": 62
-    },
-    {
-     "id": 50691676,
-     "title": "How the US Economy Works \u2013 an interactive map",
-     "url": "https://economy.fogpier.com/",
-     "score": 42,
-     "by": "Indian_in_US",
-     "time": 1795983381,
-     "comments": 15
-    },
-    {
-     "id": 50690043,
-     "title": "Nearly 2B credentials exposed in a publicly accessible database",
-     "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 135,
-     "by": "basilgohar",
-     "time": 1795973169,
-     "comments": 57
-    },
-    {
-     "id": 50686688,
-     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 549,
-     "by": "bloopernova",
-     "time": 1795949191,
-     "comments": 279
-    },
-    {
-     "id": 50690267,
-     "title": "Microplastics in household dust",
-     "url": "https://idw-online.de/en/news881452",
-     "score": 78,
-     "by": "randycupertino",
-     "time": 1795974522,
-     "comments": 103
-    },
-    {
-     "id": 50690404,
-     "title": "Underrated reasons to be thankful VI",
-     "url": "https://dynomight.net/thanks-6/",
-     "score": 72,
-     "by": "Curiositry",
-     "time": 1795975427,
-     "comments": 24
+     "comments": 246
     },
     {
      "id": 50691994,
      "title": "I Fucking Hate Snaps",
      "url": "https://ifuckinghatesnaps.com/",
-     "score": 7,
+     "score": 74,
      "by": "kennydale",
      "time": 1795985585,
-     "comments": 1
+     "comments": 42
     },
     {
-     "id": 50687448,
-     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-     "url": "https://github.com/abedegno/borland-reborn",
-     "score": 170,
-     "by": "frostbyte7",
-     "time": 1795956699,
-     "comments": 71
+     "id": 50691676,
+     "title": "How the US Economy Works \u2013 an interactive map",
+     "url": "https://economy.fogpier.com/",
+     "score": 60,
+     "by": "Indian_in_US",
+     "time": 1795983381,
+     "comments": 24
+    },
+    {
+     "id": 50689816,
+     "title": "If you want failover to work well, use it often",
+     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "score": 207,
+     "by": "madflojo",
+     "time": 1795971774,
+     "comments": 51
+    },
+    {
+     "id": 50689903,
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "score": 167,
+     "by": "hvp1621",
+     "time": 1795972322,
+     "comments": 63
+    },
+    {
+     "id": 50692234,
+     "title": "Software Is Dead, Dying, or on Notice",
+     "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+     "score": 22,
+     "by": "grork",
+     "time": 1795987075,
+     "comments": 22
+    },
+    {
+     "id": 50690043,
+     "title": "Nearly 2B credentials exposed in a publicly accessible database",
+     "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+     "score": 144,
+     "by": "basilgohar",
+     "time": 1795973169,
+     "comments": 64
+    },
+    {
+     "id": 50686688,
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "score": 552,
+     "by": "bloopernova",
+     "time": 1795949191,
+     "comments": 283
+    },
+    {
+     "id": 50690267,
+     "title": "Microplastics in household dust",
+     "url": "https://idw-online.de/en/news881452",
+     "score": 87,
+     "by": "randycupertino",
+     "time": 1795974522,
+     "comments": 115
+    },
+    {
+     "id": 50690404,
+     "title": "Underrated reasons to be thankful VI",
+     "url": "https://dynomight.net/thanks-6/",
+     "score": 82,
+     "by": "Curiositry",
+     "time": 1795975427,
+     "comments": 29
     },
     {
      "id": 50690625,
      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-     "score": 108,
+     "score": 127,
      "by": "ryanedennis",
      "time": 1795976891,
-     "comments": 40
+     "comments": 56
     },
     {
-     "id": 50680841,
-     "title": "\"This message has been on the screen for almost two hours now.\"",
-     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-     "score": 167,
-     "by": "firloop",
-     "time": 1795892267,
-     "comments": 109
+     "id": 50687448,
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "url": "https://github.com/abedegno/borland-reborn",
+     "score": 175,
+     "by": "frostbyte7",
+     "time": 1795956699,
+     "comments": 75
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T21:36:26.129417+00:00",
+   "fetched_at": "2026-11-29T22:06:31.240161+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T21:36:27.224038+00:00",
+   "fetched_at": "2026-11-29T22:06:32.252443+00:00",
    "stale": false,
    "items": [
     {
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9136,
+     "stars": 9180,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3641,
+     "stars": 3657,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3519,
+     "stars": 3523,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3494,
+     "stars": 3497,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3401,
+     "stars": 3398,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3221,
+     "stars": 3231,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2276,
+     "stars": 2280,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 1860,
+     "stars": 1867,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1825,
+     "stars": 1828,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T21:36:27.568735+00:00",
+   "fetched_at": "2026-11-29T22:06:32.786228+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T21:36:27.653525+00:00",
+   "fetched_at": "2026-11-29T22:06:32.846171+00:00",
    "stale": false,
    "items": [
     {
