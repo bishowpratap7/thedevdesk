@@ -1,96 +1,96 @@
 {
- "generated_at": "2026-11-29T16:05:23.653507+00:00",
+ "generated_at": "2026-11-29T16:35:27.984178+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T16:05:20.889167+00:00",
+   "fetched_at": "2026-11-29T16:35:25.376889+00:00",
    "stale": false,
    "items": [
     {
      "id": 50686688,
      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 358,
+     "score": 388,
      "by": "bloopernova",
      "time": 1795949191,
-     "comments": 172
+     "comments": 188
     },
     {
      "id": 50687538,
      "title": "Your family should have a shared two-factor authentication code",
      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-     "score": 79,
+     "score": 112,
      "by": "robin_reala",
      "time": 1795957320,
-     "comments": 21
+     "comments": 36
+    },
+    {
+     "id": 50688934,
+     "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+     "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+     "score": 25,
+     "by": "mishana4life",
+     "time": 1795966682,
+     "comments": 6
     },
     {
      "id": 50687448,
      "title": "Borland's DOS compilers, rebuilt from their own binaries",
      "url": "https://github.com/abedegno/borland-reborn",
-     "score": 86,
+     "score": 97,
      "by": "frostbyte7",
      "time": 1795956699,
-     "comments": 24
+     "comments": 28
     },
     {
      "id": 50687973,
      "title": "Google account banned due to Gemini usage",
      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-     "score": 289,
+     "score": 352,
      "by": "tarr11",
      "time": 1795960867,
-     "comments": 173
+     "comments": 210
     },
     {
      "id": 50678153,
      "title": "Disk Utility needs loving care and attention",
      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-     "score": 88,
+     "score": 97,
      "by": "zdw",
      "time": 1795876665,
-     "comments": 34
-    },
-    {
-     "id": 50688015,
-     "title": "Show HN: A free online PDF editor that runs in the browser",
-     "url": "https://pdfbop.com/",
-     "score": 18,
-     "by": "ulicaki8991",
-     "time": 1795961186,
-     "comments": 11
+     "comments": 42
     },
     {
      "id": 50678242,
      "title": "An exhaustive review of design tool hover areas",
      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-     "score": 48,
+     "score": 61,
      "by": "bpierre",
      "time": 1795877340,
-     "comments": 8
+     "comments": 9
     },
     {
      "id": 50665337,
      "title": "The Math Behind Counter-Strike Surfing",
      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-     "score": 47,
+     "score": 67,
      "by": "v3gas",
      "time": 1795776440,
-     "comments": 10
+     "comments": 14
     },
     {
      "id": 50685643,
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "url": "https://arxiv.org/abs/2609.37693",
-     "score": 166,
+     "score": 174,
      "by": "peter_d_sherman",
      "time": 1795935505,
-     "comments": 52
+     "comments": 53
     },
     {
      "id": 50686078,
      "title": "Get a Cable Modem Go to Jail (1999)",
      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-     "score": 116,
+     "score": 129,
      "by": "romania1",
      "time": 1795941469,
      "comments": 64
@@ -99,24 +99,24 @@
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 415,
+     "score": 420,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 111
+     "comments": 112
     },
     {
      "id": 50652028,
      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
      "url": "https://akkartik.name/post/straumli",
-     "score": 82,
+     "score": 86,
      "by": "akkartik",
      "time": 1795673298,
-     "comments": 38
+     "comments": 43
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T16:05:22.018580+00:00",
+   "fetched_at": "2026-11-29T16:35:26.370288+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T16:05:22.951861+00:00",
+   "fetched_at": "2026-11-29T16:35:27.219021+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14307,
+     "stars": 14310,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 8513,
+     "stars": 8567,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3492,
+     "stars": 3509,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3465,
+     "stars": 3471,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3399,
+     "stars": 3401,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3317,
+     "stars": 3331,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3045,
+     "stars": 3069,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2172,
+     "stars": 2182,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1803,
+     "stars": 1808,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1776,
+     "stars": 1777,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T16:05:23.272830+00:00",
+   "fetched_at": "2026-11-29T16:35:27.623027+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 125,
-     "comments": 64,
+     "comments": 65,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T16:05:23.345927+00:00",
+   "fetched_at": "2026-11-29T16:35:27.672354+00:00",
    "stale": false,
    "items": [
     {
