@@ -1,81 +1,81 @@
 {
- "generated_at": "2026-11-29T20:36:18.552724+00:00",
+ "generated_at": "2026-11-29T21:06:23.543239+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T20:36:15.641826+00:00",
+   "fetched_at": "2026-11-29T21:06:20.186932+00:00",
    "stale": false,
    "items": [
     {
      "id": 50690685,
      "title": "Why I can't sell you a \u20ac1 email inbox",
      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-     "score": 300,
+     "score": 358,
      "by": "amaccuish",
      "time": 1795977302,
-     "comments": 128
-    },
-    {
-     "id": 50689903,
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "url": "https://arxiv.org/abs/2611.27425",
-     "score": 152,
-     "by": "hvp1621",
-     "time": 1795972322,
-     "comments": 56
+     "comments": 163
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 158,
+     "score": 179,
      "by": "madflojo",
      "time": 1795971774,
-     "comments": 40
+     "comments": 42
+    },
+    {
+     "id": 50689903,
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "score": 159,
+     "by": "hvp1621",
+     "time": 1795972322,
+     "comments": 58
     },
     {
      "id": 50690043,
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 108,
+     "score": 120,
      "by": "basilgohar",
      "time": 1795973169,
-     "comments": 50
-    },
-    {
-     "id": 50686688,
-     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 528,
-     "by": "bloopernova",
-     "time": 1795949191,
-     "comments": 268
-    },
-    {
-     "id": 50690267,
-     "title": "Microplastics in household dust",
-     "url": "https://idw-online.de/en/news881452",
-     "score": 51,
-     "by": "randycupertino",
-     "time": 1795974522,
-     "comments": 77
+     "comments": 56
     },
     {
      "id": 50691676,
      "title": "How the US Economy Works \u2013 an interactive map",
      "url": "https://economy.fogpier.com/",
-     "score": 6,
+     "score": 21,
      "by": "Indian_in_US",
      "time": 1795983381,
-     "comments": 2
+     "comments": 9
+    },
+    {
+     "id": 50690267,
+     "title": "Microplastics in household dust",
+     "url": "https://idw-online.de/en/news881452",
+     "score": 61,
+     "by": "randycupertino",
+     "time": 1795974522,
+     "comments": 86
+    },
+    {
+     "id": 50686688,
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "score": 538,
+     "by": "bloopernova",
+     "time": 1795949191,
+     "comments": 273
     },
     {
      "id": 50690404,
      "title": "Underrated reasons to be thankful VI",
      "url": "https://dynomight.net/thanks-6/",
-     "score": 43,
+     "score": 58,
      "by": "Curiositry",
      "time": 1795975427,
-     "comments": 5
+     "comments": 16
     },
     {
      "id": 50687448,
@@ -84,39 +84,39 @@
      "score": 165,
      "by": "frostbyte7",
      "time": 1795956699,
-     "comments": 68
+     "comments": 69
+    },
+    {
+     "id": 50691630,
+     "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+     "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+     "score": 31,
+     "by": "prmph",
+     "time": 1795983113,
+     "comments": 1
+    },
+    {
+     "id": 50689469,
+     "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+     "url": "https://bbenchoff.com/pages/Salesforce.html",
+     "score": 56,
+     "by": "wanderingjew",
+     "time": 1795969972,
+     "comments": 20
     },
     {
      "id": 50690625,
      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-     "score": 63,
+     "score": 79,
      "by": "ryanedennis",
      "time": 1795976891,
-     "comments": 6
-    },
-    {
-     "id": 50689389,
-     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-     "score": 203,
-     "by": "DeepLogin",
-     "time": 1795969467,
-     "comments": 52
-    },
-    {
-     "id": 50678242,
-     "title": "An exhaustive review of design tool hover areas",
-     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-     "score": 136,
-     "by": "bpierre",
-     "time": 1795877340,
-     "comments": 15
+     "comments": 21
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T20:36:16.780498+00:00",
+   "fetched_at": "2026-11-29T21:06:21.315572+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T20:36:17.798485+00:00",
+   "fetched_at": "2026-11-29T21:06:22.388354+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14360,
+     "stars": 14365,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9030,
+     "stars": 9085,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3614,
+     "stars": 3632,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3510,
+     "stars": 3515,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3477,
+     "stars": 3483,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3205,
+     "stars": 3212,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,31 +219,31 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2253,
+     "stars": 2261,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
     },
     {
-     "full_name": "Leaf82770/windows-mica-backdrop-customizer",
-     "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1822,
-     "language": "C#",
-     "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-     "created_at": "2026-11-27T15:24:42Z"
-    },
-    {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 1806,
+     "stars": 1834,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
+    },
+    {
+     "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+     "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+     "stars": 1823,
+     "language": "C#",
+     "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+     "created_at": "2026-11-27T15:24:42Z"
     }
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T20:36:18.101571+00:00",
+   "fetched_at": "2026-11-29T21:06:22.872084+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T20:36:18.185429+00:00",
+   "fetched_at": "2026-11-29T21:06:22.925990+00:00",
    "stale": false,
    "items": [
     {
