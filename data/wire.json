@@ -1,114 +1,114 @@
 {
- "generated_at": "2026-11-29T03:32:49.683333+00:00",
+ "generated_at": "2026-11-29T04:02:53.289290+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T03:32:47.467067+00:00",
+   "fetched_at": "2026-11-29T04:02:50.966949+00:00",
    "stale": false,
    "items": [
     {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 226,
+     "score": 242,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 96
+     "comments": 99
     },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 1179,
+     "score": 1198,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 452
-    },
-    {
-     "id": 50682381,
-     "title": "The importance of understanding what the fuck is going on",
-     "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 167,
-     "by": "notfried",
-     "time": 1795902096,
-     "comments": 89
-    },
-    {
-     "id": 50681616,
-     "title": "Show HN: I made a tiny live replica of SFO",
-     "url": "https://tinysfo.com/",
-     "score": 336,
-     "by": "eiiot",
-     "time": 1795897177,
-     "comments": 108
+     "comments": 457
     },
     {
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 18,
+     "score": 26,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 3
+     "comments": 6
+    },
+    {
+     "id": 50682381,
+     "title": "The importance of understanding what the fuck is going on",
+     "url": "https://blog.jsbarretto.com/post/understanding",
+     "score": 185,
+     "by": "notfried",
+     "time": 1795902096,
+     "comments": 109
+    },
+    {
+     "id": 50681616,
+     "title": "Show HN: I made a tiny live replica of SFO",
+     "url": "https://tinysfo.com/",
+     "score": 349,
+     "by": "eiiot",
+     "time": 1795897177,
+     "comments": 113
     },
     {
      "id": 50641990,
      "title": "Optimizing Rustc's next trait solver",
      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "score": 12,
+     "score": 20,
      "by": "g0xA52A2A",
      "time": 1795613038,
      "comments": 0
     },
     {
+     "id": 50681509,
+     "title": "Gmail \"Send as\" ends January 2027",
+     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "score": 325,
+     "by": "tombakerbuilds",
+     "time": 1795896457,
+     "comments": 195
+    },
+    {
      "id": 50683565,
      "title": "Lua as a Query Language",
      "url": "https://remy.wang/blog/lua-ql.html",
-     "score": 40,
+     "score": 44,
      "by": "remywang",
      "time": 1795910946,
      "comments": 11
     },
     {
-     "id": 50681509,
-     "title": "Gmail \"Send as\" ends January 2027",
-     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 315,
-     "by": "tombakerbuilds",
-     "time": 1795896457,
-     "comments": 194
-    },
-    {
      "id": 50676390,
      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 935,
+     "score": 940,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 360
+     "comments": 362
     },
     {
      "id": 50679708,
      "title": "Computer Disease (2020)",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 211,
+     "score": 214,
      "by": "jvanderbot",
      "time": 1795885945,
-     "comments": 81
+     "comments": 82
     },
     {
      "id": 50678901,
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 699,
+     "score": 710,
      "by": "tosh",
      "time": 1795881354,
-     "comments": 285
+     "comments": 287
     },
     {
      "id": 50682897,
      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
      "url": "https://github.com/Zabaca/peat",
-     "score": 48,
+     "score": 50,
      "by": "uptownhr",
      "time": 1795905560,
      "comments": 8
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T03:32:48.397177+00:00",
+   "fetched_at": "2026-11-29T04:02:51.920496+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T03:32:49.266471+00:00",
+   "fetched_at": "2026-11-29T04:02:52.880729+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14181,
+     "stars": 14184,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7193,
+     "stars": 7238,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3299,
+     "stars": 3306,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3070,
+     "stars": 3084,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3021,
+     "stars": 3033,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2746,
+     "stars": 2761,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1832,
+     "stars": 1850,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T03:32:49.586853+00:00",
+   "fetched_at": "2026-11-29T04:02:53.192544+00:00",
    "stale": false,
    "items": [
     {
@@ -313,14 +313,14 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T03:32:49.601467+00:00",
+   "fetched_at": "2026-11-29T04:02:53.211479+00:00",
    "stale": false,
    "items": [
     {
      "name": "GitHub",
      "home": "https://www.githubstatus.com",
-     "indicator": "minor",
-     "description": "Partially Degraded Service"
+     "indicator": "none",
+     "description": "All Systems Operational"
     },
     {
      "name": "Cloudflare",
