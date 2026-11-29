@@ -1,69 +1,60 @@
 {
- "generated_at": "2026-11-29T05:02:59.467658+00:00",
+ "generated_at": "2026-11-29T05:33:02.272289+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T05:02:57.685047+00:00",
+   "fetched_at": "2026-11-29T05:33:00.637641+00:00",
    "stale": false,
    "items": [
     {
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 101,
+     "score": 127,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 22
-    },
-    {
-     "id": 50676723,
-     "title": "Audible removes download option for purchased audiobooks",
-     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 1240,
-     "by": "DeepLogin",
-     "time": 1795866687,
-     "comments": 465
-    },
-    {
-     "id": 50682659,
-     "title": "PocketBase has moved off GitHub",
-     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 255,
-     "by": "p2detar",
-     "time": 1795903935,
-     "comments": 107
-    },
-    {
-     "id": 50681616,
-     "title": "Show HN: I made a tiny live replica of SFO",
-     "url": "https://tinysfo.com/",
-     "score": 371,
-     "by": "eiiot",
-     "time": 1795897177,
-     "comments": 117
+     "comments": 30
     },
     {
      "id": 50641990,
      "title": "Optimizing Rustc's next trait solver",
      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "score": 36,
+     "score": 52,
      "by": "g0xA52A2A",
      "time": 1795613038,
      "comments": 0
     },
     {
+     "id": 50682659,
+     "title": "PocketBase has moved off GitHub",
+     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "score": 260,
+     "by": "p2detar",
+     "time": 1795903935,
+     "comments": 110
+    },
+    {
      "id": 50682381,
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 228,
+     "score": 248,
      "by": "notfried",
      "time": 1795902096,
-     "comments": 141
+     "comments": 151
+    },
+    {
+     "id": 50681616,
+     "title": "Show HN: I made a tiny live replica of SFO",
+     "url": "https://tinysfo.com/",
+     "score": 377,
+     "by": "eiiot",
+     "time": 1795897177,
+     "comments": 117
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 341,
+     "score": 353,
      "by": "tombakerbuilds",
      "time": 1795896457,
      "comments": 204
@@ -72,51 +63,60 @@
      "id": 50683972,
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-     "score": 24,
+     "score": 29,
      "by": "xadz",
      "time": 1795914872,
-     "comments": 3
-    },
-    {
-     "id": 50683565,
-     "title": "Lua as a Query Language",
-     "url": "https://remy.wang/blog/lua-ql.html",
-     "score": 50,
-     "by": "remywang",
-     "time": 1795910946,
-     "comments": 14
+     "comments": 8
     },
     {
      "id": 50679708,
      "title": "Computer Disease (2020)",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 223,
+     "score": 227,
      "by": "jvanderbot",
      "time": 1795885945,
-     "comments": 85
+     "comments": 86
     },
     {
      "id": 50678901,
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 730,
+     "score": 751,
      "by": "tosh",
      "time": 1795881354,
-     "comments": 297
+     "comments": 304
     },
     {
-     "id": 50636799,
-     "title": "The Rise of Low Precision Floating Point",
-     "url": "https://arxiv.org/abs/2611.00301",
-     "score": 8,
-     "by": "matt_d",
-     "time": 1795565874,
-     "comments": 0
+     "id": 50683565,
+     "title": "Lua as a Query Language",
+     "url": "https://remy.wang/blog/lua-ql.html",
+     "score": 51,
+     "by": "remywang",
+     "time": 1795910946,
+     "comments": 15
+    },
+    {
+     "id": 50676723,
+     "title": "Audible removes download option for purchased audiobooks",
+     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+     "score": 1254,
+     "by": "DeepLogin",
+     "time": 1795866687,
+     "comments": 470
+    },
+    {
+     "id": 50683945,
+     "title": "Cryptography Incident Review Group",
+     "url": "https://cirg.org/",
+     "score": 34,
+     "by": "heavensteeth",
+     "time": 1795914645,
+     "comments": 7
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T05:02:58.593224+00:00",
+   "fetched_at": "2026-11-29T05:33:01.565389+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T05:02:59.005266+00:00",
+   "fetched_at": "2026-11-29T05:33:01.731054+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14194,
+     "stars": 14198,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7319,
+     "stars": 7364,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3324,
+     "stars": 3332,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3112,
+     "stars": 3137,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3050,
+     "stars": 3063,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2789,
+     "stars": 2801,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1874,
+     "stars": 1881,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,15 +243,15 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T05:02:59.355490+00:00",
+   "fetched_at": "2026-11-29T05:33:02.138352+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 114,
-     "comments": 50,
+     "reactions": 115,
+     "comments": 51,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T05:02:59.394246+00:00",
+   "fetched_at": "2026-11-29T05:33:02.184215+00:00",
    "stale": false,
    "items": [
     {
