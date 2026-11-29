@@ -1,114 +1,114 @@
 {
- "generated_at": "2026-11-29T09:33:59.092412+00:00",
+ "generated_at": "2026-11-29T10:04:05.297652+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T09:33:54.561792+00:00",
+   "fetched_at": "2026-11-29T10:04:00.826877+00:00",
    "stale": false,
    "items": [
     {
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 278,
+     "score": 291,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 71
+     "comments": 74
     },
     {
      "id": 50685643,
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "url": "https://arxiv.org/abs/2609.37693",
-     "score": 51,
+     "score": 60,
      "by": "peter_d_sherman",
      "time": 1795935505,
-     "comments": 12
+     "comments": 18
+    },
+    {
+     "id": 50629853,
+     "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+     "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+     "score": 41,
+     "by": "speckx",
+     "time": 1795535032,
+     "comments": 20
     },
     {
      "id": 50641990,
      "title": "Optimizing Rustc's next trait solver",
      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "score": 112,
+     "score": 124,
      "by": "g0xA52A2A",
      "time": 1795613038,
-     "comments": 8
-    },
-    {
-     "id": 50685334,
-     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-     "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-     "score": 48,
-     "by": "xenophonf",
-     "time": 1795931008,
      "comments": 11
     },
     {
      "id": 50683972,
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-     "score": 107,
+     "score": 116,
      "by": "xadz",
      "time": 1795914872,
-     "comments": 38
-    },
-    {
-     "id": 50629853,
-     "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-     "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-     "score": 34,
-     "by": "speckx",
-     "time": 1795535032,
-     "comments": 13
+     "comments": 40
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 465,
+     "score": 469,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 137
+     "comments": 138
+    },
+    {
+     "id": 50685334,
+     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+     "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+     "score": 51,
+     "by": "xenophonf",
+     "time": 1795931008,
+     "comments": 16
     },
     {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 311,
+     "score": 317,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 139
+     "comments": 143
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 422,
+     "score": 429,
      "by": "tombakerbuilds",
      "time": 1795896457,
-     "comments": 232
-    },
-    {
-     "id": 50682381,
-     "title": "The importance of understanding what the fuck is going on",
-     "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 378,
-     "by": "notfried",
-     "time": 1795902096,
-     "comments": 247
+     "comments": 236
     },
     {
      "id": 50646798,
      "title": "Guitar Hero, but for Hand Bells",
      "url": "https://dingdonghero.com",
-     "score": 34,
+     "score": 36,
      "by": "devbytes",
      "time": 1795637104,
-     "comments": 5
+     "comments": 6
+    },
+    {
+     "id": 50682381,
+     "title": "The importance of understanding what the fuck is going on",
+     "url": "https://blog.jsbarretto.com/post/understanding",
+     "score": 387,
+     "by": "notfried",
+     "time": 1795902096,
+     "comments": 258
     },
     {
      "id": 50685105,
      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
      "url": "https://github.com/petabyt/clanker-rkqemu",
-     "score": 29,
+     "score": 30,
      "by": "petabyt",
      "time": 1795927941,
      "comments": 8
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T09:33:55.852745+00:00",
+   "fetched_at": "2026-11-29T10:04:02.181116+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T09:33:57.706266+00:00",
+   "fetched_at": "2026-11-29T10:04:04.147213+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14236,
+     "stars": 14237,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7669,
+     "stars": 7718,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3378,
+     "stars": 3384,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3286,
+     "stars": 3302,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3160,
+     "stars": 3170,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,15 +211,15 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2906,
+     "stars": 2918,
      "language": "Swift",
-     "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
     },
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2012,
+     "stars": 2022,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,14 +243,14 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T09:33:58.221977+00:00",
+   "fetched_at": "2026-11-29T10:04:04.695855+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 118,
+     "reactions": 119,
      "comments": 53,
      "published_at": "2026-11-25T14:05:36Z"
     },
@@ -306,14 +306,14 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 102,
-     "comments": 79,
+     "reactions": 103,
+     "comments": 80,
      "published_at": "2026-11-26T08:03:09Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T09:33:58.386893+00:00",
+   "fetched_at": "2026-11-29T10:04:04.839372+00:00",
    "stale": false,
    "items": [
     {
