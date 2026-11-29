@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T10:34:11.381247+00:00",
+ "generated_at": "2026-11-29T11:04:17.504475+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T10:34:06.821368+00:00",
+   "fetched_at": "2026-11-29T11:04:13.082374+00:00",
    "stale": false,
    "items": [
-    {
-     "id": 50684400,
-     "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-     "url": "https://www.attentionshoppers.net/",
-     "score": 304,
-     "by": "ChrisArchitect",
-     "time": 1795919063,
-     "comments": 78
-    },
     {
      "id": 50685643,
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "url": "https://arxiv.org/abs/2609.37693",
-     "score": 69,
+     "score": 83,
      "by": "peter_d_sherman",
      "time": 1795935505,
-     "comments": 22
+     "comments": 25
+    },
+    {
+     "id": 50684400,
+     "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+     "url": "https://www.attentionshoppers.net/",
+     "score": 315,
+     "by": "ChrisArchitect",
+     "time": 1795919063,
+     "comments": 80
     },
     {
      "id": 50686093,
      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-     "score": 36,
+     "score": 73,
      "by": "Alien1Being",
      "time": 1795941703,
-     "comments": 13
+     "comments": 29
     },
     {
      "id": 50629853,
      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-     "score": 47,
+     "score": 56,
      "by": "speckx",
      "time": 1795535032,
-     "comments": 26
+     "comments": 31
     },
     {
      "id": 50683972,
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-     "score": 127,
+     "score": 141,
      "by": "xadz",
      "time": 1795914872,
-     "comments": 49
+     "comments": 51
     },
     {
      "id": 50641990,
      "title": "Optimizing Rustc's next trait solver",
      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "score": 130,
+     "score": 137,
      "by": "g0xA52A2A",
      "time": 1795613038,
      "comments": 11
     },
     {
-     "id": 50681616,
-     "title": "Show HN: I made a tiny live replica of SFO",
-     "url": "https://tinysfo.com/",
-     "score": 475,
-     "by": "eiiot",
-     "time": 1795897177,
-     "comments": 141
-    },
-    {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 326,
+     "score": 335,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 143
+     "comments": 145
+    },
+    {
+     "id": 50681616,
+     "title": "Show HN: I made a tiny live replica of SFO",
+     "url": "https://tinysfo.com/",
+     "score": 480,
+     "by": "eiiot",
+     "time": 1795897177,
+     "comments": 142
+    },
+    {
+     "id": 50686078,
+     "title": "Get a Cable Modem Go to Jail (1999)",
+     "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+     "score": 11,
+     "by": "romania1",
+     "time": 1795941469,
+     "comments": 3
     },
     {
      "id": 50685334,
      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-     "score": 52,
+     "score": 57,
      "by": "xenophonf",
      "time": 1795931008,
-     "comments": 17
+     "comments": 20
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 436,
+     "score": 446,
      "by": "tombakerbuilds",
      "time": 1795896457,
-     "comments": 239
+     "comments": 243
     },
     {
-     "id": 50646798,
-     "title": "Guitar Hero, but for Hand Bells",
-     "url": "https://dingdonghero.com",
-     "score": 38,
-     "by": "devbytes",
-     "time": 1795637104,
-     "comments": 6
-    },
-    {
-     "id": 50682381,
-     "title": "The importance of understanding what the fuck is going on",
-     "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 404,
-     "by": "notfried",
-     "time": 1795902096,
-     "comments": 272
+     "id": 50652028,
+     "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+     "url": "https://akkartik.name/post/straumli",
+     "score": 4,
+     "by": "akkartik",
+     "time": 1795673298,
+     "comments": 0
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T10:34:08.122618+00:00",
+   "fetched_at": "2026-11-29T11:04:14.417828+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T10:34:10.082063+00:00",
+   "fetched_at": "2026-11-29T11:04:16.295518+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14242,
+     "stars": 14244,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7778,
+     "stars": 7831,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3396,
+     "stars": 3404,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3391,
+     "stars": 3393,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3317,
+     "stars": 3333,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3177,
+     "stars": 3191,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2935,
+     "stars": 2943,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2035,
+     "stars": 2056,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T10:34:10.647460+00:00",
+   "fetched_at": "2026-11-29T11:04:16.856662+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 119,
-     "comments": 53,
+     "comments": 54,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T10:34:10.793619+00:00",
+   "fetched_at": "2026-11-29T11:04:16.959373+00:00",
    "stale": false,
    "items": [
     {
