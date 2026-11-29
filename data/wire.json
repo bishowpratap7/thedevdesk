@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T00:02:02.761982+00:00",
+ "generated_at": "2026-11-29T00:32:08.223937+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T00:01:58.883951+00:00",
+   "fetched_at": "2026-11-29T00:32:04.539982+00:00",
    "stale": false,
    "items": [
     {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 80,
+     "score": 104,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 38
-    },
-    {
-     "id": 50676723,
-     "title": "Audible removes download option for purchased audiobooks",
-     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 1006,
-     "by": "DeepLogin",
-     "time": 1795866687,
-     "comments": 405
+     "comments": 43
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 219,
+     "score": 241,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 90
+     "comments": 93
+    },
+    {
+     "id": 50676723,
+     "title": "Audible removes download option for purchased audiobooks",
+     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+     "score": 1037,
+     "by": "DeepLogin",
+     "time": 1795866687,
+     "comments": 411
     },
     {
      "id": 50676390,
      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 887,
+     "score": 893,
      "by": "abedelez",
      "time": 1795862260,
-     "comments": 335
+     "comments": 342
     },
     {
      "id": 50679708,
      "title": "Computer Disease (2020)",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 181,
+     "score": 189,
      "by": "jvanderbot",
      "time": 1795885945,
-     "comments": 68
-    },
-    {
-     "id": 50678901,
-     "title": "Silently degrading the model's capabilities is sabotage",
-     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 568,
-     "by": "tosh",
-     "time": 1795881354,
-     "comments": 221
-    },
-    {
-     "id": 50680175,
-     "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "score": 140,
-     "by": "dboreham",
-     "time": 1795888433,
-     "comments": 82
+     "comments": 71
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 214,
+     "score": 238,
      "by": "tombakerbuilds",
      "time": 1795896457,
-     "comments": 154
+     "comments": 160
+    },
+    {
+     "id": 50678901,
+     "title": "Silently degrading the model's capabilities is sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "score": 594,
+     "by": "tosh",
+     "time": 1795881354,
+     "comments": 237
+    },
+    {
+     "id": 50680175,
+     "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+     "score": 147,
+     "by": "dboreham",
+     "time": 1795888433,
+     "comments": 87
     },
     {
      "id": 50682897,
      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
      "url": "https://github.com/Zabaca/peat",
-     "score": 10,
+     "score": 16,
      "by": "uptownhr",
      "time": 1795905560,
-     "comments": 0
-    },
-    {
-     "id": 50658063,
-     "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-     "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-     "score": 40,
-     "by": "rgoomar",
-     "time": 1795717521,
-     "comments": 3
-    },
-    {
-     "id": 50637487,
-     "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-     "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-     "score": 64,
-     "by": "zdw",
-     "time": 1795572392,
-     "comments": 24
+     "comments": 4
     },
     {
      "id": 50681878,
      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-     "score": 19,
+     "score": 26,
      "by": "simonebrunozzi",
      "time": 1795898858,
-     "comments": 15
+     "comments": 17
+    },
+    {
+     "id": 50658063,
+     "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+     "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+     "score": 44,
+     "by": "rgoomar",
+     "time": 1795717521,
+     "comments": 3
+    },
+    {
+     "id": 50682132,
+     "title": "Show HN: Archive95, an independent archive of the early web",
+     "url": "https://archive95.net/",
+     "score": 28,
+     "by": "WumboSpasm",
+     "time": 1795900671,
+     "comments": 5
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T00:02:00.667000+00:00",
+   "fetched_at": "2026-11-29T00:32:06.322940+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T00:02:01.825404+00:00",
+   "fetched_at": "2026-11-29T00:32:07.338366+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14168,
+     "stars": 14172,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 6889,
+     "stars": 6918,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3383,
+     "stars": 3384,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3262,
+     "stars": 3267,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 2961,
+     "stars": 2970,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 2947,
+     "stars": 2961,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2611,
+     "stars": 2621,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -225,25 +225,25 @@
      "created_at": "2026-11-27T15:24:42Z"
     },
     {
+     "full_name": "DeadInternetStudios/100x-engineer-skill",
+     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+     "stars": 1773,
+     "language": "JavaScript",
+     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+     "created_at": "2026-11-23T11:06:07Z"
+    },
+    {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
      "stars": 1772,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
-    },
-    {
-     "full_name": "DeadInternetStudios/100x-engineer-skill",
-     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1762,
-     "language": "JavaScript",
-     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-     "created_at": "2026-11-23T11:06:07Z"
     }
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T00:02:02.239378+00:00",
+   "fetched_at": "2026-11-29T00:32:07.692213+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T00:02:02.303386+00:00",
+   "fetched_at": "2026-11-29T00:32:07.750313+00:00",
    "stale": false,
    "items": [
     {
