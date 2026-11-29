@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T14:35:10.454100+00:00",
+ "generated_at": "2026-11-29T15:05:15.033152+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T14:35:04.845592+00:00",
+   "fetched_at": "2026-11-29T15:05:12.043927+00:00",
    "stale": false,
    "items": [
     {
      "id": 50686688,
      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 262,
+     "score": 291,
      "by": "bloopernova",
      "time": 1795949191,
-     "comments": 116
-    },
-    {
-     "id": 50687817,
-     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-     "url": "https://pequalnp.com/pnp",
-     "score": 37,
-     "by": "whatisthiseven",
-     "time": 1795959784,
-     "comments": 20
+     "comments": 134
     },
     {
      "id": 50678153,
      "title": "Disk Utility needs loving care and attention",
      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-     "score": 48,
+     "score": 62,
      "by": "zdw",
      "time": 1795876665,
-     "comments": 9
+     "comments": 17
     },
     {
      "id": 50687448,
      "title": "Borland's DOS compilers, rebuilt from their own binaries",
      "url": "https://github.com/abedegno/borland-reborn",
-     "score": 40,
+     "score": 54,
      "by": "frostbyte7",
      "time": 1795956699,
-     "comments": 4
+     "comments": 10
+    },
+    {
+     "id": 50687817,
+     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+     "url": "https://pequalnp.com/pnp",
+     "score": 54,
+     "by": "whatisthiseven",
+     "time": 1795959784,
+     "comments": 41
     },
     {
      "id": 50687973,
      "title": "Google account banned due to Gemini usage",
      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-     "score": 68,
+     "score": 140,
      "by": "tarr11",
      "time": 1795960867,
-     "comments": 29
+     "comments": 86
     },
     {
      "id": 50685643,
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "url": "https://arxiv.org/abs/2609.37693",
-     "score": 145,
+     "score": 154,
      "by": "peter_d_sherman",
      "time": 1795935505,
-     "comments": 46
+     "comments": 47
     },
     {
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 383,
+     "score": 397,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 100
+     "comments": 102
     },
     {
      "id": 50686078,
      "title": "Get a Cable Modem Go to Jail (1999)",
      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-     "score": 88,
+     "score": 94,
      "by": "romania1",
      "time": 1795941469,
-     "comments": 41
-    },
-    {
-     "id": 50652028,
-     "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-     "url": "https://akkartik.name/post/straumli",
-     "score": 53,
-     "by": "akkartik",
-     "time": 1795673298,
-     "comments": 19
+     "comments": 47
     },
     {
      "id": 50678242,
      "title": "An exhaustive review of design tool hover areas",
      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-     "score": 19,
+     "score": 29,
      "by": "bpierre",
      "time": 1795877340,
-     "comments": 2
+     "comments": 4
+    },
+    {
+     "id": 50652028,
+     "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+     "url": "https://akkartik.name/post/straumli",
+     "score": 65,
+     "by": "akkartik",
+     "time": 1795673298,
+     "comments": 21
     },
     {
      "id": 50687017,
      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
      "url": "https://danilafe.com/blog/verifiable_language/",
-     "score": 19,
+     "score": 28,
      "by": "mpweiher",
      "time": 1795952244,
-     "comments": 3
+     "comments": 6
     },
     {
-     "id": 50629853,
-     "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-     "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-     "score": 99,
-     "by": "speckx",
-     "time": 1795535032,
-     "comments": 62
+     "id": 50687538,
+     "title": "Your family should have a shared two-factor authentication code",
+     "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+     "score": 13,
+     "by": "robin_reala",
+     "time": 1795957320,
+     "comments": 5
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T14:35:08.796887+00:00",
+   "fetched_at": "2026-11-29T15:05:13.286306+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T14:35:09.654343+00:00",
+   "fetched_at": "2026-11-29T15:05:14.201012+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14286,
+     "stars": 14295,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,31 +171,31 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 8315,
+     "stars": 8383,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
     },
     {
-     "full_name": "ProjectLeonida/mandy",
-     "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3445,
-     "language": "Python",
-     "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-     "created_at": "2026-11-23T23:54:39Z"
-    },
-    {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3443,
+     "stars": 3461,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
     },
     {
+     "full_name": "ProjectLeonida/mandy",
+     "url": "https://github.com/ProjectLeonida/mandy",
+     "stars": 3453,
+     "language": "Python",
+     "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+     "created_at": "2026-11-23T23:54:39Z"
+    },
+    {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3395,
+     "stars": 3396,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3270,
+     "stars": 3277,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3023,
+     "stars": 3031,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 2127,
+     "stars": 2142,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,14 +243,14 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T14:35:09.997683+00:00",
+   "fetched_at": "2026-11-29T15:05:14.570101+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 124,
+     "reactions": 125,
      "comments": 64,
      "published_at": "2026-11-25T14:05:36Z"
     },
@@ -282,8 +282,8 @@
      "title": "What was your win this week!?",
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
-     "reactions": 92,
-     "comments": 49,
+     "reactions": 93,
+     "comments": 50,
      "published_at": "2026-11-27T14:00:00Z"
     },
     {
@@ -298,7 +298,7 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 105,
+     "reactions": 104,
      "comments": 80,
      "published_at": "2026-11-26T08:03:09Z"
     },
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T14:35:10.052546+00:00",
+   "fetched_at": "2026-11-29T15:05:14.606319+00:00",
    "stale": false,
    "items": [
     {
