@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T04:32:56.117329+00:00",
+ "generated_at": "2026-11-29T05:02:59.467658+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T04:32:54.478241+00:00",
+   "fetched_at": "2026-11-29T05:02:57.685047+00:00",
    "stale": false,
    "items": [
     {
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 55,
+     "score": 101,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 13
-    },
-    {
-     "id": 50682659,
-     "title": "PocketBase has moved off GitHub",
-     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 246,
-     "by": "p2detar",
-     "time": 1795903935,
-     "comments": 100
+     "comments": 22
     },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 1214,
+     "score": 1240,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 462
+     "comments": 465
+    },
+    {
+     "id": 50682659,
+     "title": "PocketBase has moved off GitHub",
+     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "score": 255,
+     "by": "p2detar",
+     "time": 1795903935,
+     "comments": 107
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 356,
+     "score": 371,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 114
+     "comments": 117
     },
     {
      "id": 50641990,
      "title": "Optimizing Rustc's next trait solver",
      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "score": 28,
+     "score": 36,
      "by": "g0xA52A2A",
      "time": 1795613038,
      "comments": 0
     },
     {
-     "id": 50681509,
-     "title": "Gmail \"Send as\" ends January 2027",
-     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 328,
-     "by": "tombakerbuilds",
-     "time": 1795896457,
-     "comments": 197
-    },
-    {
      "id": 50682381,
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 204,
+     "score": 228,
      "by": "notfried",
      "time": 1795902096,
-     "comments": 131
+     "comments": 141
     },
     {
-     "id": 50676390,
-     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 944,
-     "by": "abedelez",
-     "time": 1795862260,
-     "comments": 365
-    },
-    {
-     "id": 50679708,
-     "title": "Computer Disease (2020)",
-     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 221,
-     "by": "jvanderbot",
-     "time": 1795885945,
-     "comments": 83
-    },
-    {
-     "id": 50678901,
-     "title": "Silently degrading the model's capabilities is sabotage",
-     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 720,
-     "by": "tosh",
-     "time": 1795881354,
-     "comments": 294
-    },
-    {
-     "id": 50683565,
-     "title": "Lua as a Query Language",
-     "url": "https://remy.wang/blog/lua-ql.html",
-     "score": 46,
-     "by": "remywang",
-     "time": 1795910946,
-     "comments": 14
+     "id": 50681509,
+     "title": "Gmail \"Send as\" ends January 2027",
+     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "score": 341,
+     "by": "tombakerbuilds",
+     "time": 1795896457,
+     "comments": 204
     },
     {
      "id": 50683972,
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-     "score": 16,
+     "score": 24,
      "by": "xadz",
      "time": 1795914872,
+     "comments": 3
+    },
+    {
+     "id": 50683565,
+     "title": "Lua as a Query Language",
+     "url": "https://remy.wang/blog/lua-ql.html",
+     "score": 50,
+     "by": "remywang",
+     "time": 1795910946,
+     "comments": 14
+    },
+    {
+     "id": 50679708,
+     "title": "Computer Disease (2020)",
+     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+     "score": 223,
+     "by": "jvanderbot",
+     "time": 1795885945,
+     "comments": 85
+    },
+    {
+     "id": 50678901,
+     "title": "Silently degrading the model's capabilities is sabotage",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "score": 730,
+     "by": "tosh",
+     "time": 1795881354,
+     "comments": 297
+    },
+    {
+     "id": 50636799,
+     "title": "The Rise of Low Precision Floating Point",
+     "url": "https://arxiv.org/abs/2611.00301",
+     "score": 8,
+     "by": "matt_d",
+     "time": 1795565874,
      "comments": 0
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T04:32:55.374370+00:00",
+   "fetched_at": "2026-11-29T05:02:58.593224+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T04:32:55.538247+00:00",
+   "fetched_at": "2026-11-29T05:02:59.005266+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14192,
+     "stars": 14194,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7279,
+     "stars": 7319,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3386,
+     "stars": 3387,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3317,
+     "stars": 3324,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3098,
+     "stars": 3112,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3043,
+     "stars": 3050,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2775,
+     "stars": 2789,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1861,
+     "stars": 1874,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T04:32:55.917557+00:00",
+   "fetched_at": "2026-11-29T05:02:59.355490+00:00",
    "stale": false,
    "items": [
     {
@@ -259,7 +259,7 @@
      "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
      "author": "Sylwia Laskowska",
      "reactions": 168,
-     "comments": 104,
+     "comments": 105,
      "published_at": "2026-11-25T08:29:06Z"
     },
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
      "reactions": 102,
-     "comments": 75,
+     "comments": 76,
      "published_at": "2026-11-26T08:03:09Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T04:32:55.970371+00:00",
+   "fetched_at": "2026-11-29T05:02:59.394246+00:00",
    "stale": false,
    "items": [
     {
