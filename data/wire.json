@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T08:03:40.252232+00:00",
+ "generated_at": "2026-11-29T08:33:46.387118+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T08:03:35.329488+00:00",
+   "fetched_at": "2026-11-29T08:33:41.645929+00:00",
    "stale": false,
    "items": [
     {
      "id": 50684400,
      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "score": 233,
+     "score": 245,
      "by": "ChrisArchitect",
      "time": 1795919063,
-     "comments": 64
-    },
-    {
-     "id": 50685334,
-     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-     "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-     "score": 36,
-     "by": "xenophonf",
-     "time": 1795931008,
-     "comments": 6
+     "comments": 66
     },
     {
      "id": 50685643,
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "url": "https://arxiv.org/abs/2609.37693",
-     "score": 17,
+     "score": 27,
      "by": "peter_d_sherman",
      "time": 1795935505,
      "comments": 3
     },
     {
+     "id": 50685334,
+     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+     "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+     "score": 42,
+     "by": "xenophonf",
+     "time": 1795931008,
+     "comments": 8
+    },
+    {
      "id": 50656350,
      "title": "People who refuse to let their gadgets die",
      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-     "score": 39,
+     "score": 46,
      "by": "FinnLobsien",
      "time": 1795707246,
-     "comments": 22
-    },
-    {
-     "id": 50641990,
-     "title": "Optimizing Rustc's next trait solver",
-     "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "score": 94,
-     "by": "g0xA52A2A",
-     "time": 1795613038,
-     "comments": 6
+     "comments": 31
     },
     {
      "id": 50682381,
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 334,
+     "score": 357,
      "by": "notfried",
      "time": 1795902096,
-     "comments": 197
+     "comments": 205
+    },
+    {
+     "id": 50641990,
+     "title": "Optimizing Rustc's next trait solver",
+     "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+     "score": 99,
+     "by": "g0xA52A2A",
+     "time": 1795613038,
+     "comments": 7
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 449,
+     "score": 456,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 129
-    },
-    {
-     "id": 50682659,
-     "title": "PocketBase has moved off GitHub",
-     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 298,
-     "by": "p2detar",
-     "time": 1795903935,
-     "comments": 128
+     "comments": 132
     },
     {
      "id": 50683972,
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-     "score": 79,
+     "score": 89,
      "by": "xadz",
      "time": 1795914872,
-     "comments": 29
+     "comments": 36
     },
     {
-     "id": 50681509,
-     "title": "Gmail \"Send as\" ends January 2027",
-     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 397,
-     "by": "tombakerbuilds",
-     "time": 1795896457,
-     "comments": 218
+     "id": 50682659,
+     "title": "PocketBase has moved off GitHub",
+     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "score": 301,
+     "by": "p2detar",
+     "time": 1795903935,
+     "comments": 134
     },
     {
      "id": 50646798,
      "title": "Guitar Hero, but for Hand Bells",
      "url": "https://dingdonghero.com",
-     "score": 24,
+     "score": 29,
      "by": "devbytes",
      "time": 1795637104,
-     "comments": 3
+     "comments": 5
     },
     {
-     "id": 50685105,
-     "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-     "url": "https://github.com/petabyt/clanker-rkqemu",
-     "score": 23,
-     "by": "petabyt",
-     "time": 1795927941,
-     "comments": 6
+     "id": 50681509,
+     "title": "Gmail \"Send as\" ends January 2027",
+     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "score": 408,
+     "by": "tombakerbuilds",
+     "time": 1795896457,
+     "comments": 224
+    },
+    {
+     "id": 50636799,
+     "title": "The Rise of Low Precision Floating Point",
+     "url": "https://arxiv.org/abs/2611.00301",
+     "score": 35,
+     "by": "matt_d",
+     "time": 1795565874,
+     "comments": 5
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T08:03:37.074499+00:00",
+   "fetched_at": "2026-11-29T08:33:42.911035+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T08:03:38.894612+00:00",
+   "fetched_at": "2026-11-29T08:33:44.839420+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14220,
+     "stars": 14224,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7528,
+     "stars": 7571,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3360,
+     "stars": 3364,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3226,
+     "stars": 3243,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3123,
+     "stars": 3139,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2866,
+     "stars": 2878,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1944,
+     "stars": 1968,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T08:03:39.600305+00:00",
+   "fetched_at": "2026-11-29T08:33:45.394483+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T08:03:39.687741+00:00",
+   "fetched_at": "2026-11-29T08:33:45.548603+00:00",
    "stale": false,
    "items": [
     {
