@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-29T02:32:42.173822+00:00",
+ "generated_at": "2026-11-29T03:02:46.077935+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T02:32:39.778032+00:00",
+   "fetched_at": "2026-11-29T03:02:43.590671+00:00",
    "stale": false,
    "items": [
     {
      "id": 50682659,
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "score": 197,
+     "score": 207,
      "by": "p2detar",
      "time": 1795903935,
-     "comments": 80
+     "comments": 89
     },
     {
      "id": 50676723,
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "score": 1131,
+     "score": 1155,
      "by": "DeepLogin",
      "time": 1795866687,
-     "comments": 440
+     "comments": 445
     },
     {
      "id": 50681616,
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "score": 314,
+     "score": 328,
      "by": "eiiot",
      "time": 1795897177,
-     "comments": 105
+     "comments": 108
     },
     {
      "id": 50682381,
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "score": 107,
+     "score": 128,
      "by": "notfried",
      "time": 1795902096,
-     "comments": 54
+     "comments": 73
     },
     {
      "id": 50683565,
      "title": "Lua as a Query Language",
      "url": "https://remy.wang/blog/lua-ql.html",
-     "score": 25,
+     "score": 36,
      "by": "remywang",
      "time": 1795910946,
-     "comments": 7
-    },
-    {
-     "id": 50676390,
-     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "score": 920,
-     "by": "abedelez",
-     "time": 1795862260,
-     "comments": 359
+     "comments": 8
     },
     {
      "id": 50681509,
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "score": 284,
+     "score": 301,
      "by": "tombakerbuilds",
      "time": 1795896457,
-     "comments": 185
+     "comments": 191
     },
     {
-     "id": 50679708,
-     "title": "Computer Disease (2020)",
-     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "score": 204,
-     "by": "jvanderbot",
-     "time": 1795885945,
-     "comments": 78
+     "id": 50676390,
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "score": 925,
+     "by": "abedelez",
+     "time": 1795862260,
+     "comments": 359
     },
     {
      "id": 50682897,
      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
      "url": "https://github.com/Zabaca/peat",
-     "score": 42,
+     "score": 46,
      "by": "uptownhr",
      "time": 1795905560,
      "comments": 8
     },
     {
+     "id": 50679708,
+     "title": "Computer Disease (2020)",
+     "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+     "score": 207,
+     "by": "jvanderbot",
+     "time": 1795885945,
+     "comments": 78
+    },
+    {
      "id": 50678901,
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "score": 660,
+     "score": 680,
      "by": "tosh",
      "time": 1795881354,
-     "comments": 269
+     "comments": 279
     },
     {
      "id": 50680175,
      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "score": 159,
+     "score": 162,
      "by": "dboreham",
      "time": 1795888433,
-     "comments": 96
+     "comments": 98
     },
     {
      "id": 50682132,
      "title": "Show HN: Archive95, an independent archive of the early web",
      "url": "https://archive95.net/",
-     "score": 64,
+     "score": 69,
      "by": "WumboSpasm",
      "time": 1795900671,
-     "comments": 9
+     "comments": 11
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T02:32:40.770379+00:00",
+   "fetched_at": "2026-11-29T03:02:44.533426+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T02:32:41.644800+00:00",
+   "fetched_at": "2026-11-29T03:02:45.449781+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "Marvisak/VIctory",
      "url": "https://github.com/Marvisak/VIctory",
-     "stars": 14177,
+     "stars": 14178,
      "language": "Rust",
      "description": "An attempt at running GTA VI on PC",
      "created_at": "2026-11-23T21:47:25Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 7114,
+     "stars": 7163,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "ProjectLeonida/mandy",
      "url": "https://github.com/ProjectLeonida/mandy",
-     "stars": 3289,
+     "stars": 3294,
      "language": "Python",
      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
      "created_at": "2026-11-23T23:54:39Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3033,
+     "stars": 3049,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3005,
+     "stars": 3012,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 2703,
+     "stars": 2729,
      "language": "Swift",
      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DeadInternetStudios/100x-engineer-skill",
      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-     "stars": 1815,
+     "stars": 1823,
      "language": "JavaScript",
      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
      "created_at": "2026-11-23T11:06:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T02:32:41.956922+00:00",
+   "fetched_at": "2026-11-29T03:02:45.834393+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 114,
-     "comments": 49,
+     "comments": 50,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -306,14 +306,14 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 101,
+     "reactions": 102,
      "comments": 75,
      "published_at": "2026-11-26T08:03:09Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T02:32:42.096227+00:00",
+   "fetched_at": "2026-11-29T03:02:45.943273+00:00",
    "stale": false,
    "items": [
     {
