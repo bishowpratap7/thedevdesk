@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T22:06:33.293804+00:00",
+ "generated_at": "2026-11-29T22:06:47.393678+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-29T22:06:29.901838+00:00",
+   "fetched_at": "2026-11-29T22:06:43.321756+00:00",
    "stale": false,
    "items": [
     {
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-29T22:06:31.240161+00:00",
+   "fetched_at": "2026-11-29T22:06:45.137616+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-29T22:06:32.252443+00:00",
+   "fetched_at": "2026-11-29T22:06:46.159654+00:00",
    "stale": false,
    "items": [
     {
@@ -171,7 +171,7 @@
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9180,
+     "stars": 9182,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 1867,
+     "stars": 1868,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-29T22:06:32.786228+00:00",
+   "fetched_at": "2026-11-29T22:06:46.491035+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-29T22:06:32.846171+00:00",
+   "fetched_at": "2026-11-29T22:06:46.794573+00:00",
    "stale": false,
    "items": [
     {
