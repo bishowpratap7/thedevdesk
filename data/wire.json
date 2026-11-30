@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-30T18:11:23.598920+00:00",
+ "generated_at": "2026-11-30T18:11:43.300517+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T18:11:18.865338+00:00",
+   "fetched_at": "2026-11-30T18:11:36.431620+00:00",
    "stale": false,
    "items": [
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 474,
+     "score": 476,
      "by": "rreyes1979",
      "time": 1796041487,
      "comments": 262
@@ -18,7 +18,7 @@
      "id": 50699217,
      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
      "url": "https://weights-as-code.pages.dev/",
-     "score": 370,
+     "score": 372,
      "by": "umjunsik132",
      "time": 1796043619,
      "comments": 124
@@ -27,7 +27,7 @@
      "id": 50701430,
      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-     "score": 57,
+     "score": 58,
      "by": "lumpa",
      "time": 1796053925,
      "comments": 32
@@ -36,7 +36,7 @@
      "id": 50698834,
      "title": "Roc version 0.1.0, eight years in the making",
      "url": "https://rtfeldman.com/roc-0.1.0",
-     "score": 326,
+     "score": 327,
      "by": "DrDeadCrash",
      "time": 1796040941,
      "comments": 62
@@ -54,7 +54,7 @@
      "id": 50699391,
      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-     "score": 169,
+     "score": 170,
      "by": "josefinaspidlen",
      "time": 1796044532,
      "comments": 15
@@ -108,7 +108,7 @@
      "id": 50698780,
      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
      "url": "https://github.com/0xSufi/fieldforge",
-     "score": 57,
+     "score": 58,
      "by": "binyu",
      "time": 1796040344,
      "comments": 6
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T18:11:20.224978+00:00",
+   "fetched_at": "2026-11-30T18:11:37.988403+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T18:11:22.355359+00:00",
+   "fetched_at": "2026-11-30T18:11:39.520164+00:00",
    "stale": false,
    "items": [
     {
@@ -227,7 +227,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 1832,
+     "stars": 1833,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T18:11:22.969901+00:00",
+   "fetched_at": "2026-11-30T18:11:40.135189+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T18:11:23.062884+00:00",
+   "fetched_at": "2026-11-30T18:11:40.186187+00:00",
    "stale": false,
    "items": [
     {
