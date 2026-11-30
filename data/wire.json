@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-30T16:10:54.713521+00:00",
+ "generated_at": "2026-11-30T16:41:02.274462+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T16:10:49.783862+00:00",
+   "fetched_at": "2026-11-30T16:40:56.791622+00:00",
    "stale": false,
    "items": [
     {
      "id": 50699217,
      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
      "url": "https://weights-as-code.pages.dev/",
-     "score": 257,
+     "score": 293,
      "by": "umjunsik132",
      "time": 1796043619,
-     "comments": 74
-    },
-    {
-     "id": 50698834,
-     "title": "Roc version 0.1.0, eight years in the making",
-     "url": "https://rtfeldman.com/roc-0.1.0",
-     "score": 221,
-     "by": "DrDeadCrash",
-     "time": 1796040941,
-     "comments": 36
-    },
-    {
-     "id": 50699391,
-     "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-     "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-     "score": 84,
-     "by": "josefinaspidlen",
-     "time": 1796044532,
-     "comments": 3
+     "comments": 87
     },
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 258,
+     "score": 296,
      "by": "rreyes1979",
      "time": 1796041487,
-     "comments": 205
+     "comments": 213
+    },
+    {
+     "id": 50698834,
+     "title": "Roc version 0.1.0, eight years in the making",
+     "url": "https://rtfeldman.com/roc-0.1.0",
+     "score": 257,
+     "by": "DrDeadCrash",
+     "time": 1796040941,
+     "comments": 43
+    },
+    {
+     "id": 50699391,
+     "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+     "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+     "score": 111,
+     "by": "josefinaspidlen",
+     "time": 1796044532,
+     "comments": 5
     },
     {
      "id": 50699057,
      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-     "score": 94,
+     "score": 106,
      "by": "Eamarvac",
      "time": 1796042517,
-     "comments": 16
+     "comments": 19
     },
     {
      "id": 50698797,
      "title": "People report Claude sabotages any ML-related projects/tasks",
      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-     "score": 612,
+     "score": 692,
      "by": "nvmdbljstm",
      "time": 1796040568,
-     "comments": 197
+     "comments": 226
     },
     {
-     "id": 50697631,
-     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-     "url": null,
-     "score": 639,
-     "by": "spichakovda",
-     "time": 1796030921,
-     "comments": 196
+     "id": 50701110,
+     "title": "Self-improving software is inevitable",
+     "url": "https://boristane.com/blog/self-improving-software-is-inevitable/",
+     "score": 21,
+     "by": "tmach32",
+     "time": 1796052821,
+     "comments": 11
     },
     {
      "id": 50700773,
      "title": "The TV Mahjong Game: Straight and to the Point",
      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-     "score": 12,
+     "score": 20,
      "by": "nicole_express",
      "time": 1796051199,
      "comments": 0
     },
     {
-     "id": 50699102,
-     "title": "Letter to a Junior Technical Writer",
-     "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
-     "score": 36,
-     "by": "eigenBasis",
-     "time": 1796042902,
-     "comments": 18
-    },
-    {
      "id": 50698780,
      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
      "url": "https://github.com/0xSufi/fieldforge",
-     "score": 35,
+     "score": 44,
      "by": "binyu",
      "time": 1796040344,
      "comments": 4
     },
     {
-     "id": 50681949,
-     "title": "Zen of Palm (2003) [pdf]",
-     "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-     "score": 56,
-     "by": "firloop",
-     "time": 1795899423,
-     "comments": 9
-    },
-    {
      "id": 50695539,
      "title": "Sudoku's Hidden Rule",
      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-     "score": 378,
+     "score": 387,
      "by": "multifasciatus",
      "time": 1796010588,
-     "comments": 176
+     "comments": 179
+    },
+    {
+     "id": 50701050,
+     "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+     "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+     "score": 30,
+     "by": "CGMthrowaway",
+     "time": 1796052616,
+     "comments": 13
+    },
+    {
+     "id": 50699325,
+     "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
+     "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
+     "score": 35,
+     "by": "mofosyne",
+     "time": 1796044172,
+     "comments": 32
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T16:10:51.074500+00:00",
+   "fetched_at": "2026-11-30T16:40:58.372283+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T16:10:53.194496+00:00",
+   "fetched_at": "2026-11-30T16:41:00.485147+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10485,
+     "stars": 10512,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4039,
+     "stars": 4048,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4029,
+     "stars": 4039,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3930,
+     "stars": 3941,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3397,
+     "stars": 3398,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3033,
+     "stars": 3059,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1951,
+     "stars": 1955,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1921,
+     "stars": 1926,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 1811,
+     "stars": 1816,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1799,
+     "stars": 1800,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T16:10:53.876427+00:00",
+   "fetched_at": "2026-11-30T16:41:01.167560+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 150,
-     "comments": 83,
+     "comments": 85,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -259,7 +259,7 @@
      "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
      "author": "Sylwia Laskowska",
      "reactions": 179,
-     "comments": 114,
+     "comments": 115,
      "published_at": "2026-11-25T08:29:06Z"
     },
     {
@@ -283,7 +283,7 @@
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
      "reactions": 116,
-     "comments": 95,
+     "comments": 98,
      "published_at": "2026-11-26T08:03:09Z"
     },
     {
@@ -306,14 +306,14 @@
      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
      "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
      "author": "xulingfeng",
-     "reactions": 110,
-     "comments": 136,
+     "reactions": 115,
+     "comments": 137,
      "published_at": "2026-11-26T08:16:05Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T16:10:54.050182+00:00",
+   "fetched_at": "2026-11-30T16:41:01.528265+00:00",
    "stale": false,
    "items": [
     {
