@@ -1,90 +1,99 @@
 {
- "generated_at": "2026-11-30T09:39:21.903428+00:00",
+ "generated_at": "2026-11-30T10:09:26.715275+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T09:39:18.790969+00:00",
+   "fetched_at": "2026-11-30T10:09:23.619438+00:00",
    "stale": false,
    "items": [
     {
      "id": 50695539,
      "title": "Sudoku's Hidden Rule",
      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-     "score": 222,
+     "score": 235,
      "by": "multifasciatus",
      "time": 1796010588,
-     "comments": 98
+     "comments": 107
     },
     {
      "id": 50676130,
      "title": "The state of Rust allocators in 2026: stabilised",
      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-     "score": 89,
+     "score": 95,
      "by": "fanf2",
      "time": 1795858929,
-     "comments": 16
+     "comments": 20
     },
     {
      "id": 50693569,
      "title": "Post-quantum encryption adoption",
      "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 266,
+     "score": 274,
      "by": "mfiguiere",
      "time": 1795995108,
-     "comments": 127
+     "comments": 129
     },
     {
      "id": 50693649,
      "title": "Claude and I found a dwarf planet candidate",
      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 356,
+     "score": 371,
      "by": "nhatcher",
      "time": 1795995577,
-     "comments": 144
+     "comments": 147
+    },
+    {
+     "id": 50697631,
+     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+     "url": null,
+     "score": 30,
+     "by": "spichakovda",
+     "time": 1796030921,
+     "comments": 2
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 405,
+     "score": 412,
      "by": "madflojo",
      "time": 1795971774,
-     "comments": 100
+     "comments": 103
     },
     {
      "id": 50693617,
      "title": "Self-hosted software development factory",
      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 183,
+     "score": 189,
      "by": "ingve",
      "time": 1795995379,
-     "comments": 74
+     "comments": 81
     },
     {
      "id": 50675526,
      "title": "So, how fast is numerical computation in Lean?",
      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
-     "score": 15,
+     "score": 22,
      "by": "matt_d",
      "time": 1795850916,
-     "comments": 0
+     "comments": 1
     },
     {
      "id": 50693701,
      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
      "url": "https://health.clevelandclinic.org/ozempic-babies",
-     "score": 221,
+     "score": 235,
      "by": "illidan1000",
      "time": 1795995762,
-     "comments": 185
+     "comments": 203
     },
     {
      "id": 50693623,
      "title": "Cyanobacterium can adapt to simulated Martian conditions",
      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-     "score": 96,
+     "score": 99,
      "by": "hackthemack",
      "time": 1795995414,
-     "comments": 29
+     "comments": 30
     },
     {
      "id": 50690043,
@@ -93,30 +102,21 @@
      "score": 244,
      "by": "basilgohar",
      "time": 1795973169,
-     "comments": 130
+     "comments": 131
     },
     {
-     "id": 50689903,
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "url": "https://arxiv.org/abs/2611.27425",
-     "score": 230,
-     "by": "hvp1621",
-     "time": 1795972322,
-     "comments": 73
-    },
-    {
-     "id": 50693315,
-     "title": "Banned from Google?",
-     "url": "https://bannedfromgoogle.com/",
-     "score": 560,
-     "by": "ondas",
-     "time": 1795993347,
-     "comments": 282
+     "id": 50697450,
+     "title": "AWS Launches Quick Docs, Sheets and Slides",
+     "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+     "score": 18,
+     "by": "onza",
+     "time": 1796029358,
+     "comments": 4
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T09:39:19.916513+00:00",
+   "fetched_at": "2026-11-30T10:09:24.731391+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T09:39:20.952637+00:00",
+   "fetched_at": "2026-11-30T10:09:25.843752+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10023,
+     "stars": 10052,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3906,
+     "stars": 3916,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3884,
+     "stars": 3896,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3757,
+     "stars": 3778,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3397,
+     "stars": 3398,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 2634,
+     "stars": 2669,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1902,
+     "stars": 1904,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1851,
+     "stars": 1857,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Codelab781/windows-clipboard-sync-manager",
      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-     "stars": 1835,
+     "stars": 1840,
      "language": "C#",
      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
      "created_at": "2026-11-27T15:29:52Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1771,
+     "stars": 1774,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T09:39:21.321333+00:00",
+   "fetched_at": "2026-11-30T10:09:26.189590+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T09:39:21.397007+00:00",
+   "fetched_at": "2026-11-30T10:09:26.229470+00:00",
    "stale": false,
    "items": [
     {
