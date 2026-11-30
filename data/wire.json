@@ -1,114 +1,114 @@
 {
- "generated_at": "2026-11-30T05:08:23.189635+00:00",
+ "generated_at": "2026-11-30T05:38:28.145468+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T05:08:19.306659+00:00",
+   "fetched_at": "2026-11-30T05:38:24.447589+00:00",
    "stale": false,
    "items": [
     {
      "id": 50695539,
      "title": "Sudoku's Hidden Rule",
      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-     "score": 40,
+     "score": 60,
      "by": "multifasciatus",
      "time": 1796010588,
-     "comments": 8
+     "comments": 25
     },
     {
      "id": 50693649,
      "title": "Claude and I found a dwarf planet candidate",
      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 228,
+     "score": 242,
      "by": "nhatcher",
      "time": 1795995577,
-     "comments": 103
+     "comments": 107
     },
     {
      "id": 50693569,
-     "title": "Post-Quantum Encryption Adoption",
+     "title": "Post-quantum encryption adoption",
      "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 163,
+     "score": 178,
      "by": "mfiguiere",
      "time": 1795995108,
-     "comments": 70
-    },
-    {
-     "id": 50691466,
-     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-     "score": 336,
-     "by": "bifftastic",
-     "time": 1795982042,
-     "comments": 286
+     "comments": 77
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 343,
+     "score": 353,
      "by": "madflojo",
      "time": 1795971774,
      "comments": 85
     },
     {
-     "id": 50694426,
-     "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-     "url": "https://arxiv.org/abs/2611.33896",
-     "score": 63,
-     "by": "ComputedCamp995",
-     "time": 1796000927,
-     "comments": 11
-    },
-    {
      "id": 50693617,
      "title": "Self-hosted software development factory",
      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 82,
+     "score": 93,
      "by": "ingve",
      "time": 1795995379,
-     "comments": 39
+     "comments": 41
     },
     {
      "id": 50693623,
      "title": "Cyanobacterium can adapt to simulated Martian conditions",
      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-     "score": 66,
+     "score": 69,
      "by": "hackthemack",
      "time": 1795995414,
      "comments": 19
     },
     {
+     "id": 50694650,
+     "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+     "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+     "score": 45,
+     "by": "umerf",
+     "time": 1796002811,
+     "comments": 8
+    },
+    {
+     "id": 50693701,
+     "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+     "url": "https://health.clevelandclinic.org/ozempic-babies",
+     "score": 75,
+     "by": "illidan1000",
+     "time": 1795995762,
+     "comments": 25
+    },
+    {
+     "id": 50673375,
+     "title": "Historic Great Lakes Bulker Departs for Boneyard",
+     "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+     "score": 8,
+     "by": "hermitdev",
+     "time": 1795828110,
+     "comments": 1
+    },
+    {
      "id": 50669096,
      "title": "How to Brew Solar Powered Coffee",
      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
-     "score": 36,
+     "score": 40,
      "by": "Sir_Twist",
      "time": 1795799251,
-     "comments": 20
+     "comments": 21
     },
     {
      "id": 50693315,
      "title": "Banned from Google?",
      "url": "https://bannedfromgoogle.com/",
-     "score": 393,
+     "score": 415,
      "by": "ondas",
      "time": 1795993347,
-     "comments": 185
-    },
-    {
-     "id": 50690043,
-     "title": "Nearly 2B credentials exposed in a publicly accessible database",
-     "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 216,
-     "by": "basilgohar",
-     "time": 1795973169,
-     "comments": 102
+     "comments": 189
     },
     {
      "id": 50689903,
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "url": "https://arxiv.org/abs/2611.27425",
-     "score": 210,
+     "score": 213,
      "by": "hvp1621",
      "time": 1795972322,
      "comments": 70
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T05:08:20.907078+00:00",
+   "fetched_at": "2026-11-30T05:38:25.949661+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T05:08:22.169853+00:00",
+   "fetched_at": "2026-11-30T05:38:27.210261+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9712,
+     "stars": 9736,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3805,
+     "stars": 3815,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3754,
+     "stars": 3768,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3558,
+     "stars": 3577,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 2223,
+     "stars": 2272,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1868,
+     "stars": 1872,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Codelab781/windows-clipboard-sync-manager",
      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-     "stars": 1796,
+     "stars": 1800,
      "language": "C#",
      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
      "created_at": "2026-11-27T15:29:52Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1741,
+     "stars": 1745,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T05:08:22.591990+00:00",
+   "fetched_at": "2026-11-30T05:38:27.637903+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T05:08:22.717407+00:00",
+   "fetched_at": "2026-11-30T05:38:27.680759+00:00",
    "stale": false,
    "items": [
     {
