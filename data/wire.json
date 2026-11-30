@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-30T00:07:10.433642+00:00",
+ "generated_at": "2026-11-30T00:37:17.468723+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T00:07:06.657393+00:00",
+   "fetched_at": "2026-11-30T00:37:12.272072+00:00",
    "stale": false,
    "items": [
-    {
-     "id": 50692564,
-     "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-     "score": 240,
-     "by": "nettlin",
-     "time": 1795988762,
-     "comments": 136
-    },
     {
      "id": 50690685,
      "title": "Why I can't sell you a \u20ac1 email inbox",
      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-     "score": 613,
+     "score": 632,
      "by": "amaccuish",
      "time": 1795977302,
-     "comments": 297
-    },
-    {
-     "id": 50693315,
-     "title": "Banned from Google?",
-     "url": "https://bannedfromgoogle.com/",
-     "score": 98,
-     "by": "ondas",
-     "time": 1795993347,
-     "comments": 47
-    },
-    {
-     "id": 50693623,
-     "title": "Cyanobacterium can adapt to simulated Martian conditions",
-     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-     "score": 16,
-     "by": "hackthemack",
-     "time": 1795995414,
-     "comments": 1
+     "comments": 306
     },
     {
      "id": 50693326,
      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
-     "score": 34,
+     "score": 66,
      "by": "simonebrunozzi",
      "time": 1795993390,
-     "comments": 8
+     "comments": 26
     },
     {
      "id": 50693649,
      "title": "Claude and I Found a Dwarf Planet Candidate",
      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 14,
+     "score": 35,
      "by": "nhatcher",
      "time": 1795995577,
+     "comments": 13
+    },
+    {
+     "id": 50693623,
+     "title": "Cyanobacterium can adapt to simulated Martian conditions",
+     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+     "score": 26,
+     "by": "hackthemack",
+     "time": 1795995414,
      "comments": 2
+    },
+    {
+     "id": 50692564,
+     "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "score": 272,
+     "by": "nettlin",
+     "time": 1795988762,
+     "comments": 160
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 266,
+     "score": 271,
      "by": "madflojo",
      "time": 1795971774,
-     "comments": 68
+     "comments": 71
     },
     {
-     "id": 50689903,
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "url": "https://arxiv.org/abs/2611.27425",
-     "score": 182,
-     "by": "hvp1621",
-     "time": 1795972322,
-     "comments": 67
+     "id": 50693315,
+     "title": "Banned from Google?",
+     "url": "https://bannedfromgoogle.com/",
+     "score": 153,
+     "by": "ondas",
+     "time": 1795993347,
+     "comments": 69
+    },
+    {
+     "id": 50693569,
+     "title": "Post-Quantum Encryption Adoption",
+     "url": "https://radar.cloudflare.com/post-quantum",
+     "score": 13,
+     "by": "mfiguiere",
+     "time": 1795995108,
+     "comments": 1
     },
     {
      "id": 50693617,
      "title": "Self-hosted software development factory",
      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 9,
+     "score": 17,
      "by": "ingve",
      "time": 1795995379,
-     "comments": 3
+     "comments": 11
+    },
+    {
+     "id": 50689903,
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "score": 183,
+     "by": "hvp1621",
+     "time": 1795972322,
+     "comments": 67
     },
     {
      "id": 50690043,
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 176,
+     "score": 179,
      "by": "basilgohar",
      "time": 1795973169,
-     "comments": 86
+     "comments": 90
     },
     {
-     "id": 50693574,
-     "title": "Increased Capacity Amplifies Direction",
-     "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
-     "score": 9,
-     "by": "OakNinja",
-     "time": 1795995127,
+     "id": 50671342,
+     "title": "So, I rewrote my game in C3",
+     "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+     "score": 16,
+     "by": "lerno",
+     "time": 1795811370,
      "comments": 0
-    },
-    {
-     "id": 50686688,
-     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "score": 584,
-     "by": "bloopernova",
-     "time": 1795949191,
-     "comments": 291
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T00:07:08.166020+00:00",
+   "fetched_at": "2026-11-30T00:37:15.151347+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T00:07:09.229945+00:00",
+   "fetched_at": "2026-11-30T00:37:16.309683+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9363,
+     "stars": 9407,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3690,
+     "stars": 3705,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3535,
+     "stars": 3547,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3400,
+     "stars": 3401,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3288,
+     "stars": 3311,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 1938,
+     "stars": 1954,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1836,
+     "stars": 1839,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1803,
+     "stars": 1805,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Codelab781/windows-clipboard-sync-manager",
      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-     "stars": 1766,
+     "stars": 1770,
      "language": "C#",
      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
      "created_at": "2026-11-27T15:29:52Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1721,
+     "stars": 1724,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T00:07:09.571328+00:00",
+   "fetched_at": "2026-11-30T00:37:16.634802+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T00:07:09.632823+00:00",
+   "fetched_at": "2026-11-30T00:37:16.802652+00:00",
    "stale": false,
    "items": [
     {
