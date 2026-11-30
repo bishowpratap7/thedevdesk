@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-30T20:42:17.253462+00:00",
+ "generated_at": "2026-11-30T21:12:25.278774+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T20:42:11.417017+00:00",
+   "fetched_at": "2026-11-30T21:12:20.369042+00:00",
    "stale": false,
    "items": [
+    {
+     "id": 50704996,
+     "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+     "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+     "score": 124,
+     "by": "jumploops",
+     "time": 1796067615,
+     "comments": 27
+    },
+    {
+     "id": 50705876,
+     "title": "Behringer shuts down its German development center after 37 Years",
+     "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+     "score": 34,
+     "by": "mobilio",
+     "time": 1796070908,
+     "comments": 8
+    },
     {
      "id": 50701252,
      "title": "Cryptanalytic result from Anthropic: paper title leaked",
      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-     "score": 280,
+     "score": 337,
      "by": "aklein",
      "time": 1796053296,
-     "comments": 400
-    },
-    {
-     "id": 50703563,
-     "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-     "score": 109,
-     "by": "ersinesen",
-     "time": 1796062305,
-     "comments": 70
+     "comments": 462
     },
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 668,
+     "score": 688,
      "by": "rreyes1979",
      "time": 1796041487,
-     "comments": 359
+     "comments": 367
     },
     {
      "id": 50704184,
      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-     "score": 57,
+     "score": 72,
      "by": "mfrw",
      "time": 1796064997,
-     "comments": 22
+     "comments": 29
     },
     {
      "id": 50704958,
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "url": "https://scottaaronson.blog/?p=10405",
-     "score": 29,
+     "score": 50,
      "by": "adamkurkiewicz",
      "time": 1796067484,
-     "comments": 6
-    },
-    {
-     "id": 50699217,
-     "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-     "url": "https://weights-as-code.pages.dev/",
-     "score": 424,
-     "by": "umjunsik132",
-     "time": 1796043619,
-     "comments": 142
-    },
-    {
-     "id": 50704996,
-     "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
-     "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
-     "score": 23,
-     "by": "jumploops",
-     "time": 1796067615,
-     "comments": 6
-    },
-    {
-     "id": 50703799,
-     "title": "A 5090 has more transistors than existed on the planet in 1972",
-     "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-     "score": 196,
-     "by": "piyh",
-     "time": 1796063295,
-     "comments": 78
-    },
-    {
-     "id": 50701430,
-     "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-     "score": 105,
-     "by": "lumpa",
-     "time": 1796053925,
-     "comments": 44
+     "comments": 7
     },
     {
      "id": 50705136,
      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
      "url": "https://www.crowdgpt.net/",
-     "score": 18,
+     "score": 38,
      "by": "Vxtzq",
      "time": 1796068081,
-     "comments": 4
+     "comments": 18
+    },
+    {
+     "id": 50703563,
+     "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+     "score": 127,
+     "by": "ersinesen",
+     "time": 1796062305,
+     "comments": 97
+    },
+    {
+     "id": 50699217,
+     "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+     "url": "https://weights-as-code.pages.dev/",
+     "score": 430,
+     "by": "umjunsik132",
+     "time": 1796043619,
+     "comments": 143
+    },
+    {
+     "id": 50703799,
+     "title": "A 5090 has more transistors than existed on the planet in 1972",
+     "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+     "score": 215,
+     "by": "piyh",
+     "time": 1796063295,
+     "comments": 87
     },
     {
      "id": 50699609,
      "title": "We Must Pace the Frontier, Part 2",
      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "score": 203,
+     "score": 224,
      "by": "denysvitali",
      "time": 1796045752,
-     "comments": 353
+     "comments": 391
     },
     {
-     "id": 50678290,
-     "title": "iOS on iPod Nano",
-     "url": "https://github.com/nfzerox/iOSOniPodNano",
-     "score": 86,
-     "by": "msephton",
-     "time": 1795877664,
-     "comments": 23
+     "id": 50701430,
+     "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+     "score": 112,
+     "by": "lumpa",
+     "time": 1796053925,
+     "comments": 47
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T20:42:14.415895+00:00",
+   "fetched_at": "2026-11-30T21:12:22.612486+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T20:42:16.145881+00:00",
+   "fetched_at": "2026-11-30T21:12:24.182408+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10741,
+     "stars": 10764,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4133,
+     "stars": 4143,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4081,
+     "stars": 4086,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3990,
+     "stars": 3996,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3231,
+     "stars": 3249,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 2034,
+     "stars": 2048,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 2000,
+     "stars": 2020,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 1908,
+     "stars": 1924,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Quill400/windows-image-viewer",
      "url": "https://github.com/Quill400/windows-image-viewer",
-     "stars": 1889,
+     "stars": 1911,
      "language": "C++",
      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
      "created_at": "2026-11-27T15:36:56Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T20:42:16.734613+00:00",
+   "fetched_at": "2026-11-30T21:12:24.758707+00:00",
    "stale": false,
    "items": [
     {
@@ -263,20 +263,20 @@
      "published_at": "2026-11-25T08:29:06Z"
     },
     {
+     "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+     "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+     "author": "Sylwia Laskowska",
+     "reactions": 97,
+     "comments": 34,
+     "published_at": "2026-11-30T08:33:45Z"
+    },
+    {
      "title": "What was your win this week!?",
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
      "reactions": 104,
      "comments": 56,
      "published_at": "2026-11-27T14:00:00Z"
-    },
-    {
-     "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
-     "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
-     "author": "Sylwia Laskowska",
-     "reactions": 88,
-     "comments": 32,
-     "published_at": "2026-11-30T08:33:45Z"
     },
     {
      "title": "Nostalgia and the AI Productivity Paradox",
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T20:42:16.762514+00:00",
+   "fetched_at": "2026-11-30T21:12:24.822061+00:00",
    "stale": false,
    "items": [
     {
