@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-30T13:09:55.044278+00:00",
+ "generated_at": "2026-11-30T13:10:11.310590+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T13:09:51.844338+00:00",
+   "fetched_at": "2026-11-30T13:10:06.351045+00:00",
    "stale": false,
    "items": [
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 29,
+     "score": 30,
      "by": "rreyes1979",
      "time": 1796041487,
-     "comments": 18
+     "comments": 19
     },
     {
      "id": 50698797,
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T13:09:52.892322+00:00",
+   "fetched_at": "2026-11-30T13:10:07.960207+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T13:09:54.091469+00:00",
+   "fetched_at": "2026-11-30T13:10:10.058858+00:00",
    "stale": false,
    "items": [
     {
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3844,
+     "stars": 3845,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1914,
+     "stars": 1915,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T13:09:54.495847+00:00",
+   "fetched_at": "2026-11-30T13:10:10.674707+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T13:09:54.604886+00:00",
+   "fetched_at": "2026-11-30T13:10:10.797560+00:00",
    "stale": false,
    "items": [
     {
