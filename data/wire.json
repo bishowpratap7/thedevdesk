@@ -1,69 +1,87 @@
 {
- "generated_at": "2026-11-30T15:10:40.641740+00:00",
+ "generated_at": "2026-11-30T15:40:48.010364+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T15:10:35.082329+00:00",
+   "fetched_at": "2026-11-30T15:40:42.480074+00:00",
    "stale": false,
    "items": [
     {
      "id": 50699217,
      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
      "url": "https://weights-as-code.pages.dev/",
-     "score": 184,
+     "score": 218,
      "by": "umjunsik132",
      "time": 1796043619,
-     "comments": 44
+     "comments": 59
     },
     {
      "id": 50698834,
      "title": "Roc version 0.1.0, eight years in the making",
      "url": "https://rtfeldman.com/roc-0.1.0",
-     "score": 161,
+     "score": 198,
      "by": "DrDeadCrash",
      "time": 1796040941,
-     "comments": 27
+     "comments": 33
     },
     {
      "id": 50699057,
      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-     "score": 63,
+     "score": 80,
      "by": "Eamarvac",
      "time": 1796042517,
-     "comments": 12
+     "comments": 14
     },
     {
      "id": 50698797,
      "title": "People report Claude sabotages any ML-related projects/tasks",
      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-     "score": 463,
+     "score": 529,
      "by": "nvmdbljstm",
      "time": 1796040568,
-     "comments": 154
+     "comments": 177
+    },
+    {
+     "id": 50699391,
+     "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+     "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+     "score": 40,
+     "by": "josefinaspidlen",
+     "time": 1796044532,
+     "comments": 1
     },
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 207,
+     "score": 222,
      "by": "rreyes1979",
      "time": 1796041487,
-     "comments": 177
+     "comments": 192
     },
     {
      "id": 50697631,
      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
      "url": null,
-     "score": 567,
+     "score": 600,
      "by": "spichakovda",
      "time": 1796030921,
-     "comments": 180
+     "comments": 189
+    },
+    {
+     "id": 50700582,
+     "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+     "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+     "score": 79,
+     "by": "nelsonfigueroa",
+     "time": 1796050402,
+     "comments": 60
     },
     {
      "id": 50698780,
      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
      "url": "https://github.com/0xSufi/fieldforge",
-     "score": 28,
+     "score": 30,
      "by": "binyu",
      "time": 1796040344,
      "comments": 4
@@ -72,51 +90,33 @@
      "id": 50699325,
      "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
      "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
-     "score": 14,
+     "score": 20,
      "by": "mofosyne",
      "time": 1796044172,
-     "comments": 4
-    },
-    {
-     "id": 50681949,
-     "title": "Zen of Palm (2003) [pdf]",
-     "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-     "score": 44,
-     "by": "firloop",
-     "time": 1795899423,
-     "comments": 5
+     "comments": 19
     },
     {
      "id": 50695539,
      "title": "Sudoku's Hidden Rule",
      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-     "score": 356,
+     "score": 368,
      "by": "multifasciatus",
      "time": 1796010588,
-     "comments": 167
+     "comments": 173
     },
     {
-     "id": 50676130,
-     "title": "The state of Rust allocators in 2026: stabilised",
-     "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-     "score": 159,
-     "by": "fanf2",
-     "time": 1795858929,
-     "comments": 62
-    },
-    {
-     "id": 50693569,
-     "title": "Post-quantum encryption adoption",
-     "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 364,
-     "by": "mfiguiere",
-     "time": 1795995108,
-     "comments": 187
+     "id": 50681949,
+     "title": "Zen of Palm (2003) [pdf]",
+     "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+     "score": 48,
+     "by": "firloop",
+     "time": 1795899423,
+     "comments": 8
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T15:10:36.980536+00:00",
+   "fetched_at": "2026-11-30T15:40:44.330180+00:00",
    "stale": false,
    "items": [
     {
@@ -157,37 +157,37 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T15:10:39.322225+00:00",
+   "fetched_at": "2026-11-30T15:40:46.473213+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10408,
+     "stars": 10452,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
     },
     {
-     "full_name": "nexu-io/opengame",
-     "url": "https://github.com/nexu-io/opengame",
-     "stars": 4018,
-     "language": "TypeScript",
-     "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-     "created_at": "2026-11-25T10:35:45Z"
-    },
-    {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4014,
+     "stars": 4027,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
     },
     {
+     "full_name": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "stars": 4024,
+     "language": "TypeScript",
+     "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+     "created_at": "2026-11-25T10:35:45Z"
+    },
+    {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3905,
+     "stars": 3914,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 2986,
+     "stars": 3011,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1935,
+     "stars": 1943,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1902,
+     "stars": 1910,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 1799,
+     "stars": 1807,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1794,
+     "stars": 1796,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T15:10:39.957570+00:00",
+   "fetched_at": "2026-11-30T15:40:47.075594+00:00",
    "stale": false,
    "items": [
     {
@@ -274,8 +274,8 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 70,
-     "comments": 23,
+     "reactions": 77,
+     "comments": 26,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T15:10:40.097059+00:00",
+   "fetched_at": "2026-11-30T15:40:47.255585+00:00",
    "stale": false,
    "items": [
     {
