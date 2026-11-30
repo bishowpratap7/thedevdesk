@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T23:12:49.498828+00:00",
+ "generated_at": "2026-11-30T23:13:03.972528+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T23:12:45.480949+00:00",
+   "fetched_at": "2026-11-30T23:12:59.359718+00:00",
    "stale": false,
    "items": [
     {
@@ -18,7 +18,7 @@
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
      "url": "https://cirg.org/statements/1/?dedupe",
-     "score": 29,
+     "score": 30,
      "by": "nwcs",
      "time": 1796079332,
      "comments": 8
@@ -33,6 +33,15 @@
      "comments": 607
     },
     {
+     "id": 50707904,
+     "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+     "score": 16,
+     "by": "Skrillor",
+     "time": 1796079642,
+     "comments": 1
+    },
+    {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
@@ -45,7 +54,7 @@
      "id": 50704958,
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "url": "https://scottaaronson.blog/?p=10405",
-     "score": 126,
+     "score": 127,
      "by": "adamkurkiewicz",
      "time": 1796067484,
      "comments": 38
@@ -58,15 +67,6 @@
      "by": "matanyall",
      "time": 1796073964,
      "comments": 12
-    },
-    {
-     "id": 50707904,
-     "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-     "score": 14,
-     "by": "Skrillor",
-     "time": 1796079642,
-     "comments": 1
     },
     {
      "id": 50699217,
@@ -90,19 +90,10 @@
      "id": 50699609,
      "title": "We Must Pace the Frontier, Part 2",
      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "score": 304,
+     "score": 305,
      "by": "denysvitali",
      "time": 1796045752,
-     "comments": 579
-    },
-    {
-     "id": 50706635,
-     "title": "Writing a paper is no longer a signal",
-     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-     "score": 98,
-     "by": "zdw",
-     "time": 1796074033,
-     "comments": 91
+     "comments": 580
     },
     {
      "id": 50704063,
@@ -111,12 +102,21 @@
      "score": 82,
      "by": "j4mie",
      "time": 1796064546,
-     "comments": 115
+     "comments": 116
+    },
+    {
+     "id": 50706635,
+     "title": "Writing a paper is no longer a signal",
+     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+     "score": 98,
+     "by": "zdw",
+     "time": 1796074033,
+     "comments": 93
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T23:12:47.141857+00:00",
+   "fetched_at": "2026-11-30T23:13:00.907921+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T23:12:48.692091+00:00",
+   "fetched_at": "2026-11-30T23:13:02.495145+00:00",
    "stale": false,
    "items": [
     {
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T23:12:49.096015+00:00",
+   "fetched_at": "2026-11-30T23:13:03.208516+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T23:12:49.168729+00:00",
+   "fetched_at": "2026-11-30T23:13:03.286740+00:00",
    "stale": false,
    "items": [
     {
