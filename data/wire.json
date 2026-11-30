@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-30T12:39:50.369254+00:00",
+ "generated_at": "2026-11-30T13:09:55.044278+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T12:39:46.804241+00:00",
+   "fetched_at": "2026-11-30T13:09:51.844338+00:00",
    "stale": false,
    "items": [
     {
-     "id": 50697631,
-     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-     "url": null,
-     "score": 338,
-     "by": "spichakovda",
-     "time": 1796030921,
-     "comments": 122
-    },
-    {
-     "id": 50695539,
-     "title": "Sudoku's Hidden Rule",
-     "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-     "score": 314,
-     "by": "multifasciatus",
-     "time": 1796010588,
-     "comments": 142
-    },
-    {
-     "id": 50676130,
-     "title": "The state of Rust allocators in 2026: stabilised",
-     "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-     "score": 134,
-     "by": "fanf2",
-     "time": 1795858929,
-     "comments": 46
-    },
-    {
-     "id": 50693569,
-     "title": "Post-quantum encryption adoption",
-     "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 324,
-     "by": "mfiguiere",
-     "time": 1795995108,
-     "comments": 174
+     "id": 50698903,
+     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "score": 29,
+     "by": "rreyes1979",
+     "time": 1796041487,
+     "comments": 18
     },
     {
      "id": 50698797,
      "title": "People report Claude sabotages any ML-related projects/tasks",
      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-     "score": 39,
+     "score": 132,
      "by": "nvmdbljstm",
      "time": 1796040568,
-     "comments": 12
+     "comments": 45
+    },
+    {
+     "id": 50697631,
+     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+     "url": null,
+     "score": 407,
+     "by": "spichakovda",
+     "time": 1796030921,
+     "comments": 144
+    },
+    {
+     "id": 50698834,
+     "title": "Roc version 0.1.0, eight years in the making",
+     "url": "https://rtfeldman.com/roc-0.1.0",
+     "score": 24,
+     "by": "DrDeadCrash",
+     "time": 1796040941,
+     "comments": 3
+    },
+    {
+     "id": 50695539,
+     "title": "Sudoku's Hidden Rule",
+     "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+     "score": 326,
+     "by": "multifasciatus",
+     "time": 1796010588,
+     "comments": 150
+    },
+    {
+     "id": 50676130,
+     "title": "The state of Rust allocators in 2026: stabilised",
+     "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+     "score": 138,
+     "by": "fanf2",
+     "time": 1795858929,
+     "comments": 51
+    },
+    {
+     "id": 50693569,
+     "title": "Post-quantum encryption adoption",
+     "url": "https://radar.cloudflare.com/post-quantum",
+     "score": 332,
+     "by": "mfiguiere",
+     "time": 1795995108,
+     "comments": 174
+    },
+    {
+     "id": 50698780,
+     "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+     "url": "https://github.com/0xSufi/fieldforge",
+     "score": 4,
+     "by": "binyu",
+     "time": 1796040344,
+     "comments": 0
     },
     {
      "id": 50693649,
      "title": "Claude and I found a dwarf planet candidate",
      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 415,
+     "score": 420,
      "by": "nhatcher",
      "time": 1795995577,
-     "comments": 156
-    },
-    {
-     "id": 50673685,
-     "title": "Universal 3D nanoscale assembly with DNA polycubes",
-     "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
-     "score": 13,
-     "by": "OneManHorde",
-     "time": 1795831358,
-     "comments": 1
+     "comments": 161
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 454,
+     "score": 461,
      "by": "madflojo",
      "time": 1795971774,
-     "comments": 119
+     "comments": 120
+    },
+    {
+     "id": 50673685,
+     "title": "Universal 3D nanoscale assembly with DNA polycubes",
+     "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
+     "score": 16,
+     "by": "OneManHorde",
+     "time": 1795831358,
+     "comments": 3
     },
     {
      "id": 50693617,
      "title": "Self-hosted software development factory",
      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 223,
+     "score": 232,
      "by": "ingve",
      "time": 1795995379,
-     "comments": 104
-    },
-    {
-     "id": 50670668,
-     "title": "Cloth Simulation with XBPD",
-     "url": "https://ricar.do/2026/11/26/cloth-sim.html",
-     "score": 18,
-     "by": "ricardobeat",
-     "time": 1795807314,
-     "comments": 6
-    },
-    {
-     "id": 50695689,
-     "title": "Emulator for Symbolics XL-1200 Lisp machine",
-     "url": "https://unya.github.io/xl1200-emu/",
-     "score": 55,
-     "by": "p_l",
-     "time": 1796012235,
-     "comments": 6
-    },
-    {
-     "id": 50693623,
-     "title": "Cyanobacterium can adapt to simulated Martian conditions",
-     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-     "score": 113,
-     "by": "hackthemack",
-     "time": 1795995414,
-     "comments": 38
+     "comments": 108
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T12:39:47.887648+00:00",
+   "fetched_at": "2026-11-30T13:09:52.892322+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T12:39:49.394731+00:00",
+   "fetched_at": "2026-11-30T13:09:54.091469+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10217,
+     "stars": 10243,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3974,
+     "stars": 3980,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3954,
+     "stars": 3967,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3827,
+     "stars": 3844,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3400,
+     "stars": 3399,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 2873,
+     "stars": 2902,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1878,
+     "stars": 1879,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1781,
+     "stars": 1784,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 1767,
+     "stars": 1770,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -243,15 +243,15 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T12:39:49.849193+00:00",
+   "fetched_at": "2026-11-30T13:09:54.495847+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 142,
-     "comments": 79,
+     "reactions": 144,
+     "comments": 80,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -274,7 +274,7 @@
      "title": "What was your win this week!?",
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
-     "reactions": 98,
+     "reactions": 99,
      "comments": 54,
      "published_at": "2026-11-27T14:00:00Z"
     },
@@ -295,25 +295,25 @@
      "published_at": "2026-11-25T15:26:38Z"
     },
     {
+     "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+     "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+     "author": "Sylwia Laskowska",
+     "reactions": 64,
+     "comments": 14,
+     "published_at": "2026-11-30T08:33:45Z"
+    },
+    {
      "title": "I Know It's You, But I Can't Prove It",
      "url": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
      "author": "Elmar Chavez",
      "reactions": 36,
      "comments": 21,
      "published_at": "2026-11-25T12:24:08Z"
-    },
-    {
-     "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-     "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
-     "author": "xulingfeng",
-     "reactions": 110,
-     "comments": 134,
-     "published_at": "2026-11-26T08:16:05Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T12:39:49.936074+00:00",
+   "fetched_at": "2026-11-30T13:09:54.604886+00:00",
    "stale": false,
    "items": [
     {
