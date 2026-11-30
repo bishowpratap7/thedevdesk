@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-11-30T09:09:17.501500+00:00",
+ "generated_at": "2026-11-30T09:39:21.903428+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T09:09:14.079708+00:00",
+   "fetched_at": "2026-11-30T09:39:18.790969+00:00",
    "stale": false,
    "items": [
     {
      "id": 50695539,
      "title": "Sudoku's Hidden Rule",
      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-     "score": 201,
+     "score": 222,
      "by": "multifasciatus",
      "time": 1796010588,
-     "comments": 86
+     "comments": 98
     },
     {
      "id": 50676130,
      "title": "The state of Rust allocators in 2026: stabilised",
      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-     "score": 80,
+     "score": 89,
      "by": "fanf2",
      "time": 1795858929,
-     "comments": 15
-    },
-    {
-     "id": 50693649,
-     "title": "Claude and I found a dwarf planet candidate",
-     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 348,
-     "by": "nhatcher",
-     "time": 1795995577,
-     "comments": 140
+     "comments": 16
     },
     {
      "id": 50693569,
      "title": "Post-quantum encryption adoption",
      "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 252,
+     "score": 266,
      "by": "mfiguiere",
      "time": 1795995108,
-     "comments": 123
+     "comments": 127
+    },
+    {
+     "id": 50693649,
+     "title": "Claude and I found a dwarf planet candidate",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+     "score": 356,
+     "by": "nhatcher",
+     "time": 1795995577,
+     "comments": 144
     },
     {
      "id": 50689816,
      "title": "If you want failover to work well, use it often",
      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 401,
+     "score": 405,
      "by": "madflojo",
      "time": 1795971774,
-     "comments": 95
+     "comments": 100
     },
     {
      "id": 50693617,
      "title": "Self-hosted software development factory",
      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 175,
+     "score": 183,
      "by": "ingve",
      "time": 1795995379,
-     "comments": 73
+     "comments": 74
+    },
+    {
+     "id": 50675526,
+     "title": "So, how fast is numerical computation in Lean?",
+     "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+     "score": 15,
+     "by": "matt_d",
+     "time": 1795850916,
+     "comments": 0
     },
     {
      "id": 50693701,
      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
      "url": "https://health.clevelandclinic.org/ozempic-babies",
-     "score": 204,
+     "score": 221,
      "by": "illidan1000",
      "time": 1795995762,
-     "comments": 166
+     "comments": 185
     },
     {
      "id": 50693623,
      "title": "Cyanobacterium can adapt to simulated Martian conditions",
      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-     "score": 93,
+     "score": 96,
      "by": "hackthemack",
      "time": 1795995414,
-     "comments": 26
+     "comments": 29
     },
     {
      "id": 50690043,
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 241,
+     "score": 244,
      "by": "basilgohar",
      "time": 1795973169,
-     "comments": 124
-    },
-    {
-     "id": 50673375,
-     "title": "Historic Great Lakes Bulker Departs for Boneyard",
-     "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-     "score": 18,
-     "by": "hermitdev",
-     "time": 1795828110,
-     "comments": 5
+     "comments": 130
     },
     {
      "id": 50689903,
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "url": "https://arxiv.org/abs/2611.27425",
-     "score": 228,
+     "score": 230,
      "by": "hvp1621",
      "time": 1795972322,
-     "comments": 72
+     "comments": 73
     },
     {
      "id": 50693315,
      "title": "Banned from Google?",
      "url": "https://bannedfromgoogle.com/",
-     "score": 546,
+     "score": 560,
      "by": "ondas",
      "time": 1795993347,
-     "comments": 272
+     "comments": 282
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T09:09:15.456346+00:00",
+   "fetched_at": "2026-11-30T09:39:19.916513+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T09:09:16.635911+00:00",
+   "fetched_at": "2026-11-30T09:39:20.952637+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9981,
+     "stars": 10023,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3891,
+     "stars": 3906,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3870,
+     "stars": 3884,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 3733,
+     "stars": 3757,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3398,
+     "stars": 3397,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 2596,
+     "stars": 2634,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1898,
+     "stars": 1902,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1845,
+     "stars": 1851,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Codelab781/windows-clipboard-sync-manager",
      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-     "stars": 1826,
+     "stars": 1835,
      "language": "C#",
      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
      "created_at": "2026-11-27T15:29:52Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1768,
+     "stars": 1771,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T09:09:17.005091+00:00",
+   "fetched_at": "2026-11-30T09:39:21.321333+00:00",
    "stale": false,
    "items": [
     {
@@ -306,14 +306,14 @@
      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
      "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
      "author": "xulingfeng",
-     "reactions": 108,
-     "comments": 129,
+     "reactions": 109,
+     "comments": 130,
      "published_at": "2026-11-26T08:16:05Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T09:09:17.101259+00:00",
+   "fetched_at": "2026-11-30T09:39:21.397007+00:00",
    "stale": false,
    "items": [
     {
