@@ -1,96 +1,105 @@
 {
- "generated_at": "2026-11-30T01:37:29.148256+00:00",
+ "generated_at": "2026-11-30T02:07:34.722393+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T01:37:25.274451+00:00",
+   "fetched_at": "2026-11-30T02:07:31.024320+00:00",
    "stale": false,
    "items": [
     {
      "id": 50693649,
      "title": "Claude and I found a dwarf planet candidate",
      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 97,
+     "score": 132,
      "by": "nhatcher",
      "time": 1795995577,
-     "comments": 44
-    },
-    {
-     "id": 50693623,
-     "title": "Cyanobacterium can adapt to simulated Martian conditions",
-     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-     "score": 38,
-     "by": "hackthemack",
-     "time": 1795995414,
-     "comments": 5
+     "comments": 56
     },
     {
      "id": 50693569,
      "title": "Post-Quantum Encryption Adoption",
      "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 54,
+     "score": 74,
      "by": "mfiguiere",
      "time": 1795995108,
-     "comments": 6
+     "comments": 18
     },
     {
-     "id": 50689816,
-     "title": "If you want failover to work well, use it often",
-     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "score": 294,
-     "by": "madflojo",
-     "time": 1795971774,
-     "comments": 74
-    },
-    {
-     "id": 50693315,
-     "title": "Banned from Google?",
-     "url": "https://bannedfromgoogle.com/",
-     "score": 231,
-     "by": "ondas",
-     "time": 1795993347,
-     "comments": 111
+     "id": 50693623,
+     "title": "Cyanobacterium can adapt to simulated Martian conditions",
+     "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+     "score": 46,
+     "by": "hackthemack",
+     "time": 1795995414,
+     "comments": 8
     },
     {
      "id": 50691466,
      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-     "score": 180,
+     "score": 211,
      "by": "bifftastic",
      "time": 1795982042,
-     "comments": 105
+     "comments": 144
     },
     {
-     "id": 50671342,
-     "title": "So, I rewrote my game in C3",
-     "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-     "score": 47,
-     "by": "lerno",
-     "time": 1795811370,
-     "comments": 5
-    },
-    {
-     "id": 50693390,
-     "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-     "url": "https://github.com/oxydizer/rediwm",
-     "score": 37,
-     "by": "oxydizer",
-     "time": 1795993936,
-     "comments": 8
+     "id": 50689816,
+     "title": "If you want failover to work well, use it often",
+     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "score": 297,
+     "by": "madflojo",
+     "time": 1795971774,
+     "comments": 78
     },
     {
      "id": 50693812,
      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
      "url": "https://ache.one/notes/the-us-lock-of-the-web",
-     "score": 37,
+     "score": 51,
      "by": "zdw",
      "time": 1795996497,
-     "comments": 18
+     "comments": 28
+    },
+    {
+     "id": 50671342,
+     "title": "So, I rewrote my game in C3",
+     "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+     "score": 57,
+     "by": "lerno",
+     "time": 1795811370,
+     "comments": 6
+    },
+    {
+     "id": 50693315,
+     "title": "Banned from Google?",
+     "url": "https://bannedfromgoogle.com/",
+     "score": 257,
+     "by": "ondas",
+     "time": 1795993347,
+     "comments": 120
+    },
+    {
+     "id": 50693390,
+     "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+     "url": "https://github.com/oxydizer/rediwm",
+     "score": 43,
+     "by": "oxydizer",
+     "time": 1795993936,
+     "comments": 11
+    },
+    {
+     "id": 50693617,
+     "title": "Self-hosted software development factory",
+     "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+     "score": 40,
+     "by": "ingve",
+     "time": 1795995379,
+     "comments": 19
     },
     {
      "id": 50689903,
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "url": "https://arxiv.org/abs/2611.27425",
-     "score": 192,
+     "score": 195,
      "by": "hvp1621",
      "time": 1795972322,
      "comments": 68
@@ -99,24 +108,15 @@
      "id": 50690043,
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "score": 191,
+     "score": 196,
      "by": "basilgohar",
      "time": 1795973169,
-     "comments": 93
-    },
-    {
-     "id": 50693617,
-     "title": "Self-hosted software development factory",
-     "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 33,
-     "by": "ingve",
-     "time": 1795995379,
-     "comments": 17
+     "comments": 94
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T01:37:26.785551+00:00",
+   "fetched_at": "2026-11-30T02:07:32.673994+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T01:37:27.830160+00:00",
+   "fetched_at": "2026-11-30T02:07:33.684051+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9477,
+     "stars": 9516,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 3723,
+     "stars": 3736,
      "language": "Python",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,10 +179,18 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 3593,
+     "stars": 3616,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
      "created_at": "2026-11-25T10:35:45Z"
+    },
+    {
+     "full_name": "Reukix/Reloc",
+     "url": "https://github.com/Reukix/Reloc",
+     "stars": 3403,
+     "language": "Swift",
+     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+     "created_at": "2026-11-25T17:29:48Z"
     },
     {
      "full_name": "fxceless/victory-fork",
@@ -193,17 +201,9 @@
      "created_at": "2026-11-24T18:02:37Z"
     },
     {
-     "full_name": "Reukix/Reloc",
-     "url": "https://github.com/Reukix/Reloc",
-     "stars": 3371,
-     "language": "Swift",
-     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-     "created_at": "2026-11-25T17:29:48Z"
-    },
-    {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 1997,
+     "stars": 2018,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 1843,
+     "stars": 1846,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 1808,
+     "stars": 1811,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Codelab781/windows-clipboard-sync-manager",
      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-     "stars": 1776,
+     "stars": 1777,
      "language": "C#",
      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
      "created_at": "2026-11-27T15:29:52Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZigZagBoi1/ScarlettPort",
      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-     "stars": 1728,
+     "stars": 1731,
      "language": "Rust",
      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
      "created_at": "2026-11-24T09:36:26Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T01:37:28.266063+00:00",
+   "fetched_at": "2026-11-30T02:07:34.004750+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T01:37:28.438772+00:00",
+   "fetched_at": "2026-11-30T02:07:34.083190+00:00",
    "stale": false,
    "items": [
     {
