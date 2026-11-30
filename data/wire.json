@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-11-30T22:42:43.967841+00:00",
+ "generated_at": "2026-11-30T23:12:49.498828+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T22:42:38.950282+00:00",
+   "fetched_at": "2026-11-30T23:12:45.480949+00:00",
    "stale": false,
    "items": [
     {
      "id": 50705136,
      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
      "url": "https://www.crowdgpt.net/",
-     "score": 174,
+     "score": 218,
      "by": "Vxtzq",
      "time": 1796068081,
-     "comments": 72
+     "comments": 79
     },
     {
-     "id": 50706635,
-     "title": "Writing a paper is no longer a signal",
-     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-     "score": 70,
-     "by": "zdw",
-     "time": 1796074033,
-     "comments": 47
+     "id": 50707834,
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+     "url": "https://cirg.org/statements/1/?dedupe",
+     "score": 29,
+     "by": "nwcs",
+     "time": 1796079332,
+     "comments": 8
     },
     {
      "id": 50701252,
      "title": "Cryptanalytic result from Anthropic: paper title leaked",
      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-     "score": 439,
+     "score": 467,
      "by": "aklein",
      "time": 1796053296,
-     "comments": 574
+     "comments": 607
     },
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 740,
+     "score": 751,
      "by": "rreyes1979",
      "time": 1796041487,
      "comments": 381
@@ -45,78 +45,78 @@
      "id": 50704958,
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "url": "https://scottaaronson.blog/?p=10405",
-     "score": 103,
+     "score": 126,
      "by": "adamkurkiewicz",
      "time": 1796067484,
-     "comments": 31
+     "comments": 38
     },
     {
      "id": 50706614,
      "title": "Usb2shell: Root on Linux from a USB Plug-In",
      "url": "https://usb2shell.com/",
-     "score": 29,
+     "score": 60,
      "by": "matanyall",
      "time": 1796073964,
-     "comments": 2
+     "comments": 12
     },
     {
-     "id": 50705876,
-     "title": "Behringer shuts down its German development center after 37 Years",
-     "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-     "score": 171,
-     "by": "mobilio",
-     "time": 1796070908,
-     "comments": 86
+     "id": 50707904,
+     "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+     "score": 14,
+     "by": "Skrillor",
+     "time": 1796079642,
+     "comments": 1
     },
     {
      "id": 50699217,
      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
      "url": "https://weights-as-code.pages.dev/",
-     "score": 456,
+     "score": 458,
      "by": "umjunsik132",
      "time": 1796043619,
-     "comments": 146
+     "comments": 148
+    },
+    {
+     "id": 50705876,
+     "title": "Behringer shuts down its German development center after 37 Years",
+     "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+     "score": 187,
+     "by": "mobilio",
+     "time": 1796070908,
+     "comments": 95
     },
     {
      "id": 50699609,
      "title": "We Must Pace the Frontier, Part 2",
      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "score": 293,
+     "score": 304,
      "by": "denysvitali",
      "time": 1796045752,
-     "comments": 545
+     "comments": 579
+    },
+    {
+     "id": 50706635,
+     "title": "Writing a paper is no longer a signal",
+     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+     "score": 98,
+     "by": "zdw",
+     "time": 1796074033,
+     "comments": 91
     },
     {
      "id": 50704063,
      "title": "People must remain in control of the future",
      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-     "score": 78,
+     "score": 82,
      "by": "j4mie",
      "time": 1796064546,
-     "comments": 96
-    },
-    {
-     "id": 50703799,
-     "title": "A 5090 has more transistors than existed on the planet in 1972",
-     "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-     "score": 271,
-     "by": "piyh",
-     "time": 1796063295,
-     "comments": 124
-    },
-    {
-     "id": 50704595,
-     "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-     "url": "https://devicedaw.github.io/",
-     "score": 47,
-     "by": "devicedaw",
-     "time": 1796066294,
-     "comments": 16
+     "comments": 115
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T22:42:41.519094+00:00",
+   "fetched_at": "2026-11-30T23:12:47.141857+00:00",
    "stale": false,
    "items": [
     {
@@ -135,10 +135,10 @@
     },
     {
      "repo": "nodejs/node",
-     "tag": "v27.0.0-alpha.0.2.0",
-     "name": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-     "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-     "published_at": "2026-11-26T08:45:39Z"
+     "tag": "v26.14.0",
+     "name": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+     "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+     "published_at": "2026-11-30T23:07:33Z"
     },
     {
      "repo": "microsoft/vscode",
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T22:42:42.874814+00:00",
+   "fetched_at": "2026-11-30T23:12:48.692091+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10824,
+     "stars": 10844,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4171,
+     "stars": 4178,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4093,
+     "stars": 4095,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4006,
+     "stars": 4011,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "fxceless/victory-fork",
      "url": "https://github.com/fxceless/victory-fork",
-     "stars": 3396,
+     "stars": 3395,
      "language": "Rust",
      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
      "created_at": "2026-11-24T18:02:37Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3272,
+     "stars": 3284,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 2106,
+     "stars": 2123,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 2071,
+     "stars": 2088,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 1991,
+     "stars": 2004,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Quill400/windows-image-viewer",
      "url": "https://github.com/Quill400/windows-image-viewer",
-     "stars": 1976,
+     "stars": 1991,
      "language": "C++",
      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
      "created_at": "2026-11-27T15:36:56Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T22:42:43.498235+00:00",
+   "fetched_at": "2026-11-30T23:12:49.096015+00:00",
    "stale": false,
    "items": [
     {
@@ -266,8 +266,8 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 97,
-     "comments": 34,
+     "reactions": 102,
+     "comments": 36,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -283,7 +283,7 @@
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
      "reactions": 119,
-     "comments": 102,
+     "comments": 103,
      "published_at": "2026-11-26T08:03:09Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T22:42:43.560672+00:00",
+   "fetched_at": "2026-11-30T23:12:49.168729+00:00",
    "stale": false,
    "items": [
     {
