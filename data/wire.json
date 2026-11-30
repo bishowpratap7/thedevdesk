@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-30T03:07:46.690066+00:00",
+ "generated_at": "2026-11-30T03:08:01.060540+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-11-30T03:07:42.118629+00:00",
+   "fetched_at": "2026-11-30T03:07:57.326186+00:00",
    "stale": false,
    "items": [
     {
      "id": 50693649,
      "title": "Claude and I found a dwarf planet candidate",
      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-     "score": 174,
+     "score": 176,
      "by": "nhatcher",
      "time": 1795995577,
      "comments": 82
@@ -18,7 +18,7 @@
      "id": 50693569,
      "title": "Post-Quantum Encryption Adoption",
      "url": "https://radar.cloudflare.com/post-quantum",
-     "score": 111,
+     "score": 112,
      "by": "mfiguiere",
      "time": 1795995108,
      "comments": 43
@@ -30,7 +30,7 @@
      "score": 266,
      "by": "bifftastic",
      "time": 1795982042,
-     "comments": 205
+     "comments": 207
     },
     {
      "id": 50693623,
@@ -63,7 +63,7 @@
      "id": 50693315,
      "title": "Banned from Google?",
      "url": "https://bannedfromgoogle.com/",
-     "score": 313,
+     "score": 314,
      "by": "ondas",
      "time": 1795993347,
      "comments": 140
@@ -72,10 +72,19 @@
      "id": 50671342,
      "title": "So, I rewrote my game in C3",
      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-     "score": 70,
+     "score": 71,
      "by": "lerno",
      "time": 1795811370,
      "comments": 9
+    },
+    {
+     "id": 50693617,
+     "title": "Self-hosted software development factory",
+     "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+     "score": 52,
+     "by": "ingve",
+     "time": 1795995379,
+     "comments": 31
     },
     {
      "id": 50689903,
@@ -96,15 +105,6 @@
      "comments": 13
     },
     {
-     "id": 50693617,
-     "title": "Self-hosted software development factory",
-     "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-     "score": 51,
-     "by": "ingve",
-     "time": 1795995379,
-     "comments": 31
-    },
-    {
      "id": 50690043,
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-11-30T03:07:43.692819+00:00",
+   "fetched_at": "2026-11-30T03:07:58.706702+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-11-30T03:07:44.597569+00:00",
+   "fetched_at": "2026-11-30T03:08:00.021162+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 9582,
+     "stars": 9583,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 2058,
+     "stars": 2059,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-11-30T03:07:45.933850+00:00",
+   "fetched_at": "2026-11-30T03:08:00.438594+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-11-30T03:07:45.992131+00:00",
+   "fetched_at": "2026-11-30T03:08:00.498028+00:00",
    "stale": false,
    "items": [
     {
