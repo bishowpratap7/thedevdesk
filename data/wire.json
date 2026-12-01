@@ -1,87 +1,87 @@
 {
- "generated_at": "2026-12-01T05:14:41.660968+00:00",
+ "generated_at": "2026-12-01T05:44:47.612322+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T05:14:37.182422+00:00",
+   "fetched_at": "2026-12-01T05:44:43.479227+00:00",
    "stale": false,
    "items": [
     {
      "id": 50707834,
-     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-     "url": "https://cirg.org/statements/1/?dedupe",
-     "score": 436,
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "url": "https://cirg.org/statements/1/",
+     "score": 457,
      "by": "nwcs",
      "time": 1796079332,
-     "comments": 264
+     "comments": 270
     },
     {
      "id": 50707866,
      "title": "Best Buy will officially sell physical media in stores again",
      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-     "score": 298,
+     "score": 322,
      "by": "kartik147",
      "time": 1796079506,
-     "comments": 193
+     "comments": 199
     },
     {
      "id": 50707904,
      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-     "score": 216,
+     "score": 217,
      "by": "Skrillor",
      "time": 1796079642,
-     "comments": 103
+     "comments": 105
     },
     {
      "id": 50710269,
      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
      "url": "https://blog.cloudflare.com/open-clairic/",
-     "score": 34,
+     "score": 48,
      "by": "reddmachine",
      "time": 1796094538,
-     "comments": 9
-    },
-    {
-     "id": 50705136,
-     "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-     "url": "https://www.crowdgpt.net/",
-     "score": 377,
-     "by": "Vxtzq",
-     "time": 1796068081,
-     "comments": 143
+     "comments": 11
     },
     {
      "id": 50709211,
      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-     "score": 79,
+     "score": 88,
      "by": "illidan1000",
      "time": 1796086251,
-     "comments": 50
+     "comments": 60
+    },
+    {
+     "id": 50705136,
+     "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+     "url": "https://www.crowdgpt.net/",
+     "score": 384,
+     "by": "Vxtzq",
+     "time": 1796068081,
+     "comments": 143
     },
     {
      "id": 50706614,
      "title": "Usb2shell: Root on Linux from a USB Plug-In",
      "url": "https://usb2shell.com/",
-     "score": 183,
+     "score": 192,
      "by": "matanyall",
      "time": 1796073964,
-     "comments": 75
+     "comments": 77
     },
     {
      "id": 50708657,
      "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
      "url": "https://adventofpuzzles.io/",
-     "score": 111,
+     "score": 122,
      "by": "ruslan5t",
      "time": 1796083271,
-     "comments": 38
+     "comments": 40
     },
     {
      "id": 50686422,
      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
      "url": "https://github.com/Th0rgal/satmux",
-     "score": 54,
+     "score": 60,
      "by": "joshcsimmons",
      "time": 1795945816,
      "comments": 4
@@ -90,33 +90,33 @@
      "id": 50707490,
      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
      "url": "https://bel.belfortlabs.com/",
-     "score": 100,
+     "score": 107,
      "by": "solyin",
      "time": 1796077639,
-     "comments": 37
-    },
-    {
-     "id": 50709585,
-     "title": "Post-quantum cryptography is still safe",
-     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-     "score": 61,
-     "by": "soheilpro",
-     "time": 1796088871,
-     "comments": 9
+     "comments": 40
     },
     {
      "id": 50699609,
      "title": "We Must Pace the Frontier, Part 2",
      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "score": 420,
+     "score": 424,
      "by": "denysvitali",
      "time": 1796045752,
-     "comments": 859
+     "comments": 869
+    },
+    {
+     "id": 50704063,
+     "title": "People must remain in control of the future",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+     "score": 193,
+     "by": "j4mie",
+     "time": 1796064546,
+     "comments": 304
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T05:14:38.887604+00:00",
+   "fetched_at": "2026-12-01T05:44:45.215789+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T05:14:40.460921+00:00",
+   "fetched_at": "2026-12-01T05:44:46.573933+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 11030,
+     "stars": 11038,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4291,
+     "stars": 4298,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4247,
+     "stars": 4258,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4218,
+     "stars": 4230,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -195,15 +195,23 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3371,
+     "stars": 3376,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
     },
     {
+     "full_name": "QuixiAI/nvdriver",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "stars": 2171,
+     "language": "Rust",
+     "description": null,
+     "created_at": "2026-11-27T20:42:34Z"
+    },
+    {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 2156,
+     "stars": 2154,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -211,23 +219,15 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 2136,
+     "stars": 2133,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
     },
     {
-     "full_name": "QuixiAI/nvdriver",
-     "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2133,
-     "language": "Rust",
-     "description": null,
-     "created_at": "2026-11-27T20:42:34Z"
-    },
-    {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 2058,
+     "stars": 2057,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "Quill400/windows-image-viewer",
      "url": "https://github.com/Quill400/windows-image-viewer",
-     "stars": 2036,
+     "stars": 2034,
      "language": "C++",
      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
      "created_at": "2026-11-27T15:36:56Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T05:14:40.892333+00:00",
+   "fetched_at": "2026-12-01T05:44:47.086505+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T05:14:41.157576+00:00",
+   "fetched_at": "2026-12-01T05:44:47.180950+00:00",
    "stale": false,
    "items": [
     {
