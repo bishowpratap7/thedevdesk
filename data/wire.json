@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-01T14:16:54.233844+00:00",
+ "generated_at": "2026-12-01T14:17:10.395498+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T14:16:50.182224+00:00",
+   "fetched_at": "2026-12-01T14:17:07.178792+00:00",
    "stale": false,
    "items": [
     {
      "id": 50714945,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/2026",
-     "score": 75,
+     "score": 78,
      "by": "meffmadd",
      "time": 1796132877,
      "comments": 24
@@ -27,7 +27,7 @@
      "id": 50712373,
      "title": "Bob's Company",
      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-     "score": 302,
+     "score": 304,
      "by": "BerislavLopac",
      "time": 1796114794,
      "comments": 159
@@ -42,6 +42,15 @@
      "comments": 24
     },
     {
+     "id": 50713966,
+     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+     "score": 138,
+     "by": "gpi",
+     "time": 1796127180,
+     "comments": 89
+    },
+    {
      "id": 50713342,
      "title": "Goals don't work. Rely on your values",
      "url": "https://adam.ci/train/goals-do-not-work/",
@@ -49,15 +58,6 @@
      "by": "adamci",
      "time": 1796122809,
      "comments": 41
-    },
-    {
-     "id": 50713966,
-     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-     "score": 137,
-     "by": "gpi",
-     "time": 1796127180,
-     "comments": 88
     },
     {
      "id": 50699056,
@@ -69,6 +69,15 @@
      "comments": 0
     },
     {
+     "id": 50713737,
+     "title": "Baggins End",
+     "url": "https://www.bagginsend.net/",
+     "score": 30,
+     "by": "tosh",
+     "time": 1796125689,
+     "comments": 10
+    },
+    {
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "url": "https://cirg.org/statements/1/",
@@ -76,15 +85,6 @@
      "by": "nwcs",
      "time": 1796079332,
      "comments": 374
-    },
-    {
-     "id": 50713737,
-     "title": "Baggins End",
-     "url": "https://www.bagginsend.net/",
-     "score": 29,
-     "by": "tosh",
-     "time": 1796125689,
-     "comments": 10
     },
     {
      "id": 50707866,
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T14:16:51.683095+00:00",
+   "fetched_at": "2026-12-01T14:17:08.189888+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T14:16:52.762209+00:00",
+   "fetched_at": "2026-12-01T14:17:09.475400+00:00",
    "stale": false,
    "items": [
     {
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4447,
+     "stars": 4448,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2855,
+     "stars": 2857,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T14:16:53.478369+00:00",
+   "fetched_at": "2026-12-01T14:17:09.935542+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T14:16:53.621451+00:00",
+   "fetched_at": "2026-12-01T14:17:09.971736+00:00",
    "stale": false,
    "items": [
     {
