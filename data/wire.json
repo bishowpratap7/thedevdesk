@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T14:47:15.427189+00:00",
+ "generated_at": "2026-12-01T15:17:20.628709+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T14:47:12.337216+00:00",
+   "fetched_at": "2026-12-01T15:17:17.026097+00:00",
    "stale": false,
    "items": [
     {
      "id": 50714945,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/2026",
-     "score": 171,
+     "score": 253,
      "by": "meffmadd",
      "time": 1796132877,
-     "comments": 69
+     "comments": 113
     },
     {
      "id": 50714812,
      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-     "score": 92,
+     "score": 143,
      "by": "itshusseinsaleh",
      "time": 1796132175,
-     "comments": 37
-    },
-    {
-     "id": 50713581,
-     "title": "Show HN: A GUI for polishing the text your coding agent writes",
-     "url": "https://draftmux.raine.dev/",
-     "score": 97,
-     "by": "rane",
-     "time": 1796124590,
-     "comments": 28
-    },
-    {
-     "id": 50712373,
-     "title": "Bob's Company",
-     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-     "score": 316,
-     "by": "BerislavLopac",
-     "time": 1796114794,
-     "comments": 166
-    },
-    {
-     "id": 50713342,
-     "title": "Goals don't work. Rely on your values",
-     "url": "https://adam.ci/train/goals-do-not-work/",
-     "score": 111,
-     "by": "adamci",
-     "time": 1796122809,
-     "comments": 51
-    },
-    {
-     "id": 50713966,
-     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-     "score": 153,
-     "by": "gpi",
-     "time": 1796127180,
-     "comments": 98
+     "comments": 55
     },
     {
      "id": 50715275,
      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
      "url": "https://hugo0.com/micromorts",
-     "score": 10,
+     "score": 37,
      "by": "montenegrohugo",
      "time": 1796134439,
-     "comments": 3
+     "comments": 15
+    },
+    {
+     "id": 50713342,
+     "title": "Goals don't work. Rely on your values",
+     "url": "https://adam.ci/train/goals-do-not-work/",
+     "score": 143,
+     "by": "adamci",
+     "time": 1796122809,
+     "comments": 61
+    },
+    {
+     "id": 50713581,
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "url": "https://draftmux.raine.dev/",
+     "score": 104,
+     "by": "rane",
+     "time": 1796124590,
+     "comments": 39
+    },
+    {
+     "id": 50712373,
+     "title": "Bob's Company",
+     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "score": 336,
+     "by": "BerislavLopac",
+     "time": 1796114794,
+     "comments": 178
     },
     {
      "id": 50699056,
      "title": "Nuclear magnetic resonance on a single atom with a local probe",
      "url": "https://www.nature.com/articles/s41467-026-78801-5",
-     "score": 21,
+     "score": 26,
      "by": "Cilan798",
      "time": 1796042516,
      "comments": 2
     },
     {
-     "id": 50713737,
-     "title": "Baggins End",
-     "url": "https://www.bagginsend.net/",
-     "score": 37,
-     "by": "tosh",
-     "time": 1796125689,
-     "comments": 11
-    },
-    {
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "url": "https://cirg.org/statements/1/",
-     "score": 735,
+     "score": 738,
      "by": "nwcs",
      "time": 1796079332,
-     "comments": 380
+     "comments": 388
+    },
+    {
+     "id": 50713966,
+     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+     "score": 166,
+     "by": "gpi",
+     "time": 1796127180,
+     "comments": 111
+    },
+    {
+     "id": 50713737,
+     "title": "Baggins End",
+     "url": "https://www.bagginsend.net/",
+     "score": 41,
+     "by": "tosh",
+     "time": 1796125689,
+     "comments": 14
     },
     {
      "id": 50707866,
      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-     "score": 546,
+     "score": 560,
      "by": "kartik147",
      "time": 1796079506,
-     "comments": 394
+     "comments": 402
     },
     {
      "id": 50680403,
      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
-     "score": 64,
+     "score": 81,
      "by": "randycupertino",
      "time": 1795889836,
-     "comments": 16
+     "comments": 25
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T14:47:13.255188+00:00",
+   "fetched_at": "2026-12-01T15:17:18.001518+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T14:47:14.568575+00:00",
+   "fetched_at": "2026-12-01T15:17:19.501082+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 11298,
+     "stars": 11316,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4458,
+     "stars": 4470,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4430,
+     "stars": 4440,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4416,
+     "stars": 4425,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3463,
+     "stars": 3471,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2926,
+     "stars": 2984,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2363,
+     "stars": 2394,
      "language": "Rust",
      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 2114,
+     "stars": 2113,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 2034,
+     "stars": 2033,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T14:47:15.004867+00:00",
+   "fetched_at": "2026-12-01T15:17:20.076315+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 151,
-     "comments": 59,
+     "comments": 60,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 98,
-     "comments": 130,
+     "comments": 133,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T14:47:15.059665+00:00",
+   "fetched_at": "2026-12-01T15:17:20.136326+00:00",
    "stale": false,
    "items": [
     {
