@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T20:48:42.241758+00:00",
+ "generated_at": "2026-12-01T21:18:49.065768+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T20:48:36.277471+00:00",
+   "fetched_at": "2026-12-01T21:18:43.936618+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 346,
+     "score": 427,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 167
+     "comments": 195
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 150,
+     "score": 201,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 427
-    },
-    {
-     "id": 50719485,
-     "title": "ATProto's private data protocol is now in beta",
-     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 74,
-     "by": "pfraze",
-     "time": 1796152057,
-     "comments": 27
-    },
-    {
-     "id": 50717444,
-     "title": "Ty 1.0: Fast Python type checker and language server",
-     "url": "https://astral.sh/blog/ty-1.0",
-     "score": 250,
-     "by": "burntsushi",
-     "time": 1796144120,
-     "comments": 56
+     "comments": 441
     },
     {
      "id": 50717648,
      "title": "Michael Caine has died",
      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-     "score": 189,
+     "score": 267,
      "by": "toomuchtodo",
      "time": 1796144952,
-     "comments": 99
+     "comments": 119
     },
     {
-     "id": 50717029,
-     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-     "score": 255,
-     "by": "danvdb",
-     "time": 1796142479,
-     "comments": 109
+     "id": 50719485,
+     "title": "ATProto's private data protocol is now in beta",
+     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+     "score": 101,
+     "by": "pfraze",
+     "time": 1796152057,
+     "comments": 36
+    },
+    {
+     "id": 50717444,
+     "title": "Ty 1.0: Fast Python type checker and language server",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "score": 280,
+     "by": "burntsushi",
+     "time": 1796144120,
+     "comments": 64
     },
     {
      "id": 50716305,
      "title": "Cryptopocalypse",
      "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 336,
+     "score": 363,
      "by": "_delirium",
      "time": 1796139469,
-     "comments": 178
+     "comments": 201
+    },
+    {
+     "id": 50717029,
+     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "score": 265,
+     "by": "danvdb",
+     "time": 1796142479,
+     "comments": 114
     },
     {
      "id": 50717614,
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-     "score": 105,
+     "score": 125,
      "by": "carlesonielfa",
      "time": 1796144787,
-     "comments": 19
+     "comments": 25
     },
     {
      "id": 50687515,
      "title": "TCP/IP over the air with LinHT",
      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-     "score": 51,
+     "score": 61,
      "by": "otto-mate",
      "time": 1795957156,
-     "comments": 5
+     "comments": 10
     },
     {
      "id": 50715275,
      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
      "url": "https://hugo0.com/micromorts",
-     "score": 235,
+     "score": 252,
      "by": "montenegrohugo",
      "time": 1796134439,
-     "comments": 132
+     "comments": 137
     },
     {
      "id": 50611496,
      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-     "score": 38,
+     "score": 49,
      "by": "cjlm",
      "time": 1795441897,
-     "comments": 7
+     "comments": 10
     },
     {
      "id": 50715208,
      "title": "The invention of the supermarket",
      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-     "score": 19,
+     "score": 26,
      "by": "crescit_eundo",
      "time": 1796134129,
-     "comments": 2
+     "comments": 3
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T20:48:38.849564+00:00",
+   "fetched_at": "2026-12-01T21:18:45.205300+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T20:48:41.060725+00:00",
+   "fetched_at": "2026-12-01T21:18:47.331155+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4540,
+     "stars": 4548,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4463,
+     "stars": 4464,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 3737,
+     "stars": 3795,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3563,
+     "stars": 3578,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2678,
+     "stars": 2692,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1653,
+     "stars": 1655,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1473,
+     "stars": 1478,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1415,
+     "stars": 1418,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T20:48:41.687266+00:00",
+   "fetched_at": "2026-12-01T21:18:48.187529+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 154,
-     "comments": 91,
+     "comments": 92,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -266,7 +266,7 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 158,
+     "reactions": 159,
      "comments": 71,
      "published_at": "2026-11-30T08:33:45Z"
     },
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T20:48:41.730190+00:00",
+   "fetched_at": "2026-12-01T21:18:48.345897+00:00",
    "stale": false,
    "items": [
     {
