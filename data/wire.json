@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T02:13:48.150090+00:00",
+ "generated_at": "2026-12-01T02:43:54.440278+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T02:13:43.519188+00:00",
+   "fetched_at": "2026-12-01T02:43:49.456552+00:00",
    "stale": false,
    "items": [
     {
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
      "url": "https://cirg.org/statements/1/?dedupe",
-     "score": 318,
+     "score": 340,
      "by": "nwcs",
      "time": 1796079332,
-     "comments": 205
+     "comments": 220
     },
     {
      "id": 50707904,
      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-     "score": 170,
+     "score": 180,
      "by": "Skrillor",
      "time": 1796079642,
-     "comments": 66
+     "comments": 72
     },
     {
      "id": 50707866,
      "title": "Best Buy will officially sell physical media in stores again",
      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-     "score": 160,
+     "score": 184,
      "by": "kartik147",
      "time": 1796079506,
-     "comments": 97
+     "comments": 121
     },
     {
      "id": 50705136,
      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
      "url": "https://www.crowdgpt.net/",
-     "score": 310,
+     "score": 321,
      "by": "Vxtzq",
      "time": 1796068081,
-     "comments": 119
-    },
-    {
-     "id": 50706614,
-     "title": "Usb2shell: Root on Linux from a USB Plug-In",
-     "url": "https://usb2shell.com/",
-     "score": 133,
-     "by": "matanyall",
-     "time": 1796073964,
-     "comments": 49
+     "comments": 121
     },
     {
      "id": 50701252,
      "title": "Cryptanalytic result from Anthropic: paper title leaked",
      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-     "score": 520,
+     "score": 528,
      "by": "aklein",
      "time": 1796053296,
-     "comments": 710
+     "comments": 711
     },
     {
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 805,
+     "score": 812,
      "by": "rreyes1979",
      "time": 1796041487,
-     "comments": 403
+     "comments": 408
+    },
+    {
+     "id": 50706614,
+     "title": "Usb2shell: Root on Linux from a USB Plug-In",
+     "url": "https://usb2shell.com/",
+     "score": 140,
+     "by": "matanyall",
+     "time": 1796073964,
+     "comments": 53
     },
     {
      "id": 50708657,
      "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
      "url": "https://adventofpuzzles.io/",
-     "score": 50,
+     "score": 62,
      "by": "ruslan5t",
      "time": 1796083271,
-     "comments": 14
+     "comments": 20
     },
     {
      "id": 50707490,
      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
      "url": "https://bel.belfortlabs.com/",
-     "score": 53,
+     "score": 62,
      "by": "solyin",
      "time": 1796077639,
-     "comments": 14
+     "comments": 21
     },
     {
      "id": 50699609,
      "title": "We Must Pace the Frontier, Part 2",
      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "score": 371,
+     "score": 379,
      "by": "denysvitali",
      "time": 1796045752,
-     "comments": 762
+     "comments": 785
     },
     {
      "id": 50699217,
      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
      "url": "https://weights-as-code.pages.dev/",
-     "score": 483,
+     "score": 486,
      "by": "umjunsik132",
      "time": 1796043619,
-     "comments": 159
+     "comments": 160
     },
     {
-     "id": 50707363,
-     "title": "ItaliaCiv",
-     "url": "https://italiaciv.it/",
-     "score": 67,
-     "by": "simonebrunozzi",
-     "time": 1796077128,
+     "id": 50709211,
+     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+     "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+     "score": 16,
+     "by": "illidan1000",
+     "time": 1796086251,
      "comments": 7
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T02:13:45.270307+00:00",
+   "fetched_at": "2026-12-01T02:43:50.960815+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T02:13:46.931141+00:00",
+   "fetched_at": "2026-12-01T02:43:52.965504+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 10953,
+     "stars": 10972,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4231,
+     "stars": 4248,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4152,
+     "stars": 4169,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4139,
+     "stars": 4165,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3330,
+     "stars": 3341,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T02:13:47.392519+00:00",
+   "fetched_at": "2026-12-01T02:43:53.673378+00:00",
    "stale": false,
    "items": [
     {
@@ -266,8 +266,8 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 108,
-     "comments": 40,
+     "reactions": 114,
+     "comments": 41,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T02:13:47.585284+00:00",
+   "fetched_at": "2026-12-01T02:43:53.835272+00:00",
    "stale": false,
    "items": [
     {
