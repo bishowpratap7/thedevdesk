@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T20:18:34.469524+00:00",
+ "generated_at": "2026-12-01T20:48:42.241758+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T20:18:29.628058+00:00",
+   "fetched_at": "2026-12-01T20:48:36.277471+00:00",
    "stale": false,
    "items": [
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 96,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 404
-    },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 246,
+     "score": 346,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 130
+     "comments": 167
+    },
+    {
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 150,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 427
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 52,
+     "score": 74,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 14
+     "comments": 27
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 221,
+     "score": 250,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 48
-    },
-    {
-     "id": 50717029,
-     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-     "score": 240,
-     "by": "danvdb",
-     "time": 1796142479,
-     "comments": 101
-    },
-    {
-     "id": 50716305,
-     "title": "Cryptopocalypse",
-     "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 307,
-     "by": "_delirium",
-     "time": 1796139469,
-     "comments": 163
-    },
-    {
-     "id": 50717614,
-     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-     "score": 90,
-     "by": "carlesonielfa",
-     "time": 1796144787,
-     "comments": 13
-    },
-    {
-     "id": 50687515,
-     "title": "TCP/IP over the air with LinHT",
-     "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-     "score": 45,
-     "by": "otto-mate",
-     "time": 1795957156,
-     "comments": 4
-    },
-    {
-     "id": 50715275,
-     "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
-     "url": "https://hugo0.com/micromorts",
-     "score": 227,
-     "by": "montenegrohugo",
-     "time": 1796134439,
-     "comments": 130
+     "comments": 56
     },
     {
      "id": 50717648,
      "title": "Michael Caine has died",
      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-     "score": 124,
+     "score": 189,
      "by": "toomuchtodo",
      "time": 1796144952,
-     "comments": 87
+     "comments": 99
+    },
+    {
+     "id": 50717029,
+     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "score": 255,
+     "by": "danvdb",
+     "time": 1796142479,
+     "comments": 109
+    },
+    {
+     "id": 50716305,
+     "title": "Cryptopocalypse",
+     "url": "https://www.argmin.net/p/cryptopocalypse",
+     "score": 336,
+     "by": "_delirium",
+     "time": 1796139469,
+     "comments": 178
+    },
+    {
+     "id": 50717614,
+     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+     "score": 105,
+     "by": "carlesonielfa",
+     "time": 1796144787,
+     "comments": 19
+    },
+    {
+     "id": 50687515,
+     "title": "TCP/IP over the air with LinHT",
+     "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+     "score": 51,
+     "by": "otto-mate",
+     "time": 1795957156,
+     "comments": 5
+    },
+    {
+     "id": 50715275,
+     "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
+     "url": "https://hugo0.com/micromorts",
+     "score": 235,
+     "by": "montenegrohugo",
+     "time": 1796134439,
+     "comments": 132
     },
     {
      "id": 50611496,
      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-     "score": 27,
+     "score": 38,
      "by": "cjlm",
      "time": 1795441897,
-     "comments": 6
+     "comments": 7
     },
     {
-     "id": 50713342,
-     "title": "Goals don't work. Rely on your values",
-     "url": "https://adam.ci/train/goals-do-not-work/",
-     "score": 319,
-     "by": "adamci",
-     "time": 1796122809,
-     "comments": 130
+     "id": 50715208,
+     "title": "The invention of the supermarket",
+     "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+     "score": 19,
+     "by": "crescit_eundo",
+     "time": 1796134129,
+     "comments": 2
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T20:18:30.915092+00:00",
+   "fetched_at": "2026-12-01T20:48:38.849564+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T20:18:32.932901+00:00",
+   "fetched_at": "2026-12-01T20:48:41.060725+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4537,
+     "stars": 4540,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4499,
+     "stars": 4505,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4462,
+     "stars": 4463,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 3674,
+     "stars": 3737,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3548,
+     "stars": 3563,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,9 +203,9 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2657,
+     "stars": 2678,
      "language": "Rust",
-     "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+     "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
     },
     {
@@ -219,7 +219,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1465,
+     "stars": 1473,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1412,
+     "stars": 1415,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "lsernau/grh-lean",
      "url": "https://github.com/lsernau/grh-lean",
-     "stars": 1261,
+     "stars": 1262,
      "language": "Lean",
      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
      "created_at": "2026-11-25T20:42:55Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T20:18:33.751027+00:00",
+   "fetched_at": "2026-12-01T20:48:41.687266+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T20:18:33.895438+00:00",
+   "fetched_at": "2026-12-01T20:48:41.730190+00:00",
    "stale": false,
    "items": [
     {
