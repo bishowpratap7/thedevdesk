@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T16:47:36.236832+00:00",
+ "generated_at": "2026-12-01T17:17:41.198877+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T16:47:32.868070+00:00",
+   "fetched_at": "2026-12-01T17:17:37.976665+00:00",
    "stale": false,
    "items": [
     {
      "id": 50714945,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/2026",
-     "score": 461,
+     "score": 511,
      "by": "meffmadd",
      "time": 1796132877,
-     "comments": 217
+     "comments": 235
     },
     {
      "id": 50714812,
      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-     "score": 227,
+     "score": 264,
      "by": "itshusseinsaleh",
      "time": 1796132175,
-     "comments": 101
+     "comments": 114
     },
     {
      "id": 50715275,
      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
      "url": "https://hugo0.com/micromorts",
-     "score": 120,
+     "score": 145,
      "by": "montenegrohugo",
      "time": 1796134439,
-     "comments": 58
-    },
-    {
-     "id": 50713342,
-     "title": "Goals don't work. Rely on your values",
-     "url": "https://adam.ci/train/goals-do-not-work/",
-     "score": 225,
-     "by": "adamci",
-     "time": 1796122809,
-     "comments": 88
-    },
-    {
-     "id": 50713581,
-     "title": "Show HN: A GUI for polishing the text your coding agent writes",
-     "url": "https://draftmux.raine.dev/",
-     "score": 138,
-     "by": "rane",
-     "time": 1796124590,
-     "comments": 56
-    },
-    {
-     "id": 50712373,
-     "title": "Bob's Company",
-     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-     "score": 396,
-     "by": "BerislavLopac",
-     "time": 1796114794,
-     "comments": 223
-    },
-    {
-     "id": 50681678,
-     "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-     "score": 61,
-     "by": "thunderbong",
-     "time": 1795897606,
-     "comments": 8
-    },
-    {
-     "id": 50707834,
-     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-     "url": "https://cirg.org/statements/1/",
-     "score": 760,
-     "by": "nwcs",
-     "time": 1796079332,
-     "comments": 406
-    },
-    {
-     "id": 50707866,
-     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-     "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-     "score": 608,
-     "by": "kartik147",
-     "time": 1796079506,
-     "comments": 457
-    },
-    {
-     "id": 50699056,
-     "title": "Nuclear magnetic resonance on a single atom with a local probe",
-     "url": "https://www.nature.com/articles/s41467-026-78801-5",
-     "score": 56,
-     "by": "Cilan798",
-     "time": 1796042516,
-     "comments": 4
-    },
-    {
-     "id": 50710127,
-     "title": "Cause of FAA systems failure that grounded flights identified, contractor says",
-     "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-     "score": 81,
-     "by": "firesteelrain",
-     "time": 1796093129,
-     "comments": 59
+     "comments": 72
     },
     {
      "id": 50716305,
      "title": "Cryptopocalypse",
      "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 22,
+     "score": 118,
      "by": "_delirium",
      "time": 1796139469,
-     "comments": 2
+     "comments": 29
+    },
+    {
+     "id": 50713342,
+     "title": "Goals don't work. Rely on your values",
+     "url": "https://adam.ci/train/goals-do-not-work/",
+     "score": 243,
+     "by": "adamci",
+     "time": 1796122809,
+     "comments": 91
+    },
+    {
+     "id": 50716345,
+     "title": "Anthropic suspended us in the most critical time of the year",
+     "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+     "score": 23,
+     "by": "weli",
+     "time": 1796139710,
+     "comments": 3
+    },
+    {
+     "id": 50681678,
+     "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+     "score": 77,
+     "by": "thunderbong",
+     "time": 1795897606,
+     "comments": 10
+    },
+    {
+     "id": 50713581,
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "url": "https://draftmux.raine.dev/",
+     "score": 147,
+     "by": "rane",
+     "time": 1796124590,
+     "comments": 62
+    },
+    {
+     "id": 50712373,
+     "title": "Bob's Company",
+     "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "score": 410,
+     "by": "BerislavLopac",
+     "time": 1796114794,
+     "comments": 234
+    },
+    {
+     "id": 50707834,
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "url": "https://cirg.org/statements/1/",
+     "score": 767,
+     "by": "nwcs",
+     "time": 1796079332,
+     "comments": 413
+    },
+    {
+     "id": 50707866,
+     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+     "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+     "score": 621,
+     "by": "kartik147",
+     "time": 1796079506,
+     "comments": 470
+    },
+    {
+     "id": 50699056,
+     "title": "Nuclear magnetic resonance on a single atom with a local probe",
+     "url": "https://www.nature.com/articles/s41467-026-78801-5",
+     "score": 62,
+     "by": "Cilan798",
+     "time": 1796042516,
+     "comments": 5
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T16:47:34.086187+00:00",
+   "fetched_at": "2026-12-01T17:17:39.060163+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T16:47:35.339057+00:00",
+   "fetched_at": "2026-12-01T17:17:40.078760+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 11359,
+     "stars": 11379,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4498,
+     "stars": 4506,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4465,
+     "stars": 4473,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4445,
+     "stars": 4450,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3488,
+     "stars": 3496,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 3224,
+     "stars": 3295,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2490,
+     "stars": 2517,
      "language": "Rust",
      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T16:47:35.907912+00:00",
+   "fetched_at": "2026-12-01T17:17:40.738145+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 154,
-     "comments": 61,
+     "comments": 62,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 101,
-     "comments": 140,
+     "comments": 145,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T16:47:35.973233+00:00",
+   "fetched_at": "2026-12-01T17:17:40.827497+00:00",
    "stale": false,
    "items": [
     {
