@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T11:46:24.738836+00:00",
+ "generated_at": "2026-12-01T12:16:30.367153+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T11:46:20.706933+00:00",
+   "fetched_at": "2026-12-01T12:16:26.615487+00:00",
    "stale": false,
    "items": [
     {
      "id": 50712373,
      "title": "Bob's Company",
      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-     "score": 108,
+     "score": 163,
      "by": "BerislavLopac",
      "time": 1796114794,
-     "comments": 47
+     "comments": 78
     },
     {
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "url": "https://cirg.org/statements/1/",
-     "score": 686,
+     "score": 695,
      "by": "nwcs",
      "time": 1796079332,
-     "comments": 344
+     "comments": 350
+    },
+    {
+     "id": 50713581,
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "url": "https://draftmux.raine.dev/",
+     "score": 13,
+     "by": "rane",
+     "time": 1796124590,
+     "comments": 4
     },
     {
      "id": 50707866,
      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-     "score": 457,
+     "score": 479,
      "by": "kartik147",
      "time": 1796079506,
-     "comments": 312
+     "comments": 328
+    },
+    {
+     "id": 50713737,
+     "title": "Baggins End",
+     "url": "https://www.bagginsend.net/",
+     "score": 5,
+     "by": "tosh",
+     "time": 1796125689,
+     "comments": 1
     },
     {
      "id": 50710269,
      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
      "url": "https://blog.cloudflare.com/open-clairic/",
-     "score": 183,
+     "score": 194,
      "by": "reddmachine",
      "time": 1796094538,
-     "comments": 41
+     "comments": 42
     },
     {
      "id": 50712416,
      "title": "Hetzner Inference API",
      "url": "https://www.hetzner.com/ai/inference-api/",
-     "score": 215,
+     "score": 241,
      "by": "PaoloBarbolini",
      "time": 1796115107,
-     "comments": 78
+     "comments": 90
     },
     {
      "id": 50709211,
      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-     "score": 192,
+     "score": 199,
      "by": "illidan1000",
      "time": 1796086251,
-     "comments": 107
+     "comments": 114
+    },
+    {
+     "id": 50713342,
+     "title": "Goals don't work. Rely on your values",
+     "url": "https://adam.ci/train/goals-do-not-work/",
+     "score": 6,
+     "by": "adamci",
+     "time": 1796122809,
+     "comments": 0
     },
     {
      "id": 50705136,
      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
      "url": "https://www.crowdgpt.net/",
-     "score": 488,
+     "score": 495,
      "by": "Vxtzq",
      "time": 1796068081,
-     "comments": 191
+     "comments": 193
     },
     {
      "id": 50707904,
      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-     "score": 276,
+     "score": 279,
      "by": "Skrillor",
      "time": 1796079642,
-     "comments": 136
-    },
-    {
-     "id": 50685007,
-     "title": "Chez Scheme from a Clojurian Perspective",
-     "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
-     "score": 19,
-     "by": "pushpankar",
-     "time": 1795926622,
-     "comments": 26
+     "comments": 144
     },
     {
      "id": 50688056,
      "title": "The Exponential Rise of Agent Instruction Files",
      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
-     "score": 13,
+     "score": 17,
      "by": "reshabh",
      "time": 1795961450,
-     "comments": 1
-    },
-    {
-     "id": 50708657,
-     "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
-     "url": "https://adventofpuzzles.io/",
-     "score": 258,
-     "by": "ruslan5t",
-     "time": 1796083271,
-     "comments": 60
-    },
-    {
-     "id": 50706614,
-     "title": "Usb2shell: Root on Linux from a USB Plug-In",
-     "url": "https://usb2shell.com/",
-     "score": 285,
-     "by": "matanyall",
-     "time": 1796073964,
-     "comments": 126
+     "comments": 4
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T11:46:22.152065+00:00",
+   "fetched_at": "2026-12-01T12:16:28.122377+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T11:46:23.221114+00:00",
+   "fetched_at": "2026-12-01T12:16:29.281991+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 11203,
+     "stars": 11217,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,31 +171,31 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4414,
+     "stars": 4418,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
     },
     {
-     "full_name": "Reukix/Reloc",
-     "url": "https://github.com/Reukix/Reloc",
-     "stars": 4370,
-     "language": "Swift",
-     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-     "created_at": "2026-11-25T17:29:48Z"
-    },
-    {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4370,
+     "stars": 4384,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
     },
     {
+     "full_name": "Reukix/Reloc",
+     "url": "https://github.com/Reukix/Reloc",
+     "stars": 4374,
+     "language": "Swift",
+     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+     "created_at": "2026-11-25T17:29:48Z"
+    },
+    {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3431,
+     "stars": 3435,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2646,
+     "stars": 2684,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2207,
+     "stars": 2239,
      "language": "Rust",
      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 2138,
+     "stars": 2137,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "quartzdev666/windows-pdf-editor",
      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-     "stars": 2117,
+     "stars": 2116,
      "language": "Python",
      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
      "created_at": "2026-11-27T15:09:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T11:46:23.689597+00:00",
+   "fetched_at": "2026-12-01T12:16:29.696539+00:00",
    "stale": false,
    "items": [
     {
@@ -258,7 +258,7 @@
      "title": "The Price You Pay for Passion",
      "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
      "author": "Sylwia Laskowska",
-     "reactions": 181,
+     "reactions": 182,
      "comments": 115,
      "published_at": "2026-11-25T08:29:06Z"
     },
@@ -266,8 +266,8 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 148,
-     "comments": 54,
+     "reactions": 149,
+     "comments": 55,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -290,7 +290,7 @@
      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
      "author": "Hemapriya Kanagala",
-     "reactions": 113,
+     "reactions": 118,
      "comments": 69,
      "published_at": "2026-11-25T15:26:38Z"
     },
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T11:46:23.811949+00:00",
+   "fetched_at": "2026-12-01T12:16:29.838874+00:00",
    "stale": false,
    "items": [
     {
