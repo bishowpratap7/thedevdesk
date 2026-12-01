@@ -1,87 +1,87 @@
 {
- "generated_at": "2026-12-01T21:18:49.065768+00:00",
+ "generated_at": "2026-12-01T21:48:55.523778+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T21:18:43.936618+00:00",
+   "fetched_at": "2026-12-01T21:48:50.633689+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 427,
+     "score": 542,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 195
+     "comments": 244
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 201,
+     "score": 219,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 441
+     "comments": 452
     },
     {
-     "id": 50717648,
-     "title": "Michael Caine has died",
-     "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-     "score": 267,
-     "by": "toomuchtodo",
-     "time": 1796144952,
-     "comments": 119
+     "id": 50720975,
+     "title": "GTA 6 and the Weaponization of Copyright",
+     "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+     "score": 43,
+     "by": "Mubelotix",
+     "time": 1796158878,
+     "comments": 28
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 101,
+     "score": 118,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 36
+     "comments": 41
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 280,
+     "score": 303,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 64
-    },
-    {
-     "id": 50716305,
-     "title": "Cryptopocalypse",
-     "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 363,
-     "by": "_delirium",
-     "time": 1796139469,
-     "comments": 201
+     "comments": 73
     },
     {
      "id": 50717029,
      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-     "score": 265,
+     "score": 277,
      "by": "danvdb",
      "time": 1796142479,
-     "comments": 114
+     "comments": 116
     },
     {
      "id": 50717614,
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-     "score": 125,
+     "score": 130,
      "by": "carlesonielfa",
      "time": 1796144787,
-     "comments": 25
+     "comments": 27
+    },
+    {
+     "id": 50716305,
+     "title": "Cryptopocalypse",
+     "url": "https://www.argmin.net/p/cryptopocalypse",
+     "score": 377,
+     "by": "_delirium",
+     "time": 1796139469,
+     "comments": 215
     },
     {
      "id": 50687515,
      "title": "TCP/IP over the air with LinHT",
      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-     "score": 61,
+     "score": 74,
      "by": "otto-mate",
      "time": 1795957156,
      "comments": 10
@@ -90,33 +90,33 @@
      "id": 50715275,
      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
      "url": "https://hugo0.com/micromorts",
-     "score": 252,
+     "score": 261,
      "by": "montenegrohugo",
      "time": 1796134439,
-     "comments": 137
+     "comments": 140
     },
     {
      "id": 50611496,
      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-     "score": 49,
+     "score": 61,
      "by": "cjlm",
      "time": 1795441897,
-     "comments": 10
+     "comments": 16
     },
     {
-     "id": 50715208,
-     "title": "The invention of the supermarket",
-     "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-     "score": 26,
-     "by": "crescit_eundo",
-     "time": 1796134129,
-     "comments": 3
+     "id": 50720969,
+     "title": "Unnatural Maths",
+     "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+     "score": 7,
+     "by": "themgt",
+     "time": 1796158851,
+     "comments": 0
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T21:18:45.205300+00:00",
+   "fetched_at": "2026-12-01T21:48:51.888021+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T21:18:47.331155+00:00",
+   "fetched_at": "2026-12-01T21:48:53.884013+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4548,
+     "stars": 4557,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4505,
+     "stars": 4511,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4464,
+     "stars": 4467,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 3795,
+     "stars": 3856,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3578,
+     "stars": 3590,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2692,
+     "stars": 2708,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1478,
+     "stars": 1480,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T21:18:48.187529+00:00",
+   "fetched_at": "2026-12-01T21:48:54.545341+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 159,
-     "comments": 71,
+     "comments": 72,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 107,
-     "comments": 150,
+     "comments": 151,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T21:18:48.345897+00:00",
+   "fetched_at": "2026-12-01T21:48:54.698664+00:00",
    "stale": false,
    "items": [
     {
