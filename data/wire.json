@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T06:14:53.969167+00:00",
+ "generated_at": "2026-12-01T06:45:00.492661+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T06:14:49.701134+00:00",
+   "fetched_at": "2026-12-01T06:44:56.105694+00:00",
    "stale": false,
    "items": [
     {
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "url": "https://cirg.org/statements/1/",
-     "score": 487,
+     "score": 521,
      "by": "nwcs",
      "time": 1796079332,
-     "comments": 281
+     "comments": 288
     },
     {
      "id": 50707866,
      "title": "Best Buy will officially sell physical media in stores again",
      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-     "score": 335,
+     "score": 347,
      "by": "kartik147",
      "time": 1796079506,
-     "comments": 208
+     "comments": 222
     },
     {
      "id": 50710269,
      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
      "url": "https://blog.cloudflare.com/open-clairic/",
-     "score": 59,
+     "score": 80,
      "by": "reddmachine",
      "time": 1796094538,
-     "comments": 13
+     "comments": 15
     },
     {
      "id": 50707904,
      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-     "score": 224,
+     "score": 234,
      "by": "Skrillor",
      "time": 1796079642,
-     "comments": 113
+     "comments": 119
     },
     {
      "id": 50709211,
      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-     "score": 95,
+     "score": 105,
      "by": "illidan1000",
      "time": 1796086251,
-     "comments": 66
+     "comments": 70
     },
     {
      "id": 50705136,
      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
      "url": "https://www.crowdgpt.net/",
-     "score": 390,
+     "score": 402,
      "by": "Vxtzq",
      "time": 1796068081,
-     "comments": 145
-    },
-    {
-     "id": 50706614,
-     "title": "Usb2shell: Root on Linux from a USB Plug-In",
-     "url": "https://usb2shell.com/",
-     "score": 198,
-     "by": "matanyall",
-     "time": 1796073964,
-     "comments": 81
-    },
-    {
-     "id": 50708657,
-     "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
-     "url": "https://adventofpuzzles.io/",
-     "score": 131,
-     "by": "ruslan5t",
-     "time": 1796083271,
-     "comments": 43
+     "comments": 148
     },
     {
      "id": 50686422,
      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
      "url": "https://github.com/Th0rgal/satmux",
-     "score": 72,
+     "score": 80,
      "by": "joshcsimmons",
      "time": 1795945816,
      "comments": 5
     },
     {
-     "id": 50707490,
-     "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-     "url": "https://bel.belfortlabs.com/",
-     "score": 113,
-     "by": "solyin",
-     "time": 1796077639,
-     "comments": 44
+     "id": 50706614,
+     "title": "Usb2shell: Root on Linux from a USB Plug-In",
+     "url": "https://usb2shell.com/",
+     "score": 209,
+     "by": "matanyall",
+     "time": 1796073964,
+     "comments": 86
+    },
+    {
+     "id": 50708657,
+     "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
+     "url": "https://adventofpuzzles.io/",
+     "score": 148,
+     "by": "ruslan5t",
+     "time": 1796083271,
+     "comments": 43
     },
     {
      "id": 50699609,
      "title": "We Must Pace the Frontier, Part 2",
      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "score": 436,
+     "score": 453,
      "by": "denysvitali",
      "time": 1796045752,
-     "comments": 881
+     "comments": 893
     },
     {
-     "id": 50706635,
-     "title": "Writing a paper is no longer a signal",
-     "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-     "score": 179,
-     "by": "zdw",
-     "time": 1796074033,
-     "comments": 170
+     "id": 50709585,
+     "title": "Post-quantum cryptography is still safe",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "score": 88,
+     "by": "soheilpro",
+     "time": 1796088871,
+     "comments": 11
+    },
+    {
+     "id": 50707490,
+     "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+     "url": "https://bel.belfortlabs.com/",
+     "score": 122,
+     "by": "solyin",
+     "time": 1796077639,
+     "comments": 48
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T06:14:51.385852+00:00",
+   "fetched_at": "2026-12-01T06:44:57.809677+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T06:14:52.887015+00:00",
+   "fetched_at": "2026-12-01T06:44:59.175180+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 11050,
+     "stars": 11060,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4304,
+     "stars": 4322,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4275,
+     "stars": 4286,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4236,
+     "stars": 4255,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3384,
+     "stars": 3389,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2205,
+     "stars": 2259,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "hollow-445/windows-keyboard-manager",
      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-     "stars": 2056,
+     "stars": 2055,
      "language": "Haskell",
      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
      "created_at": "2026-11-27T15:16:16Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T06:14:53.353396+00:00",
+   "fetched_at": "2026-12-01T06:44:59.666500+00:00",
    "stale": false,
    "items": [
     {
@@ -266,7 +266,7 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 127,
+     "reactions": 133,
      "comments": 44,
      "published_at": "2026-11-30T08:33:45Z"
     },
@@ -274,7 +274,7 @@
      "title": "What was your win this week!?",
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
-     "reactions": 105,
+     "reactions": 110,
      "comments": 56,
      "published_at": "2026-11-27T14:00:00Z"
     },
@@ -282,7 +282,7 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 121,
+     "reactions": 127,
      "comments": 104,
      "published_at": "2026-11-26T08:03:09Z"
     },
@@ -306,14 +306,14 @@
      "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
-     "reactions": 91,
-     "comments": 114,
+     "reactions": 96,
+     "comments": 115,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T06:14:53.528587+00:00",
+   "fetched_at": "2026-12-01T06:44:59.794752+00:00",
    "stale": false,
    "items": [
     {
