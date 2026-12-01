@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T13:46:48.185447+00:00",
+ "generated_at": "2026-12-01T14:16:54.233844+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T13:46:44.216872+00:00",
+   "fetched_at": "2026-12-01T14:16:50.182224+00:00",
    "stale": false,
    "items": [
     {
-     "id": 50713966,
-     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-     "score": 112,
-     "by": "gpi",
-     "time": 1796127180,
-     "comments": 58
+     "id": 50714945,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/2026",
+     "score": 75,
+     "by": "meffmadd",
+     "time": 1796132877,
+     "comments": 24
     },
     {
-     "id": 50713581,
-     "title": "Show HN: A GUI for polishing the text your coding agent writes",
-     "url": "https://draftmux.raine.dev/",
-     "score": 68,
-     "by": "rane",
-     "time": 1796124590,
-     "comments": 18
+     "id": 50714812,
+     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+     "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+     "score": 40,
+     "by": "itshusseinsaleh",
+     "time": 1796132175,
+     "comments": 11
     },
     {
      "id": 50712373,
      "title": "Bob's Company",
      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-     "score": 281,
+     "score": 302,
      "by": "BerislavLopac",
      "time": 1796114794,
-     "comments": 151
+     "comments": 159
     },
     {
-     "id": 50713737,
-     "title": "Baggins End",
-     "url": "https://www.bagginsend.net/",
-     "score": 26,
-     "by": "tosh",
-     "time": 1796125689,
-     "comments": 8
+     "id": 50713581,
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "url": "https://draftmux.raine.dev/",
+     "score": 81,
+     "by": "rane",
+     "time": 1796124590,
+     "comments": 24
     },
     {
      "id": 50713342,
      "title": "Goals don't work. Rely on your values",
      "url": "https://adam.ci/train/goals-do-not-work/",
-     "score": 71,
+     "score": 97,
      "by": "adamci",
      "time": 1796122809,
-     "comments": 27
+     "comments": 41
+    },
+    {
+     "id": 50713966,
+     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+     "score": 137,
+     "by": "gpi",
+     "time": 1796127180,
+     "comments": 88
+    },
+    {
+     "id": 50699056,
+     "title": "Nuclear magnetic resonance on a single atom with a local probe",
+     "url": "https://www.nature.com/articles/s41467-026-78801-5",
+     "score": 13,
+     "by": "Cilan798",
+     "time": 1796042516,
+     "comments": 0
     },
     {
      "id": 50707834,
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "url": "https://cirg.org/statements/1/",
-     "score": 721,
+     "score": 725,
      "by": "nwcs",
      "time": 1796079332,
-     "comments": 370
+     "comments": 374
+    },
+    {
+     "id": 50713737,
+     "title": "Baggins End",
+     "url": "https://www.bagginsend.net/",
+     "score": 29,
+     "by": "tosh",
+     "time": 1796125689,
+     "comments": 10
     },
     {
      "id": 50707866,
      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-     "score": 516,
+     "score": 529,
      "by": "kartik147",
      "time": 1796079506,
-     "comments": 373
+     "comments": 384
     },
     {
      "id": 50709211,
      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-     "score": 232,
+     "score": 239,
      "by": "illidan1000",
      "time": 1796086251,
-     "comments": 126
+     "comments": 134
     },
     {
      "id": 50710269,
      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
      "url": "https://blog.cloudflare.com/open-clairic/",
-     "score": 216,
+     "score": 223,
      "by": "reddmachine",
      "time": 1796094538,
      "comments": 46
-    },
-    {
-     "id": 50705136,
-     "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-     "url": "https://www.crowdgpt.net/",
-     "score": 523,
-     "by": "Vxtzq",
-     "time": 1796068081,
-     "comments": 197
-    },
-    {
-     "id": 50712416,
-     "title": "Hetzner Inference API",
-     "url": "https://www.hetzner.com/ai/inference-api/",
-     "score": 304,
-     "by": "PaoloBarbolini",
-     "time": 1796115107,
-     "comments": 110
-    },
-    {
-     "id": 50680403,
-     "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
-     "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
-     "score": 40,
-     "by": "randycupertino",
-     "time": 1795889836,
-     "comments": 11
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T13:46:45.662225+00:00",
+   "fetched_at": "2026-12-01T14:16:51.683095+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T13:46:46.963821+00:00",
+   "fetched_at": "2026-12-01T14:16:52.762209+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-     "stars": 11270,
+     "stars": 11283,
      "language": "Rust",
      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
      "created_at": "2026-11-25T23:35:29Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4438,
+     "stars": 4447,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4412,
+     "stars": 4422,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4402,
+     "stars": 4409,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3452,
+     "stars": 3458,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2798,
+     "stars": 2855,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2309,
+     "stars": 2333,
      "language": "Rust",
      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-     "stars": 2135,
+     "stars": 2134,
      "language": "C#",
      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
      "created_at": "2026-11-27T15:24:42Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T13:46:47.406965+00:00",
+   "fetched_at": "2026-12-01T14:16:53.478369+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 151,
-     "comments": 57,
+     "comments": 58,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -275,7 +275,7 @@
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
      "reactions": 111,
-     "comments": 56,
+     "comments": 57,
      "published_at": "2026-11-27T14:00:00Z"
     },
     {
@@ -290,7 +290,7 @@
      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
      "author": "Hemapriya Kanagala",
-     "reactions": 118,
+     "reactions": 120,
      "comments": 69,
      "published_at": "2026-11-25T15:26:38Z"
     },
@@ -307,13 +307,13 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 98,
-     "comments": 129,
+     "comments": 130,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T13:46:47.574867+00:00",
+   "fetched_at": "2026-12-01T14:16:53.621451+00:00",
    "stale": false,
    "items": [
     {
