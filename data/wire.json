@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T21:48:55.523778+00:00",
+ "generated_at": "2026-12-01T22:19:02.735853+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T21:48:50.633689+00:00",
+   "fetched_at": "2026-12-01T22:18:57.395391+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 542,
+     "score": 631,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 244
+     "comments": 275
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 219,
+     "score": 242,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 452
-    },
-    {
-     "id": 50720975,
-     "title": "GTA 6 and the Weaponization of Copyright",
-     "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-     "score": 43,
-     "by": "Mubelotix",
-     "time": 1796158878,
-     "comments": 28
-    },
-    {
-     "id": 50719485,
-     "title": "ATProto's private data protocol is now in beta",
-     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 118,
-     "by": "pfraze",
-     "time": 1796152057,
-     "comments": 41
+     "comments": 469
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 303,
+     "score": 319,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 73
+     "comments": 78
+    },
+    {
+     "id": 50719485,
+     "title": "ATProto's private data protocol is now in beta",
+     "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+     "score": 132,
+     "by": "pfraze",
+     "time": 1796152057,
+     "comments": 48
     },
     {
      "id": 50717029,
      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-     "score": 277,
+     "score": 288,
      "by": "danvdb",
      "time": 1796142479,
-     "comments": 116
+     "comments": 122
     },
     {
      "id": 50717614,
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-     "score": 130,
+     "score": 142,
      "by": "carlesonielfa",
      "time": 1796144787,
-     "comments": 27
+     "comments": 33
     },
     {
      "id": 50716305,
      "title": "Cryptopocalypse",
      "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 377,
+     "score": 392,
      "by": "_delirium",
      "time": 1796139469,
-     "comments": 215
+     "comments": 229
     },
     {
      "id": 50687515,
      "title": "TCP/IP over the air with LinHT",
      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-     "score": 74,
+     "score": 83,
      "by": "otto-mate",
      "time": 1795957156,
-     "comments": 10
+     "comments": 14
+    },
+    {
+     "id": 50720630,
+     "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+     "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+     "score": 27,
+     "by": "hasheddan",
+     "time": 1796157045,
+     "comments": 5
     },
     {
      "id": 50715275,
      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
      "url": "https://hugo0.com/micromorts",
-     "score": 261,
+     "score": 265,
      "by": "montenegrohugo",
      "time": 1796134439,
-     "comments": 140
+     "comments": 142
     },
     {
-     "id": 50611496,
-     "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-     "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-     "score": 61,
-     "by": "cjlm",
-     "time": 1795441897,
-     "comments": 16
+     "id": 50720734,
+     "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
+     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "score": 22,
+     "by": "gmays",
+     "time": 1796157585,
+     "comments": 2
     },
     {
      "id": 50720969,
      "title": "Unnatural Maths",
      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-     "score": 7,
+     "score": 14,
      "by": "themgt",
      "time": 1796158851,
-     "comments": 0
+     "comments": 1
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T21:48:51.888021+00:00",
+   "fetched_at": "2026-12-01T22:18:59.289284+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T21:48:53.884013+00:00",
+   "fetched_at": "2026-12-01T22:19:01.437311+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "alesha-pro/llm.asm",
      "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4557,
+     "stars": 4564,
      "language": "Assembly",
      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
      "created_at": "2026-11-25T07:28:51Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "nexu-io/opengame",
      "url": "https://github.com/nexu-io/opengame",
-     "stars": 4511,
+     "stars": 4513,
      "language": "TypeScript",
      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
      "created_at": "2026-11-25T10:35:45Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4467,
+     "stars": 4469,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 3856,
+     "stars": 3901,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3590,
+     "stars": 3600,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2708,
+     "stars": 2729,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1655,
+     "stars": 1657,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1480,
+     "stars": 1481,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1418,
+     "stars": 1421,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T21:48:54.545341+00:00",
+   "fetched_at": "2026-12-01T22:19:02.038403+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 159,
-     "comments": 72,
+     "comments": 74,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -307,13 +307,13 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 107,
-     "comments": 151,
+     "comments": 152,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T21:48:54.698664+00:00",
+   "fetched_at": "2026-12-01T22:19:02.195916+00:00",
    "stale": false,
    "items": [
     {
