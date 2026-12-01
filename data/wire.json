@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T04:14:12.738279+00:00",
+ "generated_at": "2026-12-01T04:14:28.591984+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T04:14:08.198664+00:00",
+   "fetched_at": "2026-12-01T04:14:24.523773+00:00",
    "stale": false,
    "items": [
     {
@@ -54,7 +54,7 @@
      "id": 50698903,
      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "score": 834,
+     "score": 835,
      "by": "rreyes1979",
      "time": 1796041487,
      "comments": 415
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T04:14:09.913406+00:00",
+   "fetched_at": "2026-12-01T04:14:26.244533+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T04:14:11.459460+00:00",
+   "fetched_at": "2026-12-01T04:14:27.553105+00:00",
    "stale": false,
    "items": [
     {
@@ -179,7 +179,7 @@
     {
      "full_name": "Reukix/Reloc",
      "url": "https://github.com/Reukix/Reloc",
-     "stars": 4217,
+     "stars": 4218,
      "language": "Swift",
      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
      "created_at": "2026-11-25T17:29:48Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 2036,
+     "stars": 2038,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T04:14:12.001334+00:00",
+   "fetched_at": "2026-12-01T04:14:28.011096+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T04:14:12.134853+00:00",
+   "fetched_at": "2026-12-01T04:14:28.232858+00:00",
    "stale": false,
    "items": [
     {
