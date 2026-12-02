@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T18:24:42.756014+00:00",
+ "generated_at": "2026-12-02T18:54:49.058865+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T18:24:37.659012+00:00",
+   "fetched_at": "2026-12-02T18:54:44.545354+00:00",
    "stale": false,
    "items": [
     {
      "id": 50730738,
-     "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+     "title": "NSA advises immediate transition to post-quantum cryptography",
      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "score": 669,
+     "score": 791,
      "by": "intunderflow",
      "time": 1796226747,
-     "comments": 440
+     "comments": 516
+    },
+    {
+     "id": 50732864,
+     "title": "The end of freelance web development",
+     "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+     "score": 48,
+     "by": "vishnugupta",
+     "time": 1796234441,
+     "comments": 17
     },
     {
      "id": 50732761,
      "title": "Subminute CI",
      "url": "https://engineering.moab.com/posts/subminute-ci/",
-     "score": 39,
+     "score": 62,
      "by": "tamentis",
      "time": 1796234046,
-     "comments": 7
+     "comments": 19
     },
     {
-     "id": 50733106,
-     "title": "Kagi Us-East4 Outage",
-     "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
-     "score": 12,
-     "by": "natebc",
-     "time": 1796235432,
-     "comments": 0
-    },
-    {
-     "id": 50733083,
-     "title": "Laravel Go",
-     "url": "https://github.com/laravel/go",
-     "score": 10,
-     "by": "adrianthedev",
-     "time": 1796235371,
-     "comments": 1
+     "id": 50716606,
+     "title": "Ask HN: Who is hiring? (December 2026)",
+     "url": null,
+     "score": 72,
+     "by": "whoishiring",
+     "time": 1796140900,
+     "comments": 157
     },
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 503,
+     "score": 511,
      "by": "estebandalelr",
      "time": 1796200883,
-     "comments": 104
+     "comments": 106
     },
     {
      "id": 50731215,
      "title": "Finding faster quantum algorithms with agents and formal verification",
      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "score": 36,
+     "score": 51,
      "by": "rbanffy",
      "time": 1796228423,
-     "comments": 4
+     "comments": 9
     },
     {
-     "id": 50719276,
-     "title": "The Michigan Left Is a Clever Highway Fix for Cutting Left-Turn Crashes",
-     "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-     "score": 21,
-     "by": "NaOH",
-     "time": 1796151147,
-     "comments": 19
+     "id": 50730556,
+     "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+     "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+     "score": 60,
+     "by": "jonbaer",
+     "time": 1796226111,
+     "comments": 150
+    },
+    {
+     "id": 50733552,
+     "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+     "url": "https://8e9f.github.io/amber_eye/",
+     "score": 9,
+     "by": "gcmeplz",
+     "time": 1796236715,
+     "comments": 0
+    },
+    {
+     "id": 50733106,
+     "title": "Kagi Us-East4 Outage",
+     "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+     "score": 33,
+     "by": "natebc",
+     "time": 1796235432,
+     "comments": 2
     },
     {
      "id": 50728302,
      "title": "Don't Trust People Who Talk Like This",
      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 669,
+     "score": 699,
      "by": "baud147258",
      "time": 1796215043,
-     "comments": 311
-    },
-    {
-     "id": 50730725,
-     "title": "Show HN: Warpspec \u2013 TLA+ model checking on a GPU, 4,600\u00d7 faster than TLC",
-     "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-     "score": 34,
-     "by": "praveenperera",
-     "time": 1796226679,
-     "comments": 2
+     "comments": 331
     },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1734,
+     "score": 1749,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 670
+     "comments": 672
     },
     {
-     "id": 50732321,
-     "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
-     "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
-     "score": 40,
-     "by": "bookofjoe",
-     "time": 1796232275,
-     "comments": 26
-    },
-    {
-     "id": 50731700,
-     "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-     "score": 51,
-     "by": "blinding-streak",
-     "time": 1796230046,
-     "comments": 13
+     "id": 50733083,
+     "title": "Laravel Go",
+     "url": "https://github.com/laravel/go",
+     "score": 60,
+     "by": "adrianthedev",
+     "time": 1796235371,
+     "comments": 52
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T18:24:38.939207+00:00",
+   "fetched_at": "2026-12-02T18:54:45.808811+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T18:24:40.922744+00:00",
+   "fetched_at": "2026-12-02T18:54:47.577008+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5385,
+     "stars": 5403,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3987,
+     "stars": 3995,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3197,
+     "stars": 3204,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1746,
+     "stars": 1747,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1725,
+     "stars": 1729,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1432,
+     "stars": 1441,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1269,
+     "stars": 1270,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1108,
+     "stars": 1109,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T18:24:41.863398+00:00",
+   "fetched_at": "2026-12-02T18:54:48.229030+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 183,
-     "comments": 97,
+     "comments": 98,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -263,20 +263,20 @@
      "published_at": "2026-11-27T14:00:00Z"
     },
     {
+     "title": "Nostalgia and the AI Productivity Paradox",
+     "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
+     "author": "Daniel Balcarek",
+     "reactions": 142,
+     "comments": 111,
+     "published_at": "2026-11-26T08:03:09Z"
+    },
+    {
      "title": "What to do when users create multiple accounts to abuse your AI",
      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
      "author": "Aliaksei Zelianouski",
      "reactions": 57,
-     "comments": 77,
+     "comments": 78,
      "published_at": "2026-11-30T18:12:02Z"
-    },
-    {
-     "title": "Nostalgia and the AI Productivity Paradox",
-     "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
-     "author": "Daniel Balcarek",
-     "reactions": 141,
-     "comments": 111,
-     "published_at": "2026-11-26T08:03:09Z"
     },
     {
      "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T18:24:42.143209+00:00",
+   "fetched_at": "2026-12-02T18:54:48.456839+00:00",
    "stale": false,
    "items": [
     {
