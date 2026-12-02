@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T05:21:01.036234+00:00",
+ "generated_at": "2026-12-02T05:51:08.530185+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T05:20:56.014529+00:00",
+   "fetched_at": "2026-12-02T05:51:03.189209+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1208,
+     "score": 1236,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 490
+     "comments": 501
     },
     {
      "id": 50723511,
      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-     "score": 150,
+     "score": 169,
      "by": "infosecau",
      "time": 1796172741,
-     "comments": 100
+     "comments": 121
     },
     {
      "id": 50724245,
      "title": "Repository Is Maintained by the New Official Heretic Community",
      "url": "https://github.com/Vinay-Umrethe/heretic",
-     "score": 75,
+     "score": 89,
      "by": "jacquesm",
      "time": 1796178649,
-     "comments": 9
+     "comments": 10
     },
     {
      "id": 50724381,
      "title": "OpenMono: The open-source mono font",
      "url": "https://openmono.com/",
-     "score": 54,
+     "score": 71,
      "by": "hn-aarvin",
      "time": 1796179806,
-     "comments": 17
-    },
-    {
-     "id": 50724017,
-     "title": "Code-driven AI illustrations are more useful than images from image models",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 70,
-     "by": "gmays",
-     "time": 1796176571,
-     "comments": 37
-    },
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 446,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 540
+     "comments": 21
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0 Released",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 27,
+     "score": 41,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 2
+     "comments": 4
     },
     {
-     "id": 50717444,
-     "title": "Ty 1.0: Fast Python type checker and language server",
-     "url": "https://astral.sh/blog/ty-1.0",
-     "score": 514,
-     "by": "burntsushi",
-     "time": 1796144120,
-     "comments": 121
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 459,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 542
     },
     {
      "id": 50718594,
      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 145,
+     "score": 153,
      "by": "ivell",
      "time": 1796148355,
-     "comments": 78
+     "comments": 85
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 198,
+     "score": 205,
      "by": "gmays",
      "time": 1796157585,
-     "comments": 63
+     "comments": 72
     },
     {
-     "id": 50693207,
-     "title": "Show HN: Gully Cricket",
-     "url": "https://varun.ca/gully-cricket/",
-     "score": 58,
-     "by": "winkerVSbecks",
-     "time": 1795992549,
-     "comments": 12
+     "id": 50724820,
+     "title": "Cognitive Surrender \u2013 Addyosmani.com",
+     "url": "https://addyosmani.com/blog/cognitive-surrender/",
+     "score": 19,
+     "by": "JohnBerryman",
+     "time": 1796183902,
+     "comments": 7
+    },
+    {
+     "id": 50717444,
+     "title": "Ty 1.0: Fast Python type checker and language server",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "score": 525,
+     "by": "burntsushi",
+     "time": 1796144120,
+     "comments": 123
+    },
+    {
+     "id": 50724017,
+     "title": "Code-driven AI illustrations are more useful than images from image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "score": 76,
+     "by": "gmays",
+     "time": 1796176571,
+     "comments": 46
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 280,
+     "score": 283,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 121
+     "comments": 124
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T05:20:57.338651+00:00",
+   "fetched_at": "2026-12-02T05:51:04.766448+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T05:20:59.479713+00:00",
+   "fetched_at": "2026-12-02T05:51:06.923528+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4452,
+     "stars": 4477,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3774,
+     "stars": 3786,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2894,
+     "stars": 2902,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1703,
+     "stars": 1708,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1554,
+     "stars": 1575,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1553,
+     "stars": 1561,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1077,
+     "stars": 1078,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "ZiZc3/VI-Patch",
      "url": "https://github.com/ZiZc3/VI-Patch",
-     "stars": 1051,
+     "stars": 1052,
      "language": "C",
      "description": "VI patches for PS5",
      "created_at": "2026-11-27T02:41:47Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T05:21:00.220943+00:00",
+   "fetched_at": "2026-12-02T05:51:07.544941+00:00",
    "stale": false,
    "items": [
     {
@@ -266,7 +266,7 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 164,
+     "reactions": 167,
      "comments": 78,
      "published_at": "2026-11-30T08:33:45Z"
     },
@@ -290,7 +290,7 @@
      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
      "author": "Hemapriya Kanagala",
-     "reactions": 120,
+     "reactions": 121,
      "comments": 70,
      "published_at": "2026-11-25T15:26:38Z"
     },
@@ -307,13 +307,13 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 107,
-     "comments": 154,
+     "comments": 155,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T05:21:00.376342+00:00",
+   "fetched_at": "2026-12-02T05:51:07.738273+00:00",
    "stale": false,
    "items": [
     {
