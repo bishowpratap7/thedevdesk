@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T16:24:17.514693+00:00",
+ "generated_at": "2026-12-02T16:54:23.479202+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T16:24:12.472093+00:00",
+   "fetched_at": "2026-12-02T16:54:19.102451+00:00",
    "stale": false,
    "items": [
     {
      "id": 50730738,
      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "score": 156,
+     "score": 313,
      "by": "intunderflow",
      "time": 1796226747,
-     "comments": 73
-    },
-    {
-     "id": 50726701,
-     "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
-     "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 442,
-     "by": "estebandalelr",
-     "time": 1796200883,
-     "comments": 93
-    },
-    {
-     "id": 50728302,
-     "title": "Don't Trust People Who Talk Like This",
-     "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 505,
-     "by": "baud147258",
-     "time": 1796215043,
-     "comments": 217
-    },
-    {
-     "id": 50729675,
-     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-     "score": 97,
-     "by": "ivorius",
-     "time": 1796222885,
-     "comments": 73
+     "comments": 198
     },
     {
      "id": 50730923,
      "title": "AI 'Prepping' for the Medium Term",
      "url": "https://anil.recoil.org/notes/ai-prepping",
-     "score": 7,
+     "score": 30,
      "by": "nerdypepper",
      "time": 1796227473,
+     "comments": 18
+    },
+    {
+     "id": 50726701,
+     "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "score": 453,
+     "by": "estebandalelr",
+     "time": 1796200883,
+     "comments": 98
+    },
+    {
+     "id": 50728302,
+     "title": "Don't Trust People Who Talk Like This",
+     "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+     "score": 559,
+     "by": "baud147258",
+     "time": 1796215043,
+     "comments": 241
+    },
+    {
+     "id": 50731511,
+     "title": "Codeberg has changed its Terms of Use",
+     "url": "https://codeberg.org/Codeberg/org/compare/17bdb39b0c1ecd0e423f3ba592650ce57fcdfbf5..71149c7fc95ccfeae36109b5cddca339e4aa1473?files=TermsOfUse.md#diff-d760d688bb9b929b62db808bfc76abe4493d095a",
+     "score": 7,
+     "by": "tosh",
+     "time": 1796229319,
      "comments": 1
     },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1685,
+     "score": 1696,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 658
+     "comments": 663
+    },
+    {
+     "id": 50729675,
+     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+     "score": 113,
+     "by": "ivorius",
+     "time": 1796222885,
+     "comments": 96
+    },
+    {
+     "id": 50731512,
+     "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+     "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+     "score": 18,
+     "by": "cf100clunk",
+     "time": 1796229322,
+     "comments": 1
     },
     {
      "id": 50728799,
      "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-     "score": 106,
+     "score": 125,
      "by": "geox",
      "time": 1796218234,
-     "comments": 49
+     "comments": 67
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 271,
+     "score": 277,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 37
-    },
-    {
-     "id": 50729515,
-     "title": "Objections to \"AI\"",
-     "url": "https://eugenrochko.com/robots",
-     "score": 311,
-     "by": "speckx",
-     "time": 1796222079,
-     "comments": 424
+     "comments": 38
     },
     {
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 378,
+     "score": 387,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 180
+     "comments": 181
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 648,
+     "score": 656,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 641
-    },
-    {
-     "id": 50727977,
-     "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
-     "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-     "score": 1,
-     "by": "adawg4",
-     "time": 1796212858,
-     "comments": 0
+     "comments": 643
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T16:24:13.679546+00:00",
+   "fetched_at": "2026-12-02T16:54:20.360653+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T16:24:15.911000+00:00",
+   "fetched_at": "2026-12-02T16:54:22.144629+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5272,
+     "stars": 5308,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3957,
+     "stars": 3968,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3164,
+     "stars": 3178,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1760,
+     "stars": 1762,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1727,
+     "stars": 1733,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1702,
+     "stars": 1712,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1375,
+     "stars": 1392,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1266,
+     "stars": 1267,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1102,
+     "stars": 1105,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T16:24:16.716427+00:00",
+   "fetched_at": "2026-12-02T16:54:22.687917+00:00",
    "stale": false,
    "items": [
     {
@@ -303,24 +303,24 @@
      "published_at": "2026-11-30T18:12:02Z"
     },
     {
-     "title": "30 minutes, they said \ud83d\ude05",
-     "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
-     "author": "Antonio ",
-     "reactions": 65,
-     "comments": 30,
-     "published_at": "2026-11-28T08:27:17Z"
+     "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+     "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+     "author": "Randal L. Schwartz",
+     "reactions": 46,
+     "comments": 62,
+     "published_at": "2026-11-27T16:31:24Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T16:24:16.858243+00:00",
+   "fetched_at": "2026-12-02T16:54:22.854127+00:00",
    "stale": false,
    "items": [
     {
      "name": "GitHub",
      "home": "https://www.githubstatus.com",
-     "indicator": "none",
-     "description": "All Systems Operational"
+     "indicator": "major",
+     "description": "Partial System Outage"
     },
     {
      "name": "Cloudflare",
