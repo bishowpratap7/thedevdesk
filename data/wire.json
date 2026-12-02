@@ -1,63 +1,72 @@
 {
- "generated_at": "2026-12-02T12:23:00.158430+00:00",
+ "generated_at": "2026-12-02T12:53:06.852459+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T12:22:55.041848+00:00",
+   "fetched_at": "2026-12-02T12:53:01.831139+00:00",
    "stale": false,
    "items": [
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 213,
+     "score": 238,
      "by": "estebandalelr",
      "time": 1796200883,
-     "comments": 48
+     "comments": 55
     },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1543,
+     "score": 1564,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 611
+     "comments": 618
+    },
+    {
+     "id": 50727922,
+     "title": "The Bitter Lesson Ate Your AI Factory",
+     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+     "score": 18,
+     "by": "adtovkat",
+     "time": 1796212333,
+     "comments": 7
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 200,
+     "score": 210,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 23
-    },
-    {
-     "id": 50724381,
-     "title": "OpenMono: The open-source mono font",
-     "url": "https://openmono.com/",
-     "score": 226,
-     "by": "hn-aarvin",
-     "time": 1796179806,
-     "comments": 66
+     "comments": 24
     },
     {
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 275,
+     "score": 290,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 142
+     "comments": 149
+    },
+    {
+     "id": 50724381,
+     "title": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/",
+     "score": 239,
+     "by": "hn-aarvin",
+     "time": 1796179806,
+     "comments": 71
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 568,
+     "score": 576,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 606
+     "comments": 612
     },
     {
      "id": 50727977,
@@ -69,19 +78,19 @@
      "comments": 0
     },
     {
-     "id": 50690049,
-     "title": "Paprika Powers This Village in Serbia",
-     "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-     "score": 75,
-     "by": "mooreds",
-     "time": 1795973188,
-     "comments": 33
+     "id": 50727375,
+     "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
+     "url": "https://joisig.com/code-like-a-viking",
+     "score": 14,
+     "by": "joisig",
+     "time": 1796207265,
+     "comments": 5
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 293,
+     "score": 300,
      "by": "gmays",
      "time": 1796157585,
      "comments": 105
@@ -90,33 +99,24 @@
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 619,
+     "score": 625,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 141
+     "comments": 142
     },
     {
-     "id": 50727375,
-     "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
-     "url": "https://joisig.com/code-like-a-viking",
-     "score": 5,
-     "by": "joisig",
-     "time": 1796207265,
-     "comments": 2
-    },
-    {
-     "id": 50718594,
-     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 221,
-     "by": "ivell",
-     "time": 1796148355,
-     "comments": 154
+     "id": 50690049,
+     "title": "Paprika Powers This Village in Serbia",
+     "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+     "score": 79,
+     "by": "mooreds",
+     "time": 1795973188,
+     "comments": 36
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T12:22:56.248603+00:00",
+   "fetched_at": "2026-12-02T12:53:03.069198+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T12:22:58.205171+00:00",
+   "fetched_at": "2026-12-02T12:53:05.037734+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4917,
+     "stars": 4976,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3885,
+     "stars": 3890,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3063,
+     "stars": 3083,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1738,
+     "stars": 1739,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1674,
+     "stars": 1678,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,26 +203,26 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1652,
+     "stars": 1661,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
     },
     {
-     "full_name": "DoubleGhosty/cool_fox",
-     "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1253,
-     "language": "Rust",
-     "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-     "created_at": "2026-11-26T08:48:31Z"
-    },
-    {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1248,
+     "stars": 1269,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
+    },
+    {
+     "full_name": "DoubleGhosty/cool_fox",
+     "url": "https://github.com/DoubleGhosty/cool_fox",
+     "stars": 1254,
+     "language": "Rust",
+     "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+     "created_at": "2026-11-26T08:48:31Z"
     },
     {
      "full_name": "Wangdev0/ebti",
@@ -235,7 +235,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1092,
+     "stars": 1093,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T12:22:58.948391+00:00",
+   "fetched_at": "2026-12-02T12:53:05.768874+00:00",
    "stale": false,
    "items": [
     {
@@ -258,8 +258,8 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 177,
-     "comments": 83,
+     "reactions": 178,
+     "comments": 85,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -274,8 +274,8 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 138,
-     "comments": 107,
+     "reactions": 139,
+     "comments": 108,
      "published_at": "2026-11-26T08:03:09Z"
     },
     {
@@ -285,14 +285,6 @@
      "reactions": 125,
      "comments": 75,
      "published_at": "2026-11-25T15:26:38Z"
-    },
-    {
-     "title": "I Know It's You, But I Can't Prove It",
-     "url": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
-     "author": "Elmar Chavez",
-     "reactions": 36,
-     "comments": 22,
-     "published_at": "2026-11-25T12:24:08Z"
     },
     {
      "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
@@ -309,18 +301,26 @@
      "reactions": 53,
      "comments": 49,
      "published_at": "2026-11-26T09:02:00Z"
+    },
+    {
+     "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
+     "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
+     "author": "xulingfeng",
+     "reactions": 122,
+     "comments": 146,
+     "published_at": "2026-11-26T08:16:05Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T12:22:59.147526+00:00",
+   "fetched_at": "2026-12-02T12:53:05.955406+00:00",
    "stale": false,
    "items": [
     {
      "name": "GitHub",
      "home": "https://www.githubstatus.com",
-     "indicator": "none",
-     "description": "All Systems Operational"
+     "indicator": "minor",
+     "description": "Partially Degraded Service"
     },
     {
      "name": "Cloudflare",
