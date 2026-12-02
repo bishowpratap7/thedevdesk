@@ -1,87 +1,96 @@
 {
- "generated_at": "2026-12-02T08:51:51.363487+00:00",
+ "generated_at": "2026-12-02T09:21:58.778867+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T08:51:45.835947+00:00",
+   "fetched_at": "2026-12-02T09:21:53.278143+00:00",
    "stale": false,
    "items": [
+    {
+     "id": 50726701,
+     "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "score": 44,
+     "by": "estebandalelr",
+     "time": 1796200883,
+     "comments": 6
+    },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1432,
+     "score": 1454,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 577
-    },
-    {
-     "id": 50724771,
-     "title": "TinyGo 0.45.0 Released",
-     "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 135,
-     "by": "iaaan",
-     "time": 1796183399,
-     "comments": 14
-    },
-    {
-     "id": 50724017,
-     "title": "Code-driven AI illustrations are more useful than images from image models",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 184,
-     "by": "gmays",
-     "time": 1796176571,
-     "comments": 105
+     "comments": 588
     },
     {
      "id": 50690049,
      "title": "Paprika Powers This Village in Serbia",
      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-     "score": 36,
+     "score": 46,
      "by": "mooreds",
      "time": 1795973188,
-     "comments": 2
+     "comments": 7
+    },
+    {
+     "id": 50724771,
+     "title": "TinyGo 0.45.0",
+     "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+     "score": 145,
+     "by": "iaaan",
+     "time": 1796183399,
+     "comments": 14
     },
     {
      "id": 50724381,
      "title": "OpenMono: The open-source mono font",
      "url": "https://openmono.com/",
-     "score": 150,
+     "score": 163,
      "by": "hn-aarvin",
      "time": 1796179806,
-     "comments": 50
+     "comments": 52
+    },
+    {
+     "id": 50724017,
+     "title": "Code-driven AI illustrations are more useful than images from image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "score": 200,
+     "by": "gmays",
+     "time": 1796176571,
+     "comments": 111
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 518,
+     "score": 527,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 570
+     "comments": 578
     },
     {
-     "id": 50726701,
-     "title": "DeepMind's Model for Cancer Therapies",
-     "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 3,
-     "by": "estebandalelr",
-     "time": 1796200883,
-     "comments": 0
+     "id": 50726147,
+     "title": "Minimal dark mode styles for Hacker News",
+     "url": "https://antonz.org/hn-dark-mode/",
+     "score": 24,
+     "by": "ingve",
+     "time": 1796195772,
+     "comments": 9
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 254,
+     "score": 263,
      "by": "gmays",
      "time": 1796157585,
-     "comments": 84
+     "comments": 88
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 582,
+     "score": 585,
      "by": "burntsushi",
      "time": 1796144120,
      "comments": 133
@@ -90,10 +99,10 @@
      "id": 50718594,
      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 183,
+     "score": 193,
      "by": "ivell",
      "time": 1796148355,
-     "comments": 122
+     "comments": 130
     },
     {
      "id": 50719485,
@@ -102,21 +111,12 @@
      "score": 316,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 136
-    },
-    {
-     "id": 50721509,
-     "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
-     "url": "https://www.microcontroland.org/en/projet.html",
-     "score": 56,
-     "by": "dverlaeckt80",
-     "time": 1796161667,
-     "comments": 15
+     "comments": 138
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T08:51:47.318738+00:00",
+   "fetched_at": "2026-12-02T09:21:54.933216+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T08:51:49.749727+00:00",
+   "fetched_at": "2026-12-02T09:21:57.183901+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4673,
+     "stars": 4709,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3832,
+     "stars": 3841,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2973,
+     "stars": 2993,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1724,
+     "stars": 1727,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1638,
+     "stars": 1642,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1601,
+     "stars": 1603,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1128,
+     "stars": 1142,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T08:51:50.469884+00:00",
+   "fetched_at": "2026-12-02T09:21:57.958186+00:00",
    "stale": false,
    "items": [
     {
@@ -258,8 +258,8 @@
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 171,
-     "comments": 80,
+     "reactions": 172,
+     "comments": 81,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -299,7 +299,7 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 109,
-     "comments": 170,
+     "comments": 171,
      "published_at": "2026-11-29T13:42:07Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T08:51:50.615005+00:00",
+   "fetched_at": "2026-12-02T09:21:58.207121+00:00",
    "stale": false,
    "items": [
     {
