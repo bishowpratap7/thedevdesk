@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T17:54:35.969852+00:00",
+ "generated_at": "2026-12-02T18:24:42.756014+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T17:54:31.791076+00:00",
+   "fetched_at": "2026-12-02T18:24:37.659012+00:00",
    "stale": false,
    "items": [
     {
      "id": 50730738,
      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "score": 545,
+     "score": 669,
      "by": "intunderflow",
      "time": 1796226747,
-     "comments": 342
+     "comments": 440
+    },
+    {
+     "id": 50732761,
+     "title": "Subminute CI",
+     "url": "https://engineering.moab.com/posts/subminute-ci/",
+     "score": 39,
+     "by": "tamentis",
+     "time": 1796234046,
+     "comments": 7
+    },
+    {
+     "id": 50733106,
+     "title": "Kagi Us-East4 Outage",
+     "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+     "score": 12,
+     "by": "natebc",
+     "time": 1796235432,
+     "comments": 0
+    },
+    {
+     "id": 50733083,
+     "title": "Laravel Go",
+     "url": "https://github.com/laravel/go",
+     "score": 10,
+     "by": "adrianthedev",
+     "time": 1796235371,
+     "comments": 1
     },
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 488,
+     "score": 503,
      "by": "estebandalelr",
      "time": 1796200883,
-     "comments": 103
-    },
-    {
-     "id": 50728302,
-     "title": "Don't Trust People Who Talk Like This",
-     "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 633,
-     "by": "baud147258",
-     "time": 1796215043,
-     "comments": 287
-    },
-    {
-     "id": 50730923,
-     "title": "AI 'Prepping' for the Medium Term",
-     "url": "https://anil.recoil.org/notes/ai-prepping",
-     "score": 86,
-     "by": "nerdypepper",
-     "time": 1796227473,
-     "comments": 79
-    },
-    {
-     "id": 50718402,
-     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-     "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1723,
-     "by": "mtw14",
-     "time": 1796147550,
-     "comments": 668
+     "comments": 104
     },
     {
      "id": 50731215,
      "title": "Finding faster quantum algorithms with agents and formal verification",
      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "score": 13,
+     "score": 36,
      "by": "rbanffy",
      "time": 1796228423,
-     "comments": 1
+     "comments": 4
     },
     {
-     "id": 50729675,
-     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-     "score": 148,
-     "by": "ivorius",
-     "time": 1796222885,
-     "comments": 123
+     "id": 50719276,
+     "title": "The Michigan Left Is a Clever Highway Fix for Cutting Left-Turn Crashes",
+     "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+     "score": 21,
+     "by": "NaOH",
+     "time": 1796151147,
+     "comments": 19
     },
     {
-     "id": 50731512,
-     "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-     "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-     "score": 65,
-     "by": "cf100clunk",
-     "time": 1796229322,
-     "comments": 42
+     "id": 50728302,
+     "title": "Don't Trust People Who Talk Like This",
+     "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+     "score": 669,
+     "by": "baud147258",
+     "time": 1796215043,
+     "comments": 311
     },
     {
      "id": 50730725,
      "title": "Show HN: Warpspec \u2013 TLA+ model checking on a GPU, 4,600\u00d7 faster than TLC",
      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-     "score": 20,
+     "score": 34,
      "by": "praveenperera",
      "time": 1796226679,
      "comments": 2
     },
     {
-     "id": 50724771,
-     "title": "TinyGo 0.45.0",
-     "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 282,
-     "by": "iaaan",
-     "time": 1796183399,
-     "comments": 43
+     "id": 50718402,
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "score": 1734,
+     "by": "mtw14",
+     "time": 1796147550,
+     "comments": 670
     },
     {
-     "id": 50724017,
-     "title": "Code-driven AI illustrations are more useful than images from image models",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 413,
-     "by": "gmays",
-     "time": 1796176571,
-     "comments": 187
+     "id": 50732321,
+     "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+     "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+     "score": 40,
+     "by": "bookofjoe",
+     "time": 1796232275,
+     "comments": 26
     },
     {
      "id": 50731700,
      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-     "score": 24,
+     "score": 51,
      "by": "blinding-streak",
      "time": 1796230046,
-     "comments": 3
+     "comments": 13
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T17:54:32.948004+00:00",
+   "fetched_at": "2026-12-02T18:24:38.939207+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T17:54:34.598059+00:00",
+   "fetched_at": "2026-12-02T18:24:40.922744+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5359,
+     "stars": 5385,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3979,
+     "stars": 3987,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3193,
+     "stars": 3197,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1743,
+     "stars": 1746,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1720,
+     "stars": 1725,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1422,
+     "stars": 1432,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1270,
+     "stars": 1269,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -243,15 +243,15 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T17:54:35.144371+00:00",
+   "fetched_at": "2026-12-02T18:24:41.863398+00:00",
    "stale": false,
    "items": [
     {
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 182,
-     "comments": 96,
+     "reactions": 183,
+     "comments": 97,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -283,7 +283,7 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 112,
-     "comments": 188,
+     "comments": 190,
      "published_at": "2026-11-29T13:42:07Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T17:54:35.304932+00:00",
+   "fetched_at": "2026-12-02T18:24:42.143209+00:00",
    "stale": false,
    "items": [
     {
