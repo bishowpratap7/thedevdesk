@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T15:24:04.104684+00:00",
+ "generated_at": "2026-12-02T15:54:10.434991+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T15:23:59.099368+00:00",
+   "fetched_at": "2026-12-02T15:54:05.795521+00:00",
    "stale": false,
    "items": [
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 391,
+     "score": 418,
      "by": "estebandalelr",
      "time": 1796200883,
-     "comments": 86
+     "comments": 88
     },
     {
      "id": 50729675,
      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-     "score": 24,
+     "score": 68,
      "by": "ivorius",
      "time": 1796222885,
-     "comments": 9
-    },
-    {
-     "id": 50729515,
-     "title": "Objections to \"AI\"",
-     "url": "https://eugenrochko.com/robots",
-     "score": 186,
-     "by": "speckx",
-     "time": 1796222079,
-     "comments": 194
+     "comments": 45
     },
     {
      "id": 50728302,
      "title": "Don't Trust People Who Talk Like This",
      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 373,
+     "score": 439,
      "by": "baud147258",
      "time": 1796215043,
-     "comments": 169
+     "comments": 189
     },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1658,
+     "score": 1671,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 646
+     "comments": 653
     },
     {
-     "id": 50727922,
-     "title": "The Bitter Lesson Ate Your AI Factory",
-     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-     "score": 198,
-     "by": "adtovkat",
-     "time": 1796212333,
-     "comments": 178
+     "id": 50729515,
+     "title": "Objections to \"AI\"",
+     "url": "https://eugenrochko.com/robots",
+     "score": 254,
+     "by": "speckx",
+     "time": 1796222079,
+     "comments": 313
     },
     {
      "id": 50728799,
      "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-     "score": 64,
+     "score": 83,
      "by": "geox",
      "time": 1796218234,
-     "comments": 27
+     "comments": 36
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 259,
+     "score": 265,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 34
+     "comments": 36
+    },
+    {
+     "id": 50727922,
+     "title": "The Bitter Lesson Ate Your AI Factory",
+     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+     "score": 222,
+     "by": "adtovkat",
+     "time": 1796212333,
+     "comments": 196
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 629,
+     "score": 637,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 632
+     "comments": 635
     },
     {
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 350,
+     "score": 360,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 168
+     "comments": 175
     },
     {
      "id": 50724381,
      "title": "OpenMono: The open-source mono font",
      "url": "https://openmono.com/",
-     "score": 285,
+     "score": 292,
      "by": "hn-aarvin",
      "time": 1796179806,
-     "comments": 87
+     "comments": 89
     },
     {
-     "id": 50720734,
-     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 327,
-     "by": "gmays",
-     "time": 1796157585,
-     "comments": 109
+     "id": 50727977,
+     "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+     "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+     "score": 1,
+     "by": "adawg4",
+     "time": 1796212858,
+     "comments": 0
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T15:24:00.546933+00:00",
+   "fetched_at": "2026-12-02T15:54:06.994496+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T15:24:02.546034+00:00",
+   "fetched_at": "2026-12-02T15:54:08.810826+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5199,
+     "stars": 5237,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3944,
+     "stars": 3950,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3146,
+     "stars": 3155,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1754,
+     "stars": 1759,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1718,
+     "stars": 1721,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1689,
+     "stars": 1696,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1352,
+     "stars": 1361,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -243,22 +243,22 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T15:24:03.346316+00:00",
+   "fetched_at": "2026-12-02T15:54:09.481044+00:00",
    "stale": false,
    "items": [
     {
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 180,
-     "comments": 91,
+     "reactions": 181,
+     "comments": 92,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
      "title": "What was your win this week!?",
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
-     "reactions": 113,
+     "reactions": 114,
      "comments": 59,
      "published_at": "2026-11-27T14:00:00Z"
     },
@@ -271,18 +271,10 @@
      "published_at": "2026-11-26T08:03:09Z"
     },
     {
-     "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
-     "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
-     "author": "Hemapriya Kanagala",
-     "reactions": 126,
-     "comments": 76,
-     "published_at": "2026-11-25T15:26:38Z"
-    },
-    {
      "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
-     "reactions": 111,
+     "reactions": 112,
      "comments": 185,
      "published_at": "2026-11-29T13:42:07Z"
     },
@@ -306,14 +298,22 @@
      "title": "What to do when users create multiple accounts to abuse your AI",
      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
      "author": "Aliaksei Zelianouski",
-     "reactions": 51,
-     "comments": 73,
+     "reactions": 52,
+     "comments": 75,
      "published_at": "2026-11-30T18:12:02Z"
+    },
+    {
+     "title": "30 minutes, they said \ud83d\ude05",
+     "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
+     "author": "Antonio ",
+     "reactions": 65,
+     "comments": 30,
+     "published_at": "2026-11-28T08:27:17Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T15:24:03.451437+00:00",
+   "fetched_at": "2026-12-02T15:54:09.702251+00:00",
    "stale": false,
    "items": [
     {
