@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T03:50:28.923173+00:00",
+ "generated_at": "2026-12-02T04:20:34.431165+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T03:50:24.982496+00:00",
+   "fetched_at": "2026-12-02T04:20:30.674232+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1119,
+     "score": 1151,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 463
+     "comments": 470
     },
     {
      "id": 50723511,
      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-     "score": 84,
+     "score": 108,
      "by": "infosecau",
      "time": 1796172741,
-     "comments": 34
+     "comments": 56
     },
     {
      "id": 50724245,
      "title": "Repository Is Maintained by the New Official Heretic Community",
      "url": "https://github.com/Vinay-Umrethe/heretic",
-     "score": 28,
+     "score": 46,
      "by": "jacquesm",
      "time": 1796178649,
-     "comments": 1
+     "comments": 3
+    },
+    {
+     "id": 50724381,
+     "title": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/",
+     "score": 25,
+     "by": "hn-aarvin",
+     "time": 1796179806,
+     "comments": 5
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 420,
+     "score": 428,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 532
-    },
-    {
-     "id": 50720734,
-     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 176,
-     "by": "gmays",
-     "time": 1796157585,
-     "comments": 49
+     "comments": 534
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 489,
+     "score": 497,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 118
+     "comments": 119
     },
     {
      "id": 50718594,
      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 119,
+     "score": 129,
      "by": "ivell",
      "time": 1796148355,
-     "comments": 62
+     "comments": 67
+    },
+    {
+     "id": 50720734,
+     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "score": 184,
+     "by": "gmays",
+     "time": 1796157585,
+     "comments": 55
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 258,
+     "score": 265,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 116
+     "comments": 120
     },
     {
      "id": 50693207,
      "title": "Show HN: Gully Cricket",
      "url": "https://varun.ca/gully-cricket/",
-     "score": 36,
+     "score": 46,
      "by": "winkerVSbecks",
      "time": 1795992549,
      "comments": 8
     },
     {
-     "id": 50722317,
-     "title": "Warren Buffett has died",
-     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "score": 1287,
-     "by": "United857",
-     "time": 1796166252,
-     "comments": 503
+     "id": 50724017,
+     "title": "Code-driven AI illustrations are more useful than images from image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "score": 35,
+     "by": "gmays",
+     "time": 1796176571,
+     "comments": 4
     },
     {
      "id": 50721160,
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-     "score": 92,
+     "score": 97,
      "by": "cobychapple",
      "time": 1796160001,
      "comments": 14
-    },
-    {
-     "id": 50716305,
-     "title": "Cryptopocalypse",
-     "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 518,
-     "by": "_delirium",
-     "time": 1796139469,
-     "comments": 290
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T03:50:26.447840+00:00",
+   "fetched_at": "2026-12-02T04:20:32.248116+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T03:50:27.863328+00:00",
+   "fetched_at": "2026-12-02T04:20:33.527355+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4341,
+     "stars": 4370,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3731,
+     "stars": 3744,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2860,
+     "stars": 2876,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1689,
+     "stars": 1694,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1536,
+     "stars": 1539,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1522,
+     "stars": 1531,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1241,
+     "stars": 1242,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1073,
+     "stars": 1076,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T03:50:28.392560+00:00",
+   "fetched_at": "2026-12-02T04:20:33.943544+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 163,
-     "comments": 76,
+     "comments": 77,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -306,14 +306,14 @@
      "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
-     "reactions": 108,
+     "reactions": 107,
      "comments": 154,
      "published_at": "2026-11-29T13:42:07Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T03:50:28.464299+00:00",
+   "fetched_at": "2026-12-02T04:20:34.006212+00:00",
    "stale": false,
    "items": [
     {
