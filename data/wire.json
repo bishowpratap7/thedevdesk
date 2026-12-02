@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T15:23:45.619399+00:00",
+ "generated_at": "2026-12-02T15:24:04.104684+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T15:23:39.721823+00:00",
+   "fetched_at": "2026-12-02T15:23:59.099368+00:00",
    "stale": false,
    "items": [
     {
@@ -18,7 +18,7 @@
      "id": 50729675,
      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-     "score": 23,
+     "score": 24,
      "by": "ivorius",
      "time": 1796222885,
      "comments": 9
@@ -36,7 +36,7 @@
      "id": 50728302,
      "title": "Don't Trust People Who Talk Like This",
      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 370,
+     "score": 373,
      "by": "baud147258",
      "time": 1796215043,
      "comments": 169
@@ -45,7 +45,7 @@
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1657,
+     "score": 1658,
      "by": "mtw14",
      "time": 1796147550,
      "comments": 646
@@ -63,7 +63,7 @@
      "id": 50728799,
      "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-     "score": 62,
+     "score": 64,
      "by": "geox",
      "time": 1796218234,
      "comments": 27
@@ -72,10 +72,10 @@
      "id": 50724771,
      "title": "TinyGo 0.45.0",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 258,
+     "score": 259,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 33
+     "comments": 34
     },
     {
      "id": 50698717,
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T15:23:41.476573+00:00",
+   "fetched_at": "2026-12-02T15:24:00.546933+00:00",
    "stale": false,
    "items": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T15:23:43.645968+00:00",
+   "fetched_at": "2026-12-02T15:24:02.546034+00:00",
    "stale": false,
    "items": [
     {
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T15:23:44.499551+00:00",
+   "fetched_at": "2026-12-02T15:24:03.346316+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T15:23:44.739880+00:00",
+   "fetched_at": "2026-12-02T15:24:03.451437+00:00",
    "stale": false,
    "items": [
     {
