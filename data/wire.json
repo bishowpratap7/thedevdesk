@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-02T08:21:43.086647+00:00",
+ "generated_at": "2026-12-02T08:51:51.363487+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T08:21:37.611346+00:00",
+   "fetched_at": "2026-12-02T08:51:45.835947+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1404,
+     "score": 1432,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 567
+     "comments": 577
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0 Released",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 125,
+     "score": 135,
      "by": "iaaan",
      "time": 1796183399,
      "comments": 14
@@ -27,96 +27,96 @@
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 163,
+     "score": 184,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 98
-    },
-    {
-     "id": 50724381,
-     "title": "OpenMono: The open-source mono font",
-     "url": "https://openmono.com/",
-     "score": 136,
-     "by": "hn-aarvin",
-     "time": 1796179806,
-     "comments": 42
-    },
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 509,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 568
+     "comments": 105
     },
     {
      "id": 50690049,
      "title": "Paprika Powers This Village in Serbia",
      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-     "score": 22,
+     "score": 36,
      "by": "mooreds",
      "time": 1795973188,
+     "comments": 2
+    },
+    {
+     "id": 50724381,
+     "title": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/",
+     "score": 150,
+     "by": "hn-aarvin",
+     "time": 1796179806,
+     "comments": 50
+    },
+    {
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 518,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 570
+    },
+    {
+     "id": 50726701,
+     "title": "DeepMind's Model for Cancer Therapies",
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "score": 3,
+     "by": "estebandalelr",
+     "time": 1796200883,
      "comments": 0
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 245,
+     "score": 254,
      "by": "gmays",
      "time": 1796157585,
-     "comments": 82
+     "comments": 84
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 575,
+     "score": 582,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 131
+     "comments": 133
     },
     {
      "id": 50718594,
      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 178,
+     "score": 183,
      "by": "ivell",
      "time": 1796148355,
-     "comments": 117
+     "comments": 122
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 313,
+     "score": 316,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 135
+     "comments": 136
     },
     {
      "id": 50721509,
      "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
      "url": "https://www.microcontroland.org/en/projet.html",
-     "score": 50,
+     "score": 56,
      "by": "dverlaeckt80",
      "time": 1796161667,
-     "comments": 12
-    },
-    {
-     "id": 50724245,
-     "title": "Repository Is Maintained by the New Official Heretic Community",
-     "url": "https://github.com/Vinay-Umrethe/heretic",
-     "score": 139,
-     "by": "jacquesm",
-     "time": 1796178649,
-     "comments": 13
+     "comments": 15
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T08:21:39.171863+00:00",
+   "fetched_at": "2026-12-02T08:51:47.318738+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T08:21:41.432146+00:00",
+   "fetched_at": "2026-12-02T08:51:49.749727+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4634,
+     "stars": 4673,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3823,
+     "stars": 3832,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2955,
+     "stars": 2973,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1720,
+     "stars": 1724,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1629,
+     "stars": 1638,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1593,
+     "stars": 1601,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1250,
+     "stars": 1249,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -227,7 +227,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1114,
+     "stars": 1128,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1084,
+     "stars": 1085,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,31 +243,23 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T08:21:42.332995+00:00",
+   "fetched_at": "2026-12-02T08:51:50.469884+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 161,
-     "comments": 94,
+     "reactions": 162,
+     "comments": 95,
      "published_at": "2026-11-25T14:05:36Z"
-    },
-    {
-     "title": "The Price You Pay for Passion",
-     "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
-     "author": "Sylwia Laskowska",
-     "reactions": 182,
-     "comments": 115,
-     "published_at": "2026-11-25T08:29:06Z"
     },
     {
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 169,
-     "comments": 79,
+     "reactions": 171,
+     "comments": 80,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -282,16 +274,16 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 135,
-     "comments": 106,
+     "reactions": 136,
+     "comments": 107,
      "published_at": "2026-11-26T08:03:09Z"
     },
     {
      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
      "author": "Hemapriya Kanagala",
-     "reactions": 122,
-     "comments": 70,
+     "reactions": 123,
+     "comments": 71,
      "published_at": "2026-11-25T15:26:38Z"
     },
     {
@@ -307,13 +299,21 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 109,
-     "comments": 167,
+     "comments": 170,
      "published_at": "2026-11-29T13:42:07Z"
+    },
+    {
+     "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
+     "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
+     "author": "xulingfeng",
+     "reactions": 122,
+     "comments": 146,
+     "published_at": "2026-11-26T08:16:05Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T08:21:42.472365+00:00",
+   "fetched_at": "2026-12-02T08:51:50.615005+00:00",
    "stale": false,
    "items": [
     {
