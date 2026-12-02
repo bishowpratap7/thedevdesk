@@ -1,90 +1,99 @@
 {
- "generated_at": "2026-12-02T13:53:20.948248+00:00",
+ "generated_at": "2026-12-02T14:23:29.869516+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T13:53:16.012643+00:00",
+   "fetched_at": "2026-12-02T14:23:22.773909+00:00",
    "stale": false,
    "items": [
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 303,
+     "score": 338,
      "by": "estebandalelr",
      "time": 1796200883,
-     "comments": 70
-    },
-    {
-     "id": 50718402,
-     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-     "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1599,
-     "by": "mtw14",
-     "time": 1796147550,
-     "comments": 631
+     "comments": 75
     },
     {
      "id": 50728302,
      "title": "Don't Trust People Who Talk Like This",
      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 107,
+     "score": 203,
      "by": "baud147258",
      "time": 1796215043,
-     "comments": 36
+     "comments": 94
+    },
+    {
+     "id": 50718402,
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "score": 1624,
+     "by": "mtw14",
+     "time": 1796147550,
+     "comments": 637
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 231,
+     "score": 238,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 28
-    },
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 594,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 617
+     "comments": 31
     },
     {
      "id": 50727922,
      "title": "The Bitter Lesson Ate Your AI Factory",
      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-     "score": 100,
+     "score": 137,
      "by": "adtovkat",
      "time": 1796212333,
-     "comments": 92
+     "comments": 126
+    },
+    {
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 612,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 620
     },
     {
      "id": 50724381,
      "title": "OpenMono: The open-source mono font",
      "url": "https://openmono.com/",
-     "score": 252,
+     "score": 270,
      "by": "hn-aarvin",
      "time": 1796179806,
-     "comments": 79
+     "comments": 81
     },
     {
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 308,
+     "score": 322,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 157
+     "comments": 162
+    },
+    {
+     "id": 50728799,
+     "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
+     "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+     "score": 23,
+     "by": "geox",
+     "time": 1796218234,
+     "comments": 5
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 310,
+     "score": 319,
      "by": "gmays",
      "time": 1796157585,
-     "comments": 108
+     "comments": 109
     },
     {
      "id": 50727977,
@@ -96,27 +105,18 @@
      "comments": 0
     },
     {
-     "id": 50727375,
-     "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
-     "url": "https://joisig.com/code-like-a-viking",
-     "score": 22,
-     "by": "joisig",
-     "time": 1796207265,
-     "comments": 9
-    },
-    {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 639,
+     "score": 645,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 145
+     "comments": 147
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T13:53:17.284706+00:00",
+   "fetched_at": "2026-12-02T14:23:25.494302+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T13:53:19.176895+00:00",
+   "fetched_at": "2026-12-02T14:23:27.905692+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5066,
+     "stars": 5109,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3911,
+     "stars": 3920,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3115,
+     "stars": 3123,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1746,
+     "stars": 1748,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1696,
+     "stars": 1704,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1674,
+     "stars": 1682,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1305,
+     "stars": 1320,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1257,
+     "stars": 1259,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1095,
+     "stars": 1097,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,30 +243,22 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T13:53:19.944111+00:00",
+   "fetched_at": "2026-12-02T14:23:28.679954+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "The mental toll of working in tech",
-     "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
-     "author": "Klaudia Grzondziel",
-     "reactions": 165,
-     "comments": 95,
-     "published_at": "2026-11-25T14:05:36Z"
-    },
     {
      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
-     "reactions": 179,
-     "comments": 87,
+     "reactions": 180,
+     "comments": 89,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
      "title": "What was your win this week!?",
      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
      "author": "Jess Lee",
-     "reactions": 112,
+     "reactions": 113,
      "comments": 59,
      "published_at": "2026-11-27T14:00:00Z"
     },
@@ -291,7 +283,7 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 110,
-     "comments": 181,
+     "comments": 183,
      "published_at": "2026-11-29T13:42:07Z"
     },
     {
@@ -309,11 +301,19 @@
      "reactions": 122,
      "comments": 146,
      "published_at": "2026-11-26T08:16:05Z"
+    },
+    {
+     "title": "What to do when users create multiple accounts to abuse your AI",
+     "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+     "author": "Aliaksei Zelianouski",
+     "reactions": 51,
+     "comments": 65,
+     "published_at": "2026-11-30T18:12:02Z"
     }
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T13:53:20.152999+00:00",
+   "fetched_at": "2026-12-02T14:23:28.894579+00:00",
    "stale": false,
    "items": [
     {
