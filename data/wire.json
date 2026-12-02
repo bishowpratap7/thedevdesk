@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-01T23:49:22.620133+00:00",
+ "generated_at": "2026-12-02T00:19:29.331990+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-01T23:49:17.510641+00:00",
+   "fetched_at": "2026-12-02T00:19:24.257107+00:00",
    "stale": false,
    "items": [
     {
      "id": 50722317,
      "title": "Warren Buffett has died",
      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "score": 294,
+     "score": 569,
      "by": "United857",
      "time": 1796166252,
-     "comments": 99
+     "comments": 217
     },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 815,
+     "score": 849,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 350
+     "comments": 363
     },
     {
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 311,
+     "score": 329,
      "by": "saisundar",
      "time": 1796039570,
-     "comments": 490
+     "comments": 492
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 84,
+     "score": 97,
      "by": "gmays",
      "time": 1796157585,
-     "comments": 21
+     "comments": 25
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 188,
+     "score": 203,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 77
+     "comments": 89
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 383,
+     "score": 395,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 95
+     "comments": 96
+    },
+    {
+     "id": 50721809,
+     "title": "The Moat Is Sinking",
+     "url": "https://sharamp.com/personal/moat/",
+     "score": 32,
+     "by": "BrokenMirror",
+     "time": 1796163336,
+     "comments": 30
     },
     {
      "id": 50721160,
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-     "score": 49,
+     "score": 57,
      "by": "cobychapple",
      "time": 1796160001,
      "comments": 9
     },
     {
+     "id": 50718594,
+     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+     "score": 37,
+     "by": "ivell",
+     "time": 1796148355,
+     "comments": 7
+    },
+    {
      "id": 50720630,
      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-     "score": 53,
+     "score": 62,
      "by": "hasheddan",
      "time": 1796157045,
-     "comments": 11
+     "comments": 12
     },
     {
      "id": 50721097,
      "title": "The cost of a story, and how it\u2019s gone since we removed the paywall",
      "url": "https://www.sltrib.com/annual-report-2026/",
-     "score": 42,
+     "score": 47,
      "by": "danso",
      "time": 1796159661,
-     "comments": 17
-    },
-    {
-     "id": 50718594,
-     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 18,
-     "by": "ivell",
-     "time": 1796148355,
-     "comments": 3
+     "comments": 20
     },
     {
      "id": 50717614,
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-     "score": 168,
+     "score": 172,
      "by": "carlesonielfa",
      "time": 1796144787,
-     "comments": 42
-    },
-    {
-     "id": 50716305,
-     "title": "Cryptopocalypse",
-     "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 436,
-     "by": "_delirium",
-     "time": 1796139469,
-     "comments": 249
+     "comments": 43
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-01T23:49:19.452845+00:00",
+   "fetched_at": "2026-12-02T00:19:25.625764+00:00",
    "stale": false,
    "items": [
     {
@@ -157,37 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-01T23:49:21.507993+00:00",
+   "fetched_at": "2026-12-02T00:19:27.787484+00:00",
    "stale": false,
    "items": [
     {
-     "full_name": "alesha-pro/llm.asm",
-     "url": "https://github.com/alesha-pro/llm.asm",
-     "stars": 4582,
-     "language": "Assembly",
-     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-     "created_at": "2026-11-25T07:28:51Z"
-    },
-    {
-     "full_name": "nexu-io/opengame",
-     "url": "https://github.com/nexu-io/opengame",
-     "stars": 4530,
-     "language": "TypeScript",
-     "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-     "created_at": "2026-11-25T10:35:45Z"
-    },
-    {
-     "full_name": "Reukix/Reloc",
-     "url": "https://github.com/Reukix/Reloc",
-     "stars": 4473,
-     "language": "Swift",
-     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-     "created_at": "2026-11-25T17:29:48Z"
-    },
-    {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4043,
+     "stars": 4093,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -195,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3650,
+     "stars": 3661,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -203,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2773,
+     "stars": 2788,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -219,7 +195,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1495,
+     "stars": 1499,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -227,23 +203,47 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1437,
+     "stars": 1441,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
     },
     {
-     "full_name": "lsernau/grh-lean",
-     "url": "https://github.com/lsernau/grh-lean",
-     "stars": 1262,
-     "language": "Lean",
-     "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-     "created_at": "2026-11-25T20:42:55Z"
+     "full_name": "DoubleGhosty/cool_fox",
+     "url": "https://github.com/DoubleGhosty/cool_fox",
+     "stars": 1236,
+     "language": "Rust",
+     "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+     "created_at": "2026-11-26T08:48:31Z"
+    },
+    {
+     "full_name": "Wangdev0/ebti",
+     "url": "https://github.com/Wangdev0/ebti",
+     "stars": 1160,
+     "language": "TypeScript",
+     "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+     "created_at": "2026-11-30T16:12:36Z"
+    },
+    {
+     "full_name": "gokayfem/glsl-studies",
+     "url": "https://github.com/gokayfem/glsl-studies",
+     "stars": 1061,
+     "language": "GLSL",
+     "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+     "created_at": "2026-11-27T09:15:43Z"
+    },
+    {
+     "full_name": "ZiZc3/VI-Patch",
+     "url": "https://github.com/ZiZc3/VI-Patch",
+     "stars": 1039,
+     "language": "C",
+     "description": "VI patches for PS5",
+     "created_at": "2026-11-27T02:41:47Z"
     }
    ]
   },
   "community": {
-   "fetched_at": "2026-12-01T23:49:22.068204+00:00",
+   "fetched_at": "2026-12-02T00:19:28.365663+00:00",
    "stale": false,
    "items": [
     {
@@ -267,7 +267,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 161,
-     "comments": 74,
+     "comments": 76,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-01T23:49:22.202509+00:00",
+   "fetched_at": "2026-12-02T00:19:28.550288+00:00",
    "stale": false,
    "items": [
     {
