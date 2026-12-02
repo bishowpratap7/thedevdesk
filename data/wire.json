@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T19:55:02.022677+00:00",
+ "generated_at": "2026-12-02T20:25:08.527926+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T19:54:57.104941+00:00",
+   "fetched_at": "2026-12-02T20:25:03.797182+00:00",
    "stale": false,
    "items": [
     {
      "id": 50730738,
      "title": "NSA advises immediate transition to post-quantum cryptography",
      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "score": 977,
+     "score": 1070,
      "by": "intunderflow",
      "time": 1796226747,
-     "comments": 612
-    },
-    {
-     "id": 50732864,
-     "title": "The end of freelance web development",
-     "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-     "score": 134,
-     "by": "vishnugupta",
-     "time": 1796234441,
-     "comments": 100
+     "comments": 666
     },
     {
      "id": 50733552,
      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
      "url": "https://8e9f.github.io/amber_eye/",
-     "score": 62,
+     "score": 80,
      "by": "gcmeplz",
      "time": 1796236715,
-     "comments": 22
+     "comments": 31
     },
     {
-     "id": 50733624,
-     "title": "Zig gets improved float parser/formatter",
-     "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-     "score": 61,
-     "by": "Retro_Dev",
-     "time": 1796236941,
-     "comments": 5
-    },
-    {
-     "id": 50732761,
-     "title": "Subminute CI",
-     "url": "https://engineering.moab.com/posts/subminute-ci/",
-     "score": 83,
-     "by": "tamentis",
-     "time": 1796234046,
-     "comments": 28
-    },
-    {
-     "id": 50732263,
-     "title": "Apple honors Warren Buffett on their homepage",
-     "url": "https://www.apple.com/?date=20261202",
-     "score": 61,
-     "by": "joshfraser",
-     "time": 1796232077,
-     "comments": 15
-    },
-    {
-     "id": 50716606,
-     "title": "Ask HN: Who is hiring? (December 2026)",
-     "url": null,
-     "score": 97,
-     "by": "whoishiring",
-     "time": 1796140900,
-     "comments": 167
-    },
-    {
-     "id": 50730556,
-     "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-     "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-     "score": 119,
-     "by": "jonbaer",
-     "time": 1796226111,
-     "comments": 324
+     "id": 50732864,
+     "title": "The end of freelance web development",
+     "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+     "score": 172,
+     "by": "vishnugupta",
+     "time": 1796234441,
+     "comments": 143
     },
     {
      "id": 50733838,
      "title": "Truss: A programming language optimized for agent-written software",
      "url": "https://github.com/finiteloop/truss",
-     "score": 23,
+     "score": 44,
      "by": "sram1337",
      "time": 1796237495,
-     "comments": 12
+     "comments": 19
+    },
+    {
+     "id": 50732263,
+     "title": "Apple honors Warren Buffett on their homepage",
+     "url": "https://www.apple.com",
+     "score": 98,
+     "by": "joshfraser",
+     "time": 1796232077,
+     "comments": 35
+    },
+    {
+     "id": 50733624,
+     "title": "Zig gets improved float parser/formatter",
+     "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+     "score": 68,
+     "by": "Retro_Dev",
+     "time": 1796236941,
+     "comments": 8
+    },
+    {
+     "id": 50732761,
+     "title": "Subminute CI",
+     "url": "https://engineering.moab.com/posts/subminute-ci/",
+     "score": 93,
+     "by": "tamentis",
+     "time": 1796234046,
+     "comments": 30
+    },
+    {
+     "id": 50730556,
+     "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+     "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+     "score": 138,
+     "by": "jonbaer",
+     "time": 1796226111,
+     "comments": 414
+    },
+    {
+     "id": 50716606,
+     "title": "Ask HN: Who is hiring? (December 2026)",
+     "url": null,
+     "score": 107,
+     "by": "whoishiring",
+     "time": 1796140900,
+     "comments": 173
+    },
+    {
+     "id": 50734452,
+     "title": "What to Make of the NSA Advisory",
+     "url": "https://words.filippo.io/nsa-advisory/",
+     "score": 30,
+     "by": "jvdheyden",
+     "time": 1796239481,
+     "comments": 7
     },
     {
      "id": 50733215,
      "title": "AI Adoption Is an Org Design Problem",
      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-     "score": 23,
+     "score": 34,
      "by": "kevinmannix",
      "time": 1796235752,
-     "comments": 6
+     "comments": 15
     },
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 523,
+     "score": 535,
      "by": "estebandalelr",
      "time": 1796200883,
      "comments": 108
-    },
-    {
-     "id": 50731215,
-     "title": "Finding faster quantum algorithms with agents and formal verification",
-     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "score": 64,
-     "by": "rbanffy",
-     "time": 1796228423,
-     "comments": 11
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T19:54:58.582122+00:00",
+   "fetched_at": "2026-12-02T20:25:05.085102+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T19:55:00.432261+00:00",
+   "fetched_at": "2026-12-02T20:25:06.887064+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5455,
+     "stars": 5479,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 4016,
+     "stars": 4021,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3220,
+     "stars": 3224,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1736,
+     "stars": 1739,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1468,
+     "stars": 1474,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1271,
+     "stars": 1274,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T19:55:01.137120+00:00",
+   "fetched_at": "2026-12-02T20:25:07.635217+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
      "author": "Sylwia Laskowska",
      "reactions": 184,
-     "comments": 98,
+     "comments": 105,
      "published_at": "2026-11-30T08:33:45Z"
     },
     {
@@ -275,15 +275,15 @@
      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
      "author": "Aliaksei Zelianouski",
      "reactions": 58,
-     "comments": 79,
+     "comments": 80,
      "published_at": "2026-11-30T18:12:02Z"
     },
     {
      "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
-     "reactions": 113,
-     "comments": 190,
+     "reactions": 114,
+     "comments": 191,
      "published_at": "2026-11-29T13:42:07Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T19:55:01.333322+00:00",
+   "fetched_at": "2026-12-02T20:25:07.808404+00:00",
    "stale": false,
    "items": [
     {
