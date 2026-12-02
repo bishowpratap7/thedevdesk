@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T02:50:17.189676+00:00",
+ "generated_at": "2026-12-02T03:20:23.238286+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T02:50:11.384639+00:00",
+   "fetched_at": "2026-12-02T03:20:18.910832+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1043,
+     "score": 1090,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 435
-    },
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 391,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 524
+     "comments": 446
     },
     {
      "id": 50723511,
      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-     "score": 28,
+     "score": 59,
      "by": "infosecau",
      "time": 1796172741,
-     "comments": 8
+     "comments": 18
+    },
+    {
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 408,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 527
     },
     {
      "id": 50720734,
      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 151,
+     "score": 162,
      "by": "gmays",
      "time": 1796157585,
-     "comments": 42
-    },
-    {
-     "id": 50718594,
-     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 99,
-     "by": "ivell",
-     "time": 1796148355,
-     "comments": 49
+     "comments": 43
     },
     {
      "id": 50717444,
      "title": "Ty 1.0: Fast Python type checker and language server",
      "url": "https://astral.sh/blog/ty-1.0",
-     "score": 464,
+     "score": 479,
      "by": "burntsushi",
      "time": 1796144120,
-     "comments": 114
+     "comments": 116
+    },
+    {
+     "id": 50718594,
+     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+     "score": 111,
+     "by": "ivell",
+     "time": 1796148355,
+     "comments": 58
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 245,
+     "score": 251,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 111
-    },
-    {
-     "id": 50722317,
-     "title": "Warren Buffett has died",
-     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "score": 1173,
-     "by": "United857",
-     "time": 1796166252,
-     "comments": 450
+     "comments": 114
     },
     {
      "id": 50721160,
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-     "score": 81,
+     "score": 87,
      "by": "cobychapple",
      "time": 1796160001,
-     "comments": 12
-    },
-    {
-     "id": 50694060,
-     "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-     "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-     "score": 50,
-     "by": "NaOH",
-     "time": 1795998065,
-     "comments": 25
-    },
-    {
-     "id": 50716305,
-     "title": "Cryptopocalypse",
-     "url": "https://www.argmin.net/p/cryptopocalypse",
-     "score": 496,
-     "by": "_delirium",
-     "time": 1796139469,
-     "comments": 281
+     "comments": 13
     },
     {
      "id": 50693207,
      "title": "Show HN: Gully Cricket",
      "url": "https://varun.ca/gully-cricket/",
-     "score": 15,
+     "score": 28,
      "by": "winkerVSbecks",
      "time": 1795992549,
-     "comments": 5
+     "comments": 6
+    },
+    {
+     "id": 50722317,
+     "title": "Warren Buffett has died",
+     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "score": 1231,
+     "by": "United857",
+     "time": 1796166252,
+     "comments": 486
+    },
+    {
+     "id": 50724245,
+     "title": "Repository Is Maintained by the New Official Heretic Community",
+     "url": "https://github.com/Vinay-Umrethe/heretic",
+     "score": 5,
+     "by": "jacquesm",
+     "time": 1796178649,
+     "comments": 0
+    },
+    {
+     "id": 50716305,
+     "title": "Cryptopocalypse",
+     "url": "https://www.argmin.net/p/cryptopocalypse",
+     "score": 510,
+     "by": "_delirium",
+     "time": 1796139469,
+     "comments": 285
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T02:50:12.757765+00:00",
+   "fetched_at": "2026-12-02T03:20:20.388380+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T02:50:14.060008+00:00",
+   "fetched_at": "2026-12-02T03:20:21.819207+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4274,
+     "stars": 4309,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3715,
+     "stars": 3723,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2841,
+     "stars": 2850,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1685,
+     "stars": 1687,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1530,
+     "stars": 1532,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1500,
+     "stars": 1507,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1240,
+     "stars": 1241,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -243,14 +243,14 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T02:50:14.512625+00:00",
+   "fetched_at": "2026-12-02T03:20:22.484101+00:00",
    "stale": false,
    "items": [
     {
      "title": "The mental toll of working in tech",
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
-     "reactions": 156,
+     "reactions": 157,
      "comments": 93,
      "published_at": "2026-11-25T14:05:36Z"
     },
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T02:50:14.547094+00:00",
+   "fetched_at": "2026-12-02T03:20:22.689427+00:00",
    "stale": false,
    "items": [
     {
