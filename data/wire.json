@@ -1,122 +1,122 @@
 {
- "generated_at": "2026-12-02T05:51:08.530185+00:00",
+ "generated_at": "2026-12-02T06:21:15.167712+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T05:51:03.189209+00:00",
+   "fetched_at": "2026-12-02T06:21:10.202668+00:00",
    "stale": false,
    "items": [
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1236,
+     "score": 1269,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 501
-    },
-    {
-     "id": 50723511,
-     "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-     "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-     "score": 169,
-     "by": "infosecau",
-     "time": 1796172741,
-     "comments": 121
-    },
-    {
-     "id": 50724245,
-     "title": "Repository Is Maintained by the New Official Heretic Community",
-     "url": "https://github.com/Vinay-Umrethe/heretic",
-     "score": 89,
-     "by": "jacquesm",
-     "time": 1796178649,
-     "comments": 10
-    },
-    {
-     "id": 50724381,
-     "title": "OpenMono: The open-source mono font",
-     "url": "https://openmono.com/",
-     "score": 71,
-     "by": "hn-aarvin",
-     "time": 1796179806,
-     "comments": 21
+     "comments": 514
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0 Released",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 41,
+     "score": 64,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 4
-    },
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 459,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 542
-    },
-    {
-     "id": 50718594,
-     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "score": 153,
-     "by": "ivell",
-     "time": 1796148355,
-     "comments": 85
-    },
-    {
-     "id": 50720734,
-     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "score": 205,
-     "by": "gmays",
-     "time": 1796157585,
-     "comments": 72
-    },
-    {
-     "id": 50724820,
-     "title": "Cognitive Surrender \u2013 Addyosmani.com",
-     "url": "https://addyosmani.com/blog/cognitive-surrender/",
-     "score": 19,
-     "by": "JohnBerryman",
-     "time": 1796183902,
-     "comments": 7
-    },
-    {
-     "id": 50717444,
-     "title": "Ty 1.0: Fast Python type checker and language server",
-     "url": "https://astral.sh/blog/ty-1.0",
-     "score": 525,
-     "by": "burntsushi",
-     "time": 1796144120,
-     "comments": 123
+     "comments": 5
     },
     {
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 76,
+     "score": 94,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 46
+     "comments": 56
+    },
+    {
+     "id": 50724381,
+     "title": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/",
+     "score": 80,
+     "by": "hn-aarvin",
+     "time": 1796179806,
+     "comments": 25
+    },
+    {
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 467,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 547
+    },
+    {
+     "id": 50724820,
+     "title": "Cognitive Surrender \u2013 Addyosmani.com",
+     "url": "https://addyosmani.com/blog/cognitive-surrender/",
+     "score": 32,
+     "by": "JohnBerryman",
+     "time": 1796183902,
+     "comments": 11
+    },
+    {
+     "id": 50720734,
+     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "score": 214,
+     "by": "gmays",
+     "time": 1796157585,
+     "comments": 72
+    },
+    {
+     "id": 50718594,
+     "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+     "score": 160,
+     "by": "ivell",
+     "time": 1796148355,
+     "comments": 92
+    },
+    {
+     "id": 50717444,
+     "title": "Ty 1.0: Fast Python type checker and language server",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "score": 532,
+     "by": "burntsushi",
+     "time": 1796144120,
+     "comments": 125
     },
     {
      "id": 50719485,
      "title": "ATProto's private data protocol is now in beta",
      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-     "score": 283,
+     "score": 291,
      "by": "pfraze",
      "time": 1796152057,
-     "comments": 124
+     "comments": 126
+    },
+    {
+     "id": 50721509,
+     "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
+     "url": "https://www.microcontroland.org/en/projet.html",
+     "score": 29,
+     "by": "dverlaeckt80",
+     "time": 1796161667,
+     "comments": 2
+    },
+    {
+     "id": 50724245,
+     "title": "Repository Is Maintained by the New Official Heretic Community",
+     "url": "https://github.com/Vinay-Umrethe/heretic",
+     "score": 103,
+     "by": "jacquesm",
+     "time": 1796178649,
+     "comments": 12
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T05:51:04.766448+00:00",
+   "fetched_at": "2026-12-02T06:21:11.612532+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T05:51:06.923528+00:00",
+   "fetched_at": "2026-12-02T06:21:13.674754+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4477,
+     "stars": 4502,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3786,
+     "stars": 3794,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 2902,
+     "stars": 2908,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1708,
+     "stars": 1710,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1575,
+     "stars": 1588,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1561,
+     "stars": 1566,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1244,
+     "stars": 1243,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -227,23 +227,23 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1078,
+     "stars": 1080,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
     },
     {
-     "full_name": "ZiZc3/VI-Patch",
-     "url": "https://github.com/ZiZc3/VI-Patch",
-     "stars": 1052,
-     "language": "C",
-     "description": "VI patches for PS5",
-     "created_at": "2026-11-27T02:41:47Z"
+     "full_name": "lobomfz/VIctory-xmem",
+     "url": "https://github.com/lobomfz/VIctory-xmem",
+     "stars": 1062,
+     "language": "Rust",
+     "description": null,
+     "created_at": "2026-11-28T02:16:43Z"
     }
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T05:51:07.544941+00:00",
+   "fetched_at": "2026-12-02T06:21:14.411009+00:00",
    "stale": false,
    "items": [
     {
@@ -251,7 +251,7 @@
      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
      "author": "Klaudia Grzondziel",
      "reactions": 157,
-     "comments": 93,
+     "comments": 94,
      "published_at": "2026-11-25T14:05:36Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T05:51:07.738273+00:00",
+   "fetched_at": "2026-12-02T06:21:14.562605+00:00",
    "stale": false,
    "items": [
     {
