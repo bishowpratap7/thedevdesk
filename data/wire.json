@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T00:19:29.331990+00:00",
+ "generated_at": "2026-12-02T00:19:44.637351+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T00:19:24.257107+00:00",
+   "fetched_at": "2026-12-02T00:19:40.067834+00:00",
    "stale": false,
    "items": [
     {
@@ -27,7 +27,7 @@
      "id": 50698717,
      "title": "Advent of Code 2026",
      "url": "https://adventofcode.com/",
-     "score": 329,
+     "score": 330,
      "by": "saisundar",
      "time": 1796039570,
      "comments": 492
@@ -66,13 +66,13 @@
      "score": 32,
      "by": "BrokenMirror",
      "time": 1796163336,
-     "comments": 30
+     "comments": 31
     },
     {
      "id": 50721160,
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-     "score": 57,
+     "score": 58,
      "by": "cobychapple",
      "time": 1796160001,
      "comments": 9
@@ -96,6 +96,15 @@
      "comments": 12
     },
     {
+     "id": 50694060,
+     "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+     "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+     "score": 13,
+     "by": "NaOH",
+     "time": 1795998065,
+     "comments": 0
+    },
+    {
      "id": 50721097,
      "title": "The cost of a story, and how it\u2019s gone since we removed the paywall",
      "url": "https://www.sltrib.com/annual-report-2026/",
@@ -103,20 +112,11 @@
      "by": "danso",
      "time": 1796159661,
      "comments": 20
-    },
-    {
-     "id": 50717614,
-     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-     "score": 172,
-     "by": "carlesonielfa",
-     "time": 1796144787,
-     "comments": 43
     }
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T00:19:25.625764+00:00",
+   "fetched_at": "2026-12-02T00:19:42.336471+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T00:19:27.787484+00:00",
+   "fetched_at": "2026-12-02T00:19:43.776751+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 4093,
+     "stars": 4094,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3661,
+     "stars": 3662,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T00:19:28.365663+00:00",
+   "fetched_at": "2026-12-02T00:19:44.246396+00:00",
    "stale": false,
    "items": [
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T00:19:28.550288+00:00",
+   "fetched_at": "2026-12-02T00:19:44.296438+00:00",
    "stale": false,
    "items": [
     {
