@@ -1,108 +1,108 @@
 {
- "generated_at": "2026-12-02T15:54:10.434991+00:00",
+ "generated_at": "2026-12-02T16:24:17.514693+00:00",
  "sections": {
   "top_stories": {
-   "fetched_at": "2026-12-02T15:54:05.795521+00:00",
+   "fetched_at": "2026-12-02T16:24:12.472093+00:00",
    "stale": false,
    "items": [
+    {
+     "id": 50730738,
+     "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "score": 156,
+     "by": "intunderflow",
+     "time": 1796226747,
+     "comments": 73
+    },
     {
      "id": 50726701,
      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
      "url": "https://deepmind.google/models/gemma/cellgemma/",
-     "score": 418,
+     "score": 442,
      "by": "estebandalelr",
      "time": 1796200883,
-     "comments": 88
-    },
-    {
-     "id": 50729675,
-     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-     "score": 68,
-     "by": "ivorius",
-     "time": 1796222885,
-     "comments": 45
+     "comments": 93
     },
     {
      "id": 50728302,
      "title": "Don't Trust People Who Talk Like This",
      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-     "score": 439,
+     "score": 505,
      "by": "baud147258",
      "time": 1796215043,
-     "comments": 189
+     "comments": 217
+    },
+    {
+     "id": 50729675,
+     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+     "score": 97,
+     "by": "ivorius",
+     "time": 1796222885,
+     "comments": 73
+    },
+    {
+     "id": 50730923,
+     "title": "AI 'Prepping' for the Medium Term",
+     "url": "https://anil.recoil.org/notes/ai-prepping",
+     "score": 7,
+     "by": "nerdypepper",
+     "time": 1796227473,
+     "comments": 1
     },
     {
      "id": 50718402,
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "url": "https://www.aboutamazon.com/amazon-ergo",
-     "score": 1671,
+     "score": 1685,
      "by": "mtw14",
      "time": 1796147550,
-     "comments": 653
-    },
-    {
-     "id": 50729515,
-     "title": "Objections to \"AI\"",
-     "url": "https://eugenrochko.com/robots",
-     "score": 254,
-     "by": "speckx",
-     "time": 1796222079,
-     "comments": 313
+     "comments": 658
     },
     {
      "id": 50728799,
      "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-     "score": 83,
+     "score": 106,
      "by": "geox",
      "time": 1796218234,
-     "comments": 36
+     "comments": 49
     },
     {
      "id": 50724771,
      "title": "TinyGo 0.45.0",
      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-     "score": 265,
+     "score": 271,
      "by": "iaaan",
      "time": 1796183399,
-     "comments": 36
+     "comments": 37
     },
     {
-     "id": 50727922,
-     "title": "The Bitter Lesson Ate Your AI Factory",
-     "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-     "score": 222,
-     "by": "adtovkat",
-     "time": 1796212333,
-     "comments": 196
-    },
-    {
-     "id": 50698717,
-     "title": "Advent of Code 2026",
-     "url": "https://adventofcode.com/",
-     "score": 637,
-     "by": "saisundar",
-     "time": 1796039570,
-     "comments": 635
+     "id": 50729515,
+     "title": "Objections to \"AI\"",
+     "url": "https://eugenrochko.com/robots",
+     "score": 311,
+     "by": "speckx",
+     "time": 1796222079,
+     "comments": 424
     },
     {
      "id": 50724017,
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "score": 360,
+     "score": 378,
      "by": "gmays",
      "time": 1796176571,
-     "comments": 175
+     "comments": 180
     },
     {
-     "id": 50724381,
-     "title": "OpenMono: The open-source mono font",
-     "url": "https://openmono.com/",
-     "score": 292,
-     "by": "hn-aarvin",
-     "time": 1796179806,
-     "comments": 89
+     "id": 50698717,
+     "title": "Advent of Code 2026",
+     "url": "https://adventofcode.com/",
+     "score": 648,
+     "by": "saisundar",
+     "time": 1796039570,
+     "comments": 641
     },
     {
      "id": 50727977,
@@ -116,7 +116,7 @@
    ]
   },
   "releases": {
-   "fetched_at": "2026-12-02T15:54:06.994496+00:00",
+   "fetched_at": "2026-12-02T16:24:13.679546+00:00",
    "stale": false,
    "items": [
     {
@@ -157,13 +157,13 @@
    ]
   },
   "trending": {
-   "fetched_at": "2026-12-02T15:54:08.810826+00:00",
+   "fetched_at": "2026-12-02T16:24:15.911000+00:00",
    "stale": false,
    "items": [
     {
      "full_name": "QuixiAI/nvdriver",
      "url": "https://github.com/QuixiAI/nvdriver",
-     "stars": 5237,
+     "stars": 5272,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-27T20:42:34Z"
@@ -171,7 +171,7 @@
     {
      "full_name": "gary23w/f-ck_data_brokers",
      "url": "https://github.com/gary23w/f-ck_data_brokers",
-     "stars": 3950,
+     "stars": 3957,
      "language": "Python",
      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "created_at": "2026-11-26T17:53:07Z"
@@ -179,7 +179,7 @@
     {
      "full_name": "readmet3xt-lab/foxhound",
      "url": "https://github.com/readmet3xt-lab/foxhound",
-     "stars": 3155,
+     "stars": 3164,
      "language": "Rust",
      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
      "created_at": "2026-11-26T21:26:45Z"
@@ -187,7 +187,7 @@
     {
      "full_name": "sol1560/Captae",
      "url": "https://github.com/sol1560/Captae",
-     "stars": 1759,
+     "stars": 1760,
      "language": "Rust",
      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
      "created_at": "2026-11-26T17:28:47Z"
@@ -195,7 +195,7 @@
     {
      "full_name": "Nwflower/Reims-Go",
      "url": "https://github.com/Nwflower/Reims-Go",
-     "stars": 1721,
+     "stars": 1727,
      "language": "Go",
      "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
      "created_at": "2026-11-28T10:38:22Z"
@@ -203,7 +203,7 @@
     {
      "full_name": "beautifulrem/tdl-next",
      "url": "https://github.com/beautifulrem/tdl-next",
-     "stars": 1696,
+     "stars": 1702,
      "language": "Rust",
      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
      "created_at": "2026-11-26T17:00:03Z"
@@ -211,7 +211,7 @@
     {
      "full_name": "lobomfz/VIctory-xmem",
      "url": "https://github.com/lobomfz/VIctory-xmem",
-     "stars": 1361,
+     "stars": 1375,
      "language": "Rust",
      "description": null,
      "created_at": "2026-11-28T02:16:43Z"
@@ -219,7 +219,7 @@
     {
      "full_name": "DoubleGhosty/cool_fox",
      "url": "https://github.com/DoubleGhosty/cool_fox",
-     "stars": 1263,
+     "stars": 1266,
      "language": "Rust",
      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
      "created_at": "2026-11-26T08:48:31Z"
@@ -235,7 +235,7 @@
     {
      "full_name": "gokayfem/glsl-studies",
      "url": "https://github.com/gokayfem/glsl-studies",
-     "stars": 1098,
+     "stars": 1102,
      "language": "GLSL",
      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
      "created_at": "2026-11-27T09:15:43Z"
@@ -243,7 +243,7 @@
    ]
   },
   "community": {
-   "fetched_at": "2026-12-02T15:54:09.481044+00:00",
+   "fetched_at": "2026-12-02T16:24:16.716427+00:00",
    "stale": false,
    "items": [
     {
@@ -266,7 +266,7 @@
      "title": "Nostalgia and the AI Productivity Paradox",
      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
      "author": "Daniel Balcarek",
-     "reactions": 140,
+     "reactions": 141,
      "comments": 111,
      "published_at": "2026-11-26T08:03:09Z"
     },
@@ -275,7 +275,7 @@
      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
      "author": "nyaomaru",
      "reactions": 112,
-     "comments": 185,
+     "comments": 186,
      "published_at": "2026-11-29T13:42:07Z"
     },
     {
@@ -313,7 +313,7 @@
    ]
   },
   "status": {
-   "fetched_at": "2026-12-02T15:54:09.702251+00:00",
+   "fetched_at": "2026-12-02T16:24:16.858243+00:00",
    "stale": false,
    "items": [
     {
